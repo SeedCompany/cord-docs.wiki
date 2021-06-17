@@ -8,7 +8,6 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Database Schema](https://github.com/SeedCompany/cord-docs/wiki/Database-Schema)   
 * [Field Level Permissions](https://github.com/SeedCompany/cord-docs/wiki/Field-Level-Permissions) 
 * [Approaches and Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies)  
-* [Engagement Workflows](https://github.com/SeedCompany/cord-docs/wiki/Engagement-Workflows)
 * [Internship Programs, Domains, and Positions](https://github.com/SeedCompany/cord-docs/wiki/Internship-Programs,-Domains,-and-Positions)
 * [Project Workflows](https://github.com/SeedCompany/cord-docs/wiki/Project-Workflows)
 * [Cord Field Designs in Figma](https://www.figma.com/file/IfEmcJeuNY6ucgjYctlKB7/Cord-Field?version-id=616715498&node-id=1453%3A4228)
