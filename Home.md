@@ -9,7 +9,7 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Field Level Permissions](https://github.com/SeedCompany/cord-docs/wiki/Field-Level-Permissions) 
 * [Approaches and Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies)  
 * [Internship Programs, Domains, and Positions](https://github.com/SeedCompany/cord-docs/wiki/Internship-Programs,-Domains,-and-Positions)
-* [Cord Field Designs in Figma](https://www.figma.com/file/IfEmcJeuNY6ucgjYctlKB7/Cord-Field?version-id=616715498&node-id=1453%3A4228)
+* [Cord Field Designs in Figma](https://www.figma.com/file/IfEmcJeuNY6ucgjYctlKB7/Cord-Field?version-id=616715498&node-id=1453%3A4228) (Requires login and permission)
 
 ## Roles & Permissions
 * [CORD Field | Sensitive Field Permissions](https://docs.google.com/spreadsheets/d/1GBAyYtzztRGgdIJY44XI27obITYCEDkxY_mLk9IS4jE/edit#gid=1963028748)
