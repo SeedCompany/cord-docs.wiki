@@ -16,7 +16,7 @@ We don't have a traditional schema.  Normally, a node represents some sort of en
 
 ### Field Level Permissions
 
-Full page: [Field Level Permission](https://github.com/SeedCompany/cord-api-v3/wiki/Field-Level-Permissions)
+Full page: [Field Level Permission](https://github.com/SeedCompany/cord-docs/wiki/Field-Level-Permissions)
 
 Stakeholders of Cord would like to have granular control over who can read/write each field on an entity under their administrative control. In order to facilitate this, we use role definitions in the API's authorization service to grant permissions on a per-property basis.
 
