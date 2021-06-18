@@ -1,12 +1,12 @@
 ### Delete Engagement
 Use includes removing language from a cluster
-
+```
 mutation {
   deleteEngagement(id:"kz6XzVKBIit")
 }
-
+```
 ### Get User
-
+```
 query getUser {
   user(id: "") {
     id
@@ -27,9 +27,9 @@ query getUser {
     }
   }
 }
-
+```
 ### Update User
-
+```
 mutation updateUser {
   updateUser(input: { user: { id: "" email: "" } }) {
     user {
@@ -46,9 +46,9 @@ mutation updateUser {
     }
   }
 }
-
+```
 ### Update User Mutation
-
+```
 mutation UpdateUserMutation($updateUserInput: UpdateUserInput!) {
   updateUser(input: $updateUserInput) {
     user {
@@ -59,8 +59,9 @@ mutation UpdateUserMutation($updateUserInput: UpdateUserInput!) {
     }
   }
 }
-
-with this
+```
+with these query variables
+```
 {"updateUserInput": {
     "user": 
     {"id":"", 
@@ -68,3 +69,4 @@ with this
       ["",""] }
 }
 }
+```
