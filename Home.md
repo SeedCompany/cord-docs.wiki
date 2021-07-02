@@ -30,6 +30,6 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Project Board](https://github.com/orgs/SeedCompany/projects/4)
 * [On Boarding Checklist](https://github.com/SeedCompany/cord-docs/wiki/On-Boarding-Checklist)
 * [PR Checklist](https://github.com/SeedCompany/cord-docs/wiki/PR-Checklist)
-* [Run CORD locally with Docker](Run CORD locally with Docker)
+* [Run CORD locally with Docker](https://github.com/SeedCompany/cord-docs/wiki/Run-CORD-locally-with-Docker)
 * [Neo4j via Docker](https://github.com/SeedCompany/cord-docs/wiki/Neo4j-via-Docker)
 * [GraphQL Queries](https://github.com/SeedCompany/cord-docs/wiki/GraphQL-Queries)
