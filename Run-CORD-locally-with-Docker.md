@@ -1,0 +1,69 @@
+# Setup (one time)
+Save this file as docker-compose.yml
+```yaml
+version: '3.7'
+services:
+
+  ui:
+    image: 'ghcr.io/seedcompany/cord/ui:${TAG:-latest}'
+    ports:
+      - '${UI_PORT:-3001}:80'
+    depends_on:
+      - api
+    environment:
+      RAZZLE_API_BASE_URL: http://localhost:${API_PORT:-3000}
+
+  api:
+    image: 'ghcr.io/seedcompany/cord/api:${TAG:-latest}'
+    ports:
+      - '${API_PORT:-3000}:80'
+    networks:
+      - cord
+    depends_on:
+      - db
+    environment:
+      NEO4J_URL: bolt://db:7687
+      NEO4J_USERNAME: neo4j
+      NEO4J_PASSWORD: admin
+
+  db:
+    image: ghcr.io/seedcompany/cord-procedures
+    ports:
+      - 7474:7474
+      - 7687:7687
+    networks:
+      - cord
+    environment:
+      NEO4J_ACCEPT_LICENSE_AGREEMENT: "yes"
+      NEO4J_AUTH: neo4j/admin
+      NEO4JLABS_PLUGINS: '["apoc"]'
+
+networks:
+  cord:
+```
+
+# Running (everytime)
+
+Run this to download the latest code. (in the same folder you put that file above)
+```bash
+docker-compose pull
+```
+
+Run this to start CORD
+```bash
+docker-compose up
+```
+
+View UI: http://localhost:3001  
+View API GraphQL browser: http://localhost:3000/graphql  
+View DB browser: http://locahost:7474  
+
+# Customize
+
+Production version is configured by default.
+
+To use the dev env create a `.env` file next to the `docker-compose.yml` file.  
+Define the `TAG` to use as `dev`. (default is `latest` which is production by Docker convention)
+```env
+TAG=dev
+```
