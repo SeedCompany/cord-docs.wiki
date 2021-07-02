@@ -5,7 +5,7 @@ version: '3.7'
 services:
 
   ui:
-    image: 'ghcr.io/seedcompany/cord/ui:${TAG:-latest}'
+    image: 'ghcr.io/seedcompany/cord/ui:${UI_TAG:-latest}'
     ports:
       - '${UI_PORT:-3001}:80'
     depends_on:
@@ -14,7 +14,7 @@ services:
       RAZZLE_API_BASE_URL: http://localhost:${API_PORT:-3000}
 
   api:
-    image: 'ghcr.io/seedcompany/cord/api:${TAG:-latest}'
+    image: 'ghcr.io/seedcompany/cord/api:${API_TAG:-latest}'
     ports:
       - '${API_PORT:-3000}:80'
     networks:
@@ -65,13 +65,21 @@ To stop the process use the keyboard shortcut `Control + C`
 Production version is configured by default.
 
 To use the dev env create a `.env` file next to the `docker-compose.yml` file.  
-Define the `TAG` to use as `dev`. (default is `latest` which is production by Docker convention)
+Define the _TAG_ to use as `dev`. (Default is `latest` which is production by Docker convention.)
 ```env
-TAG=dev
+UI_TAG=dev
+API_TAG=dev
 ```
 
 Additionally if you want to change the ports the UI/API run at you can set them here as well
 ```env
 UI_PORT=4321
 API_PORT=9999
+```
+
+# Pull Requests
+
+PRs can also be built & published to the Docker registry. Simply add the `build-it` label to the PR and GitHub will build & publish it for you. After it's done you can pull it down by changing the tag requested, like this:
+```env
+UI_TAG=pr-1234
 ```
