@@ -1,5 +1,5 @@
 # Setup (one time)
-Save this file as docker-compose.yml
+Save this as `docker-compose.yml`:
 ```yaml
 version: '3.7'
 services:
@@ -57,6 +57,8 @@ docker-compose up
 View UI: http://localhost:3001  
 View API GraphQL browser: http://localhost:3000/graphql  
 View DB browser: http://locahost:7474  
+
+To stop the process use the keyboard shortcut `Control + C`
 
 # Customize
 
