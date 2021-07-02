@@ -67,3 +67,9 @@ Define the `TAG` to use as `dev`. (default is `latest` which is production by Do
 ```env
 TAG=dev
 ```
+
+Additionally if you want to change the ports the UI/API run at you can set them here as well
+```env
+UI_PORT=4321
+API_PORT=9999
+```
