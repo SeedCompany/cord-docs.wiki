@@ -25,6 +25,7 @@ services:
       NEO4J_URL: bolt://db:7687
       NEO4J_USERNAME: neo4j
       NEO4J_PASSWORD: admin
+      PUBLIC_PORT: ${API_PORT:-3000}
 
   db:
     image: ghcr.io/seedcompany/cord-procedures
