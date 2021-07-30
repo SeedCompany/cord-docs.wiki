@@ -19,7 +19,3 @@ We don't have a traditional schema.  Normally, a node represents some sort of en
 Full page: [Field Level Permission](https://github.com/SeedCompany/cord-docs/wiki/Field-Level-Permissions)
 
 Stakeholders of Cord would like to have granular control over who can read/write each field on an entity under their administrative control. In order to facilitate this, we use role definitions in the API's authorization service to grant permissions on a per-property basis.
-
-### Workflow
-
-Any `:BaseNode` can have a workflow attached to it. Workflows keep track of state and state changes. States can have required fields, and are also used to notify users of changes. Please see the schema document for more comments on workflow.
