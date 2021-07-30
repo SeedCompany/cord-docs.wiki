@@ -8,4 +8,4 @@ When active = true, the property node's value property is the current property o
 
 `(:BaseNode)-[:prop1 {active: false}]->(:Property {value: "old value"})`  
 
-When active = false, the value is a historical value.    Instead of creating a relationship to the creator/deleter, we store the `:User.id` field in the base node. This ensures we don't have user nodes with large numbers of relationships.   A base node's property could be another base node.
+When active = false, the value is a historical value.   The labels of the property node are also prefixed with `Deleted_` when a property is updated/deleted. We currently don't record the id of the user who performed the action.
