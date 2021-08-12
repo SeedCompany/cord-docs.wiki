@@ -1,45 +1,43 @@
-export enum EngagementStatus {
+'In Development',
 
-  InDevelopment = 'InDevelopment',
-
-  DidNotDevelop = 'DidNotDevelop',
+'Did Not Develop',
 
 
-  Active = 'Active',
+'Active',
 
 
-  DiscussingTermination = 'DiscussingTermination',
+'Discussing Termination',
 
-  DiscussingReactivation = 'DiscussingReactivation',
+'Discussing Reactivation',
 
-  DiscussingChangeToPlan = 'DiscussingChangeToPlan',
-
-
-  DiscussingSuspension = 'DiscussingSuspension',
+'Discussing Change To Plan',
 
 
-  FinalizingCompletion = 'FinalizingCompletion',
-
-  ActiveChangedPlan = 'ActiveChangedPlan',
-
-  Suspended = 'Suspended',
+'Discussing Suspension',
 
 
-  Terminated = 'Terminated',
+'Finalizing Completion',
 
-  Completed = 'Completed',
+'Active Changed Plan',
 
-  Converted = 'Converted',
+'Suspended',
 
-  Unapproved = 'Unapproved',
 
-  Transferred = 'Transferred',
+'Terminated',
 
-  NotRenewed = 'NotRenewed',
+'Completed',
 
-  Rejected = 'Rejected',
+'Converted',
 
-}
+'Unapproved',
+
+'Transferred',
+
+'Not Renewed',
+
+'Rejected',
+
+
 
 
 
