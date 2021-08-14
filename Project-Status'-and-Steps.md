@@ -3,11 +3,11 @@
 ## Steps
 - Early Conversations
 - Pending Concept Approval
-- Preparing for Consultant Endorsement
+- Preparing for Consultant Endorsement <<< Prep for Consultant Endorsement
 - Pending Consultant Endorsement
-- Preparing for Financial Endorsement
+- Preparing for Financial Endorsement  <<< Prep for Financial Endorsement
 - Pending Financial Endorsement
-- Finalizing Project Proposal
+- Finalizing Project Proposal  <<< Finalizing Proposal
 - Pending Regional Director Approval
 - Pending Field Ops Director Approval
 - Pending Finance Confirmation
@@ -17,7 +17,7 @@
 
 ## Steps
 - Active
-- Active - Changed Plan
+- Active - Changed Plan  <<< Active Changed Plan
 - Discussing Change to Plan
 - Pending Change to Plan Approval
 - Pending Change to Plan Confirmation
@@ -39,6 +39,7 @@
 
 ## Steps
 - Terminated
+<<< Rejected (Is this accurate?)
 
 # Status | Completed
 
