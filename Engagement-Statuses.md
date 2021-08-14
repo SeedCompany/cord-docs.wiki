@@ -6,19 +6,19 @@
 'Active',
 
 
-'Discussing Termination',  (rolled up to 'Active' in Domo)
+'Discussing Termination',  (currently rolled up to 'Active' in Domo)
 
-'Discussing Reactivation',
+'Discussing Reactivation', (currently rolled up to 'Active' in Domo)
 
-'Discussing Change To Plan',
-
-
-'Discussing Suspension',
+'Discussing Change To Plan', (currently rolled up to 'Active' in Domo)
 
 
-'Finalizing Completion',
+'Discussing Suspension', (currently rolled up to 'Active' in Domo)
 
-'Active Changed Plan',
+
+'Finalizing Completion', (currently rolled up to 'Active' in Domo)
+
+'Active Changed Plan', (currently rolled up to 'Active' in Domo)
 
 'Suspended',
 
