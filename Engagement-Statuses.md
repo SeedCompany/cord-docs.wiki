@@ -6,7 +6,7 @@
 'Active',
 
 
-'Discussing Termination',
+'Discussing Termination',  (rolled up to 'Active' in Domo)
 
 'Discussing Reactivation',
 
