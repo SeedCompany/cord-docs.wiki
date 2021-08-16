@@ -39,6 +39,7 @@
 
 ## Steps
 - Terminated
+
 <<< Rejected (Is this accurate?)
 
 # Status | Completed
