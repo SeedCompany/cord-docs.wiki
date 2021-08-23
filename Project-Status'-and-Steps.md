@@ -11,6 +11,7 @@
 - Pending Regional Director Approval
 - Pending Field Ops Director Approval
 - Pending Finance Confirmation
+- Pending Zone Director Approval <<< added 20210823
 - On Hold for Finance Confirmation
 
 # Status | Active
