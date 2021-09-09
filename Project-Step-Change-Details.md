@@ -296,6 +296,9 @@ Roles: Controller
 ## Active:
 
 Notify: Project Team Members
+Roles: Controller
+          'project_approval@tsco.org',
+          'projects@tsco.org',
 
     approvers:
       Administrator,
