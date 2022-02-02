@@ -53,12 +53,12 @@ The following is for programmatically setting a role and making the determinatio
 ## Global roles
 - [ ] A. Are any props readable?    set `canList: true`
 - [ ] B. Are all props unreadable?  set `canList: false`
-- [ ] C. Are all props set to a certain sensitivity (blank  or < 'High')?   set `sensitivityAccess: {sensitivity value}`
+- [ ] C. Are all props set to a certain sensitivity (not blank  or < 'High')?   set `sensitivityAccess: {sensitivity value}`
 
 ## Project roles
 - [ ] 1. Are any props readable?    set `canList: true`
 - [ ] 2. Are all props unreadable?  set `canList: false`
-- [ ] 3. Are all props set to a certain sensitivity (blank  or < 'High')?   set `sensitivityAccess: {sensitivity value}`
+- [ ] 3. Are all props set to a certain sensitivity (not blank  or < 'High')?   set `sensitivityAccess: {sensitivity value}`
 
 ## getListRoleSensitivityMapping
 - Is `A` true for any of the roles? call `getListRoleSensitivityMapping({COMPONENT}, 'global')` when `canList` is true
