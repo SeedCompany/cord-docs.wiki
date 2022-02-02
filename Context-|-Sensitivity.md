@@ -47,4 +47,23 @@ Global Access to these fields for a specific role (as of now, the global `Consul
 Pretty much the same concept as Translation Project only you can set the sensitivity on the project manually
 ...
 
+# Role Assignment Checklist (relevant to devs)
+The following is for programmatically setting a role and making the determination for whether a sensitivity to role mapping should be used for a component.
+
+## Global roles
+- [ ] A. Are any props readable?    set `canList: true`
+- [ ] B. Are all props unreadable?  set `canList: false`
+- [ ] C. Are all props set to a certain sensitivity (blank  or < 'High')?   set `sensitivityAccess: {sensitivity value}`
+
+## Project roles
+- [ ] 1. Are any props readable?    set `canList: true`
+- [ ] 2. Are all props unreadable?  set `canList: false`
+- [ ] 3. Are all props set to a certain sensitivity (blank  or < 'High')?   set `sensitivityAccess: {sensitivity value}`
+
+## getListRoleSensitivityMapping
+- Is `A` true for any of the roles? call `getListRoleSensitivityMapping({COMPONENT}, 'global')` when `canList` is true
+- Is `3` true for any of the roles? call `getListRoleSensitivityMapping({COMPONENT}, 'project')` when `canList` is false
+- Is `A` and `3` true for any of the roles?  Call global and project for when `canList` is true, and only call for project when `canList` is false.
+ 
+
 
