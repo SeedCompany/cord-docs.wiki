@@ -61,9 +61,9 @@ The following is for programmatically setting a role and making the determinatio
 - [ ] 3. Are all props set to a certain sensitivity (not blank  or < 'High')?   set `sensitivityAccess: {sensitivity value}`
 
 ## getListRoleSensitivityMapping
-- Is `A` true for any of the roles? call `getListRoleSensitivityMapping({COMPONENT}, 'global')` when `canList` is true
+- Is `C` true for any of the roles? call `getListRoleSensitivityMapping({COMPONENT}, 'global')` when `canList` is true
 - Is `3` true for any of the roles? call `getListRoleSensitivityMapping({COMPONENT}, 'project')` when `canList` is false
-- Is `A` and `3` true for any of the roles?  Call global and project for when `canList` is true, and only call for project when `canList` is false.
+- Is `C` and `3` true for any of the roles?  Call global and project for when `canList` is true, and only call for project when `canList` is false.
  
 
 
