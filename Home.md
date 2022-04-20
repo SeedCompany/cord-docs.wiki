@@ -20,6 +20,9 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Context | Projects, Engagements, Languages, & People](https://github.com/SeedCompany/cord-docs/wiki/Context-%7C-Projects,-Engagements,-Languages,-&-People)
 * [Context | Sensitivity](https://github.com/SeedCompany/cord-docs/wiki/Context-%7C-Sensitivity)
 
+## PnP
+* [PnP | Troubleshooting](https://github.com/SeedCompany/cord-docs/wiki/Troubleshooting)
+
 ## Workflow
 * [Workflow | Project](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)
 
