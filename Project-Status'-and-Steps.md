@@ -35,6 +35,7 @@
 
 ## Steps
 - Did Not Develop
+- Rejected
 
 # Status | Terminated
 
