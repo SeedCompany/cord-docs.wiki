@@ -1,6 +1,17 @@
 # Written Approach
+
+## Sub-Methodologies
 - Paratext
 - Other Written (plan to add a description field when a user selects Other)
+
+## Methodology Steps
+- Written
+- Exegesis & First Draft
+- Team Check
+- Community Testing
+- Back Translation
+- Consultant Check
+- Completed
 
 # Oral Translation Approach
 - Render
