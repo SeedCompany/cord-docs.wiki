@@ -1,6 +1,4 @@
-# PR Code Review Process
-
-## Performing a Code Review
+# Performing a Code Review
 
 The easiest way to perform a code review is to take a look at things one commit at a time.  GitHub makes this easy; simply navigate to the Commits Tab:
 
@@ -26,7 +24,7 @@ Before clicking on "Submit Review" you would pick one of the three options:
 
 Note that there are times when a Senior Developer will tag Entry or Mid devs to perform a code review.  In this case the Senior is likely just wanting others to be aware of the changes that were made, and thus comments in the code review become more of an opportunity for the less experienced Dev to ask the Senior Developer questions.  The end response of the reviewer would then just be a "Comment" or "Approve" choice upon review submission.
 
-## Receiving a Code Review
+# Receiving a Code Review
 
 The goal here is to sharpen each other and become together devs together; don't fret if there are a lot of comments!  More specifically, the goal of the reviewer is to make sure that the final result adheres to the standards we have in our codebases.  The end result should be a consistent style of coding across all developers that makes for a fluid and readable codebase.
 
