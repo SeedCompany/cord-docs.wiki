@@ -30,4 +30,4 @@ The goal here is to sharpen each other and become together devs together; don't 
 
 If you receive a suggestion you can make the changes in a subsequent commit and then mark the comment as resolved.  There's no need to comment or react to every suggestion unless you have a specific question or comment about it.  Once all the comments are resolved with either an explanation of why it doesn't need changed, or an actual commit to fix the issue, then you can request another review on the codebase.  Sometimes multiple rounds of reviews are necessary...and that's okay!
 
-After the reviewer(s) has given a thumbs up on the entire PR via an approval then it is the developer's responsibility to actually click on the "Merge Pull Request" button so that the code is merged into the `develop` branch.
+After the reviewer(s) has given a thumbs up on the entire PR via an approval, then it is the developer's responsibility to actually click on the "Merge Pull Request" button so that the code is merged into the `develop` branch.
