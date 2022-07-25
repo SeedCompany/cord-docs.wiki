@@ -1,5 +1,7 @@
 # PR Code Review Process
 
+## Performing a Code Review
+
 The easiest way to perform a code review is to take a look at things one commit at a time.  GitHub makes this easy; simply navigate to the Commits Tab:
 
 ![image](https://user-images.githubusercontent.com/1914742/180837708-f35f0588-8f9b-42b0-8c9f-08db344b4f33.png)
@@ -24,12 +26,10 @@ Before clicking on "Submit Review" you would pick one of the three options:
 
 Note that there are times when a Senior Developer will tag Entry or Mid devs to perform a code review.  In this case the Senior is likely just wanting others to be aware of the changes that were made, and thus comments in the code review become more of an opportunity for the less experienced Dev to ask the Senior Developer questions.  The end response of the reviewer would then just be a "Comment" or "Approve" choice upon review submission.
 
+## Receiving a Code Review
 
+The goal here is to sharpen each other and become together devs together; don't fret if there are a lot of comments!  More specifically, the goal of the reviewer is to make sure that the final result adheres to the standards we have in our codebases.  The end result should be a consistent style of coding across all developers that makes for a fluid and readable codebase.
 
+If you receive a suggestion you can make the changes in a subsequent commit and then mark the comment as resolved.  There's no need to comment or react to every suggestion unless you have a specific question or comment about it.  Once all the comments are resolved with either an explanation of why it doesn't need changed, or an actual commit to fix the issue, then you can request another review on the codebase.  Sometimes multiple rounds of reviews are necessary...and that's okay!
 
-
-
-[4:33](https://seedcompany.slack.com/archives/D032BGPCF9P/p1658349215585209)
-For that I’d select Approve.
-[4:33](https://seedcompany.slack.com/archives/D032BGPCF9P/p1658349229010049)
-If you really want the person to change something then make sure Request changes is selected.
+After the reviewer(s) has given a thumbs up on the entire PR via an approval then it is the developer's responsibility to actually click on the "Merge Pull Request" button so that the code is merged into the `develop` branch.
