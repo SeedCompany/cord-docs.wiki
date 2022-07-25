@@ -37,7 +37,7 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 ## Coding Practices
 * [Coding Standards](https://github.com/SeedCompany/cord-docs/wiki/Coding-Standards)
 * [PR Checklist](https://github.com/SeedCompany/cord-docs/wiki/PR-Checklist)
-* [PR Code Review Process] (https://github.com/SeedCompany/cord-docs/wiki/PR-Code-Review-Process)
+* [PR Code Review Process](https://github.com/SeedCompany/cord-docs/wiki/PR-Code-Review-Process)
 
 ## Additional Reference
 * [Project Board](https://github.com/orgs/SeedCompany/projects/4)
