@@ -34,10 +34,14 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Field Project Manager Checklist for Entering Field Operations Process Data in CORD Field 3.0](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98d4144d-0c23-4738-9fec-ae83558d2da8%7D&action=view&wdLOR=c04D668D7-780A-42DD-841A-8DAA8C34F942&wdAccPdf=0&wdparaid=2067452A&cid=b27c177b-0a11-4a52-8789-de48ac594a18)
 * [Field Technology CORD Field Training Videos](https://sites.google.com/tsco.org/fieldtechnology/digital-training-library/cord-field-training?authuser=0)
 
+## Coding Practices
+* Coding Standards (https://github.com/SeedCompany/cord-docs/wiki/Coding-Standards)
+* [PR Checklist](https://github.com/SeedCompany/cord-docs/wiki/PR-Checklist)
+* 
+
 ## Additional Reference
 * [Project Board](https://github.com/orgs/SeedCompany/projects/4)
 * [On Boarding Checklist](https://github.com/SeedCompany/cord-docs/wiki/On-Boarding-Checklist)
-* [PR Checklist](https://github.com/SeedCompany/cord-docs/wiki/PR-Checklist)
 * [Run CORD locally with Docker](https://github.com/SeedCompany/cord-docs/wiki/Run-CORD-locally-with-Docker)
 * [Neo4j via Docker](https://github.com/SeedCompany/cord-docs/wiki/Neo4j-via-Docker)
 * [GraphQL Queries](https://github.com/SeedCompany/cord-docs/wiki/GraphQL-Queries)  
