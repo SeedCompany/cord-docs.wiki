@@ -28,7 +28,10 @@
 > > > - export AWS_SDK_LOAD_CONFIG=true
 > > > - export NODE_ENV=development
 > > > - export PATH="/usr/local/sbin:$PATH"
-5. Install below software using the following brew commands from a new terminal window
+5. If needed, remove any global NPM installs by running the following commands:
+- `sudo rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}`
+- `sudo bash -c "rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}"`
+6. Install below software using the following brew commands from a new terminal window
 - `brew install git`
 - `brew install hub`
 - `brew install node`
@@ -38,8 +41,5 @@
 - `brew install --cask authy`
 - `brew install --cask rectangle`
 - `brew install --cask gitify`
-6. If needed, remove any global NPM installs by running the following commands:
-- `sudo rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}`
-- `sudo bash -c "rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}"`
 7. 
 8. 
