@@ -26,7 +26,7 @@
 > > - `plugins=(git docker github brew direnv docker-compose yarn fzf zsh-interactive-cd)`
 > #### .zshrc 
 > > - After completing the oh-my-zsh install open the .zshrc file and add the following exports to the file. Be sure to save the file:
-> > > - export EDITOR=code # whatever your ide binary is
+> > > - export EDITOR=code # whatever your ide binary is such as webstorm64 or code
 > > > - export NODE_NO_WARNINGS=1 # optional
 > > > - export AWS_SDK_LOAD_CONFIG=true
 > > > - export NODE_ENV=development
