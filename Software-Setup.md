@@ -41,8 +41,11 @@
 - `brew install yarn`
 - `brew install gpg`
 - `brew install stripe/stripe-cli/stripe`
+- `brew install awscli`
 - `brew install --cask authy`
 - `brew install --cask rectangle`
 - `brew install --cask gitify`
+- `brew install --cask sfdx`
+- `brew install --cask docker`
 7. 
 8. 
