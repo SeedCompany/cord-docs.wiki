@@ -7,6 +7,9 @@
 > 3. Agree to a license agreement and wait for the installation process to complete. It might take a while.
 3. Check if Homebrew is already installed; from your terminal window run `brew -v`.  If not found, then download and install Homebrew by running the following command:
 > - `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` or copying from the Homebrew website, [here](https://brew.sh/)
+> > - To update Homebrew, run brew update in Terminal
+> > - To find out what packages need updating, run brew outdated in Terminal 
+> > - To update a specific package, run brew update package name in Terminal. 
 4. Ensure you have zsh shell and oh-my-zsh shell installed; In order to install oh-my-zsh you will first need to install Zsh 
 - from your terminal window run `zsh --version` to confirm whether Zsh has been installed. 
 > - If Zsh has been installed verify you have a .zshrc file in your home directory. 
