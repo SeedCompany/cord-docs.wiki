@@ -7,14 +7,14 @@
 > 3. Agree to a license agreement and wait for the installation process to complete. It might take a while.
 3. Ensure you have zsh shell and oh-my-zsh shell installed; 
 - from your terminal window run `zsh --version` to confirm. You should have a .zshrc and .oh-my-zsh file in your home directory.
-#Zsh
+## Zsh
 - If Zsh is not installed, skip ahead to step #4 and then return here to complete step #3.
 > - Once Homebrew is verified to be installed, run the following command to install Zsh: `brew install zsh`
 - Verify Zsh is set as your default shell; run `echo $SHELL` from a new terminal to confirm.  Expected result: `/usr/local/bin/zsh` or similar
 > - If Zsh is not your default, make it your default by running the following command: `chsh -s $(which zsh)`
 > - Confirm Zsh is now your default by re-running the command `echo $SHELL`;  Expected result: `/usr/local/bin/zsh` or similar
 > - You can also test by running the command `$SHELL --version`; Expected result: `zsh 5.9` or similar
-#Oh-My-ZSH
+## Oh-My-Zsh
 - Once Zsh has been installed and is the default shell you can install Oh-My-Zsh by running the following command: `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
 4. Check if Homebrew is already installed; from your terminal window run `brew -v`.  If not found, then download and install Homebrew by running the following command:
 > - `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
