@@ -16,10 +16,17 @@
 > - You can also test by running the command `$SHELL --version`; Expected result: `zsh 5.9` or similar
 > #### Oh-My-Zsh
 - Once Zsh has been installed and is the default shell you can install Oh-My-Zsh by running the following command: `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
-4. Check if Homebrew is already installed; from your terminal window run `brew -v`.  If not found, then download and install Homebrew by running the following command:
-> - `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` or copying from the Homebrew website, [here](https://brew.sh/)
 > - Once installed you can add plugins as desired to your .zshrc file; Suggested plugins include:
 > > - `plugins=(git docker github brew direnv docker-compose yarn fzf zsh-interactive-cd)`
+> #### .zshrc 
+> > - After completing the oh-my-zsh install open the .zshrc file and add the following exports to the file:
+> > > - export EDITOR=code # whatever your ide binary is
+> > > - export NODE_NO_WARNINGS=1 # optional
+> > > - export AWS_SDK_LOAD_CONFIG=true
+> > > - export NODE_ENV=development
+> > > - export PATH="/usr/local/sbin:$PATH"
+4. Check if Homebrew is already installed; from your terminal window run `brew -v`.  If not found, then download and install Homebrew by running the following command:
+> - `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` or copying from the Homebrew website, [here](https://brew.sh/)
 5. If needed, remove any global NPM installs by running the following commands:
 - `sudo rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}`
 - `sudo bash -c "rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}"`
