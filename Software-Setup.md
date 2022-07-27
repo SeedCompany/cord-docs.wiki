@@ -1,13 +1,20 @@
 # Software Setup Instructions
-1. Check if Xcode Command Line Tools is installed on your Mac; from your terminal window run the following command, `xcode-select -p`. This will return the path to the tool if CLT is already installed. 
+1. Update your system by running the following command, `softwareupdate --all --install --force`
+2. Check if Xcode Command Line Tools is installed on your Mac; from your terminal window run the following command, `xcode-select -p`. This will return the path to the tool if CLT is already installed. 
 - If not already installed then:
 > 1. Open Terminal and type the following command: xcode-select --install
 > 2. In the new dialog window, confirm you want to install the Xcode tools
 > 3. Agree to a license agreement and wait for the installation process to complete. It might take a while.
- 
-2. Ensure you have zsh shell and oh-my-zsh shell installed; 
+3. Ensure you have zsh shell and oh-my-zsh shell installed; 
 - from your terminal window run `zsh --version` to confirm. You should have a .zshrc and .oh-my-zsh file in your home directory.
-- Verify Zsh is set as your default shell; run echo $SHELL from a new terminal to confirm.  Expected result: `/usr/local/bin/zsh` or similar
-3. Check if Homebrew is already installed; from your terminal window run `brew -v`.  If not found, then download and install Homebrew 
-4. Go to Apollo Studio [here](https://studio.apollographql.com/org/seed-company/graphs)
-5. Click the `+ New Graph` button.
+- Verify Zsh is set as your default shell; run `echo $SHELL` from a new terminal to confirm.  Expected result: `/usr/local/bin/zsh` or similar
+-> If Zsh is not your default, make it your default by running the following command: `chsh -s $(which zsh)`
+-> Confirm Zsh is now your default by re-running the command `echo $SHELL`;  Expected result: `/usr/local/bin/zsh` or similar
+-> You can also test by running the command `$SHELL --version`; Expected result: `zsh 5.9` or similar
+
+4. Check if Homebrew is already installed; from your terminal window run `brew -v`.  If not found, then download and install Homebrew 
+5. If needed, remove any global NPM installs by running the following commands:
+- `sudo rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}`
+- `sudo bash -c "rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}"`
+6. Go to Apollo Studio [here](https://studio.apollographql.com/org/seed-company/graphs)
+7. Click the `+ New Graph` button.
