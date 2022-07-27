@@ -17,11 +17,11 @@
 > #### Oh-My-Zsh
 - Once Zsh has been installed and is the default shell you can install Oh-My-Zsh by running the following command: `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
 4. Check if Homebrew is already installed; from your terminal window run `brew -v`.  If not found, then download and install Homebrew by running the following command:
-> - `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` or copying from [here](https://brew.sh/)
+> - `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"` or copying from the Homebrew website, [here](https://brew.sh/)
 > - Once installed you can add plugins as desired to your .zshrc file; Suggested plugins include:
 > > - `plugins=(git docker github brew direnv docker-compose yarn fzf zsh-interactive-cd)`
 5. If needed, remove any global NPM installs by running the following commands:
 - `sudo rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}`
 - `sudo bash -c "rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}"`
-6. Go to Apollo Studio [here](https://studio.apollographql.com/org/seed-company/graphs)
-7. Click the `+ New Graph` button.
+6. 
+7. 
