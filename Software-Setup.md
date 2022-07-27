@@ -17,7 +17,7 @@
 > #### Zsh
 - If Zsh is not installed run the following command to install Zsh: `brew install zsh`
 - Verify Zsh is set as your default shell; run `echo $SHELL` from a new terminal to confirm.  Expected result: `/usr/local/bin/zsh` or similar
-> - If Zsh is not your default, make it your default by running the following command: `chsh -s $(which zsh)`
+> - If Zsh is not your default, make it your default by running the following command: `chsh -s $(which zsh)` or run the following command specifying the correct shell to use, e.g. `chsh -s /usr/local/bin/zsh`
 > - Confirm Zsh is now your default by re-running the command `echo $SHELL`;  Expected result: `/usr/local/bin/zsh` or similar
 > - You can also test by running the command `$SHELL --version`; Expected result: `zsh 5.9` or similar
 > #### Oh-My-Zsh
