@@ -8,9 +8,9 @@
 3. Ensure you have zsh shell and oh-my-zsh shell installed; 
 - from your terminal window run `zsh --version` to confirm. You should have a .zshrc and .oh-my-zsh file in your home directory.
 - Verify Zsh is set as your default shell; run `echo $SHELL` from a new terminal to confirm.  Expected result: `/usr/local/bin/zsh` or similar
--> If Zsh is not your default, make it your default by running the following command: `chsh -s $(which zsh)`
--> Confirm Zsh is now your default by re-running the command `echo $SHELL`;  Expected result: `/usr/local/bin/zsh` or similar
--> You can also test by running the command `$SHELL --version`; Expected result: `zsh 5.9` or similar
+> - If Zsh is not your default, make it your default by running the following command: `chsh -s $(which zsh)`
+> - Confirm Zsh is now your default by re-running the command `echo $SHELL`;  Expected result: `/usr/local/bin/zsh` or similar
+> - You can also test by running the command `$SHELL --version`; Expected result: `zsh 5.9` or similar
 
 4. Check if Homebrew is already installed; from your terminal window run `brew -v`.  If not found, then download and install Homebrew 
 5. If needed, remove any global NPM installs by running the following commands:
