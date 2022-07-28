@@ -46,3 +46,6 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Neo4j via Docker](https://github.com/SeedCompany/cord-docs/wiki/Neo4j-via-Docker)
 * [GraphQL Queries](https://github.com/SeedCompany/cord-docs/wiki/GraphQL-Queries)  
 * [Project Step Change Details](https://github.com/SeedCompany/cord-docs/wiki/Project-Step-Change-Details)
+
+## New Hire On Boarding 
+* <Add page here>
