@@ -16,6 +16,9 @@
 > - If oh-my-zsh has been installed verify you have a .oh-my-zsh file in your home directory.
 > #### Zsh
 - If Zsh is not installed run the following command to install Zsh: `brew install zsh`
+- After Zsh is installed you will need to add the new binary path to /etc/shells by running the following commands:
+> - 1. ensure user write permissions are added to the /etc/shells file: `sudo chmod u+w /etc/shells`
+> - 2. append the new zsh binary path in /etc/shells: `sudo bash -c "echo $(brew --prefix)/bin/zsh >> /etc/shells"`
 - Verify Zsh is set as your default shell; run `echo $SHELL` from a new terminal to confirm.  Expected result: `/usr/local/bin/zsh` or similar
 > - If Zsh is not your default, make it your default by running the following command: `chsh -s $(which zsh)` or run the following command specifying the correct shell to use, e.g. `chsh -s /usr/local/bin/zsh`
 > - Confirm Zsh is now your default by re-running the command `echo $SHELL`;  Expected result: `/usr/local/bin/zsh` or similar
