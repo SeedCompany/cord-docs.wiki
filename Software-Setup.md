@@ -19,10 +19,8 @@
 - After Zsh is installed you will need to add the new binary path to /etc/shells by running the following commands:
 > - 1. ensure user write permissions are added to the /etc/shells file: `sudo chmod u+w /etc/shells`
 > - 2. append the new zsh binary path in /etc/shells: `sudo bash -c "echo $(brew --prefix)/bin/zsh >> /etc/shells"`
-- Verify Zsh is set as your default shell; run `echo $SHELL` from a new terminal to confirm.  Expected result: `/usr/local/bin/zsh` or similar
-> - If Zsh is not your default, make it your default by running the following command: `chsh -s $(which zsh)` or run the following command specifying the correct shell to use, e.g. `chsh -s /usr/local/bin/zsh`
-> - Confirm Zsh is now your default by re-running the command `echo $SHELL`;  Expected result: `/usr/local/bin/zsh` or similar
-> - You can also test by running the command `$SHELL --version`; Expected result: `zsh 5.9` or similar
+- Once the new binary is listed in shells, set the newly added binary path as your default shell by running the following command: `chsh -s $(brew --prefix)/bin/zsh`
+> - Confirm Zsh is now your default by running the command `echo $SHELL`;  Expected result: should match the binary path just added to shells list
 > #### Oh-My-Zsh
 - Once Zsh has been installed and is the default shell you can install Oh-My-Zsh by running the following command: `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
 > - Once installed you can add plugins as desired to your .zshrc file; Suggested plugins include:
@@ -50,5 +48,3 @@
 - `brew install --cask gitify`
 - `brew install --cask sfdx`
 - `brew install --cask docker`
-7. 
-8. 
