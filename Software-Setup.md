@@ -13,7 +13,7 @@
 4. Ensure you have zsh shell and oh-my-zsh shell installed; In order to install oh-my-zsh you will first need to install Zsh 
 - from your terminal window run `zsh --version` to confirm whether Zsh has been installed. 
 > - If Zsh has been installed verify you have a .zshrc file in your home directory. 
-> - If oh-my-zsh has been installed verify you have a .oh-my-zsh file in your home directory.
+> - If oh-my-zsh has been installed you should see a directory called .oh-my-zsh in your home directory. Inside the .oh-my-zsh directory you should see the oh-my-zsh.sh
 > #### Zsh
 - If Zsh is not installed run the following command to install Zsh: `brew install zsh`
 - After Zsh is installed you will need to add the new binary path to /etc/shells by running the following commands:
