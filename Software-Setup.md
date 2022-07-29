@@ -1,4 +1,31 @@
 # Software Setup Instructions
+
+```zsh
+# Install Homebrew
+which brew || /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
+# Install packages
+brew install zsh git hub gpg fzf node yarn stripe/stripe-cli/stripe awscli
+
+# Change default shell to homebrew zsh
+sudo chmod u+w /etc/shells
+sudo bash -c "echo $(brew --prefix)/bin/zsh >> /etc/shells"
+
+# Install ohmyzsh & set plugins
+sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+sed -i'' -e 's/^plugins=\(.*\)/plugins=(git docker github brew direnv docker-compose yarn fzf zsh-interactive-cd)/' ~/.zshrc
+
+# Necessary global env vars
+cat <<EOT >> ~/.zshrc
+export NODE_NO_WARNINGS=1 # optional
+export AWS_SDK_LOAD_CONFIG=true
+export NODE_ENV=development
+EOT
+
+# Good dev GUI apps
+for app in authy rectangle gitify sfdx docker; do brew install --cask $app; done
+```
+
 1. Update your system by running the following command, `softwareupdate --all --install --force`
 2. Check if Xcode Command Line Tools is installed on your Mac; from your terminal window run the following command, `xcode-select -p`. This will return the path to the tool if CLT is already installed. 
 - If not already installed then:
@@ -31,7 +58,7 @@
 > > > - export NODE_NO_WARNINGS=1 # optional
 > > > - export AWS_SDK_LOAD_CONFIG=true
 > > > - export NODE_ENV=development
-> > > - export PATH="/usr/local/sbin:$PATH"
+> > > - export PATH="$(brew --prefix)/sbin:$PATH"
 5. If needed, remove any global NPM installs by running the following commands:
 - `sudo rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}`
 - `sudo bash -c "rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/{npm*,node*,man1/node*}"`
