@@ -45,7 +45,7 @@
   - > Could not symlink share/systemtap/tapset/node.stp
   - > /usr/local/share/systemtap/tapset is not writable.
   - then you may not actually be the owner of the directory in question.  If this is the case then run the following command per whatever directory is in the error message:
-  - > sudo chown -R <username>:admin /usr/local/share/systemtap
+  - > sudo chown -R g+w /usr/local/share/systemtap
 - `brew install yarn`
 - `brew install gpg`
 - `brew install stripe/stripe-cli/stripe`
