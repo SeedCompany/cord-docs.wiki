@@ -7,6 +7,9 @@ which brew || /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homeb
 # Install packages
 brew install zsh git hub gpg fzf node yarn stripe/stripe-cli/stripe awscli
 
+# Create AWS config file as AWS nodejs lib requires it when AWS_SDK_LOAD_CONFIG=true
+aws configure set region us-east-2
+
 # Change default shell to homebrew zsh
 sudo chmod u+w /etc/shells
 sudo bash -c "echo $(brew --prefix)/bin/zsh >> /etc/shells"
