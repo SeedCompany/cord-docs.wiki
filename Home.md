@@ -49,4 +49,4 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 
 ## New Hire On Boarding 
 * [Environment Software Setup](https://github.com/SeedCompany/cord-docs/wiki/Environment-Software-Setup)
-* [Configure .config]()
+* [Configuring Git](https://github.com/SeedCompany/cord-docs/wiki/Configure-.gitconfig-file)
