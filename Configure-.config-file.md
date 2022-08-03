@@ -1,4 +1,4 @@
-[user]
+```[user]
   name = <yourNameHere>
   email = <yourEmailHere>@tsco.org
 [merge]
@@ -21,3 +21,4 @@
 [pager]
   branch = false
   log = false
+```
