@@ -1,3 +1,13 @@
+## Using Git Documentation
+*You will need to create a `.gitconfig` file in your user home directory.  Follow the link below to take you to the Git page with the commands.*  
+
+[First Time Git configuration setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
+
+## Add manually:
+*You could also manually create the file in your User directory and then add the configuration settings manually.* 
+run `touch .gitconfig` in your User directory and open in IDE
+
+Then add the following:
 ```
 [user]
   name = <yourNameHere>
