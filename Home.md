@@ -48,4 +48,4 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Project Step Change Details](https://github.com/SeedCompany/cord-docs/wiki/Project-Step-Change-Details)
 
 ## New Hire On Boarding 
-* [Software Setup](https://github.com/SeedCompany/cord-docs/wiki/Software-Setup)
+* [Environment Software Setup](https://github.com/SeedCompany/cord-docs/wiki/Software-Setup)
