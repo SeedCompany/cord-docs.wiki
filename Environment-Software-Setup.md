@@ -4,6 +4,22 @@
 # Install Homebrew
 which brew || /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
+# Check if it's arm processor (Mac M1 or higher)
+if [[ $(uname -p) == 'arm' ]]; then
+  eval "$(/opt/homebrew/bin/brew shellenv)"
+fi
+
+# Attempt to get env vars new data (if changed)
+source ~/.zshrc || true
+source ~/.zprofile || true
+
+# Check if Homebrew installed and make sure it's callable for next steps
+if ! brew -v ; then
+  echo "Problem finding brew. Please restart your terminal and try again"
+  exit 2
+fi
+
+
 # Install packages
 brew install zsh git hub gpg fzf node yarn stripe/stripe-cli/stripe awscli
 
