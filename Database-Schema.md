@@ -1,6 +1,104 @@
 # Database Schema
 
-The database schema is defined in a Lucidchart document [here](https://www.lucidchart.com/invitations/accept/6522794a-cfe9-4157-94b2-1124e75fda98).
+```mermaid
+flowchart LR
+
+%% Interfaces
+BaseNode{{BaseNode}}
+Engagement{{Engagement}}
+Engagement -.- LanguageEngagement & InternshipEngagement
+FileNode{{FileNode}}
+FileNode -.- Directory & File & FileVersion
+PeriodicReport{{PeriodicReport}}
+PeriodicReport -.- NarrativeReport & FinancialReport & ProgressReport
+Changeset{{Changeset}}
+Changeset -.-> ProjectChangeRequest
+
+%% Relationships
+
+User -- knownLanguage --> Language
+User -- organization --> Organization
+User -- location --> Location
+
+Language -- ethnologue --> EthnologueLanguage
+
+Project -- engagement --> Engagement
+
+Project -- budget --> Budget
+Budget -- record --> BudgetRecord
+BudgetRecord -- organization --> Organization
+Budget -- universalTemplateFileNode --> File
+
+Project -- member --> ProjectMember
+ProjectMember -- user --> User
+
+Engagement -- ceremony --> Ceremony
+
+LanguageEngagement -- language --> Language
+LanguageEngagement -- PartnershipProducingMedium --> Partnership
+LanguageEngagement -- pnpNode --> File
+LanguageEngagement -- product --> Product
+Product -- produces --> Producible
+Product -- unspecifiedScripture --> UnspecifiedScripturePortion
+Product -- scriptureReferences --> ScriptureRange
+
+InternshipEngagement -- intern --> User
+InternshipEngagement -- mentor --> User
+InternshipEngagement -- countryOfOrigin --> Location
+LanguageEngagement -- growthPlanNode --> File
+
+Project -- report --> NarrativeReport & FinancialReport
+Engagement -- report --> ProgressReport
+PeriodicReport -- reportFileNode --> File
+
+Project -- rootDirectory --> Directory
+Project -- primaryLocation --> Location
+Project -- marketingLocation --> Location
+Project -- otherLocations --> Location
+Project -- fieldRegion --> FieldRegion
+Project -- owningOrganization --> Organization
+
+FileVersion -- parent --> File
+File -- parent ---> Directory
+FileNode -- createdBy --> User
+
+Location -- fundingAccount --> FundingAccount
+Location -- defaultFieldRegion --> FieldRegion
+
+Project -- partnership --> Partnership
+Partnership -- partner --> Partner
+Partnership -- agreementNode ---> File
+Partnership -- mouNode ---> File
+Partner -- organization --> Organization
+Partner -- pointOfContact --> User
+
+FieldRegion -- zone --> FieldZone
+FieldRegion -- director --> User
+FieldZone -- director --> User
+
+BaseNode --> Property
+
+User -- pinned --> BaseNode
+
+BaseNode -- post --> Post
+
+ProgressReport -- progress --> ProductProgress
+Product -- progress --> ProductProgress
+ProductProgress -- step --> StepProgress
+
+ProgressReport -- summary --> ProgressSummary
+
+Project -- changeset --> ProjectChangeRequest
+BaseNode -- changeset --> Changeset
+Changeset -- changeset --> Property
+
+User -- education --> Education
+User -- unavailability --> Unavailability
+
+BaseNode -- commentThread --> CommentThread
+CommentThread -- creator ---> User
+CommentThread -- comment --> Comment
+```
 
 ## Database Engine
 
