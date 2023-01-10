@@ -1,19 +1,19 @@
 * First go to the root folder of your `cord-api-v3` project in the terminal
 * Next make sure you have a sibling file in `cord-dev-v3` at the root level called "docker-compose.override.yml" with the following contents:
-***
+    ```yaml
  	version: '3.7'
  	services:
  	  db:
- 	    # Mount and persist database data
+        # Mount and persist database data
  	    volumes:
  	      - ./data:/var/lib/neo4j/data
  	    environment:
  	      NEO4J_dbms_security_auth__enabled: 'false'
-	
-* Start the db using "docker-compose up db"; if this works then you have a working container (otherwise troubleshoot)
-* Stop the db using "docker-compose down"
+    ```
+* Start the db using `docker-compose up db`; if this works then you have a working container (otherwise troubleshoot)
+* Stop the db using `docker-compose down`
 * Copy an old version of the db down from AWS by running this script; make sure you replace the two instances of {ask_for_path} below with the real path after asking another dev for it
-***
+    ```bash
  	dumps=./data/dumps
  	latestBackupPath=$(aws s3 ls s3://{ask_for_path}/ --recursive | sort | tail -n 1 | awk '{ print  }')
  	
@@ -21,10 +21,10 @@
  	backup=$(basename $latestBackupPath .tar.gz)
  	echo "Restoring DB from $backup"
  	aws s3 cp s3://{ask_for_path}/$latestBackupPath $dumps/$backupFile
-
+   ```
 * Run "dco run db /bin/bash"
 * Run the following script to extract the copied db and restore it within your docker db instance; make sure to replace {filename} below with the actual filename from the extraction:
-***
+    ```bash
  	dumps=./data/dumps
  	latestBackupPath={filename}.tar.gz
  	
@@ -37,5 +37,5 @@
  	  bin/neo4j-admin restore --database=$(basename $dbDir) --from=$dbDir --move --force
  	done
  	rm -rf $dumps/$backup
-
+    ```
 * Note this last step could take up to 20 minutes or so depending on your local environment
