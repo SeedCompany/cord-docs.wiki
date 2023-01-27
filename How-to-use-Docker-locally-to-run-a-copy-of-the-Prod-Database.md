@@ -1,5 +1,5 @@
 * First go to the root folder of your `cord-api-v3` project in the terminal
-* Next make sure you have a sibling file in `cord-dev-v3` at the root level called "docker-compose.override.yml" with the following contents:
+* Next make sure you have a sibling file in `cord-api-v3` at the root level called "docker-compose.override.yml" with the following contents:
     ```yaml
  	version: '3.7'
  	services:
