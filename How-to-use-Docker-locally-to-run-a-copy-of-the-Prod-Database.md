@@ -18,7 +18,6 @@
  	latestBackupPath=$(aws s3 ls s3://{ask_for_path}/ --recursive | sort | tail -n 1 | awk '{ print  }')
  	
  	backupFile=$(basename $latestBackupPath)
- 	echo "Restoring DB from $backup"
  	aws s3 cp s3://{ask_for_path}/$latestBackupPath $dumps/$backupFile
    ```
 * Run "dco run db /bin/bash"
