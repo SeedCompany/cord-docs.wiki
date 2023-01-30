@@ -15,7 +15,7 @@
 * Copy an old version of the db down from AWS by running this script; make sure you replace the two instances of {ask_for_path} below with the real path after asking another dev for it
     ```bash
  	dumps=./data/dumps
- 	latestBackupPath=$(aws s3 ls s3://{ask_for_path}/ --recursive | sort | tail -n 1 | awk '{ print 4 }')
+ 	latestBackupPath=$(aws s3 ls s3://{ask_for_path}/ --recursive | sort | tail -n 1 | awk '{ print $4 }')
  	
  	backupFile=$(basename $latestBackupPath)
  	aws s3 cp s3://{ask_for_path}/$latestBackupPath $dumps/$backupFile
