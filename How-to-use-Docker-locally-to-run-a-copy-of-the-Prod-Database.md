@@ -13,7 +13,6 @@
 * Start the db using `docker-compose up db`; if this works then you have a working container (otherwise troubleshoot)
 * Stop the db using `docker-compose down`. You can open a second terminal to do this or press `control + c` in the current terminal and then run the command
 * Copy an old version of the db down from AWS by running this script; make sure you replace the two instances of {ask_for_path} below with the real path after asking another dev for it
-> the file will a long file name that starts with `s3://` and ends with `.tar.gz`
     ```bash
  	dumps=./data/dumps
  	latestBackupPath=$(aws s3 ls s3://{ask_for_path}/ --recursive | sort | tail -n 1 | awk '{ print $4 }')
@@ -23,6 +22,7 @@
    ```
 * Run "dco run db /bin/bash"
 * Run the following script to extract the copied db and restore it within your docker db instance; make sure to replace {filename} below with the actual filename from the extraction:
+> the filename will start with `s3://` and end with `.tar.gz`
     ```bash
  	dumps=./data/dumps
  	latestBackupPath={filename}.tar.gz
