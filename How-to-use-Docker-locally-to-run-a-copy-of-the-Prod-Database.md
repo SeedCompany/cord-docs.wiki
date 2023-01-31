@@ -36,7 +36,7 @@
  	done
  	rm -rf $dumps/$backup
     ```
-* Note this last step could take up to 20 minutes or so depending on your local environment
+* Note this last step could take up to 30 minutes or so depending on your local environment
 
 * After this completes you can type `exit` to leave the neo4j shell
 
@@ -45,3 +45,5 @@
 ```
 docker-compose up db
 ```
+
+* At this point you should be able to start `cord-api-v3` and then `cord-field` successfully, and log into your localhost as admin
