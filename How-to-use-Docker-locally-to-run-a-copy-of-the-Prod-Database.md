@@ -22,10 +22,7 @@
    ```
 * Run "dco run db /bin/bash"
 * Run the following script to extract the copied db and restore it within your docker db instance; make sure to replace {filename} below with the actual filename from the extraction:
-
-> the filename will start with `s3://` and end with `.tar.gz`
-
-
+* The filename will start with `s3://` and end with `.tar.gz`
     ```bash
  	dumps=./data/dumps
  	latestBackupPath={filename}.tar.gz
