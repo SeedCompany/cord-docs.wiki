@@ -39,3 +39,9 @@
 * Note this last step could take up to 20 minutes or so depending on your local environment
 
 * After this completes you can type `exit` to leave the neo4j shell
+
+* Now you can fire up the database within your Docker container:
+
+```
+docker-compose up db
+```
