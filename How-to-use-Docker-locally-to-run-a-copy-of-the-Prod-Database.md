@@ -20,7 +20,7 @@
  	backupFile=$(basename $latestBackupPath)
  	aws s3 cp s3://{ask_for_path}/$latestBackupPath $dumps/$backupFile
    ```
-* Run "dco run db /bin/bash"
+* Run "dco run db /bin/bash". Once executed it should start a NEO4J shell
 * Run the following script to extract the copied db and restore it within your docker db instance; make sure to replace {filename} below with the actual filename from the extraction:
 * The filename will start with `s3://` and end with `.tar.gz`
     ```bash
