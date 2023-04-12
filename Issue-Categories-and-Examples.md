@@ -5,6 +5,8 @@ This page functions as a reference to the different types of production support 
 
 # Process
 ## Language Management
+* Requests for any change to a language (population, name, etc.)
+  * All requests should be directed to Roger
 ## Partner Management
 * Request for a new partner to be added
   * Needs to go through the FA/LFA on the project
