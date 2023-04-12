@@ -4,16 +4,17 @@ This page functions as a reference to the different types of production support 
 ## New User | Role Change
 
 # Process
-## Project Team Management
+## Language Management
+## Partner Management
 ## PnP Issues
 ## Project | Engagement Management
-## Language Management
+## Project Team Management
 ## Other
 
 # System
-## DOMO Issues
 ## Authorization | Permission Issues
 ## Data Issues
+## DOMO Issues
 ## PnP Issues
 ## UI Issues
 ## Other
