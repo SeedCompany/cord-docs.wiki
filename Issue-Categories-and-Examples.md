@@ -24,6 +24,12 @@ This page functions as a reference to the different types of production support 
 
 # System
 ## Authorization | Permission Issues
+* User unable to see, edit, select, approve, etc. something they think they should be able to
+  * First verify with that the specific role should have the requested permission
+    * Check [these documents]
+    * If still unclear reach out to the Product Owners
+  * Need to check the permissions for that person’s role in the API policies
+    * Remember to check project vs global scope
 ## Data Issues
 ## DOMO Issues
 ## PnP Issues
