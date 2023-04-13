@@ -26,7 +26,7 @@ This page functions as a reference to the different types of production support 
   * A possible solution is to download the original PnP Planning spreadsheet and then just re-upload it
   * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
 ## Project | Engagement Management
-* Budget cards not showing monthly/quarterly records
+* Financial Reports card not showing monthly/quarterly records
   * Check `Financial Reporting Frequency` prompt under managing partnership has been selected (Monthly/Quarterly)
 * Delete language engagement
   * If the project is in `Development` a Project Manager should be able to remove a language engagement
