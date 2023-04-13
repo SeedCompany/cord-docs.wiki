@@ -18,7 +18,7 @@ This page functions as a reference to the different types of production support 
 * Request for a new partner to be added
   * Needs to go through the FA/LFA on the project
 ## PnP Issues
-* Scripture Goal showing up as unidentifiable (e.g. Isa 34/1131 vs Isa 10:1-34)
+* Scripture Goal showing up as unidentifiable (e.g. Isa 34/1292 vs Isa 10:1-34)
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column
   * If not, the user will need to delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet
 * Empty Goals
