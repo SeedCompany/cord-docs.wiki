@@ -7,6 +7,10 @@ This page functions as a reference to the different types of production support 
   * If it's a new user they need to sign up for an account in CordField; this will allow them to login but see nothing
   * Once the their account exists the appropriate role(s) can be given 
 # Process
+## Domo Issue
+* After uploading Progress Report DOMO continues to show an "Outdated" flag for the project
+  * It's possible that the PnP Year & Quarter date versus the Fiscal Year & Quarter of the current date is greater than 45 days
+  * DOMO will flag a project as "Outdated" when the difference between the uploaded PnP Year & Quarter date and the Fiscal Year & Quarter of the current date is more than 45 days old
 ## Language Management
 * Requests for any change to a language (population, name, etc.)
   * All requests should be directed to Roger
@@ -17,6 +21,10 @@ This page functions as a reference to the different types of production support 
 * Scripture Goal showing up as unidentifiable (e.g. Isa 34/1131 vs Isa 10:1-34)
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column
   * If not, the user will need to delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet
+* Empty Goals
+  * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration)
+  * A possible solution is to download the original PnP Planning spreadsheet and then just re-upload it
+  * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
 ## Project | Engagement Management
 * Budget cards not showing monthly/quarterly records
   * Check `Financial Reporting Frequency` prompt under managing partnership has been selected (Monthly/Quarterly)
