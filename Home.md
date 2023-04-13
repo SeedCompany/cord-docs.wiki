@@ -22,7 +22,7 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 
 ## Production Support
 * [PnP | Troubleshooting](https://github.com/SeedCompany/cord-docs/wiki/Troubleshooting)
-* [Issue Categories and Examples] (https://github.com/SeedCompany/cord-docs/wiki/Issue-Categories-and-Examples)
+* [Issue Categories and Examples](https://github.com/SeedCompany/cord-docs/wiki/Issue-Categories-and-Examples)
 
 ## Workflow
 * [Workflow | Project](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)
