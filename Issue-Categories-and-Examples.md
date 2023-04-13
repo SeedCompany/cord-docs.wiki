@@ -41,3 +41,8 @@ This page functions as a reference to the different types of production support 
 ## PnP Issues
 ## UI Issues
 ## Other
+* Quarterly progress report community story not accessible (note this should not happen after a fix is in place)
+  * To solve this go to the pertinent quarterly progress report
+  * Use the Admin override to change the status to "In Review"
+  * Go to the story and select the first prompt
+  * Use the Admin override to set the status back to "Approved"
