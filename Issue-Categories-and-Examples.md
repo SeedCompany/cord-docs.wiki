@@ -7,7 +7,7 @@ This page functions as a reference to the different types of production support 
   * If it's a new user they need to sign up for an account in CordField; this will allow them to login but see nothing
   * Once the their account exists the appropriate role(s) can be given 
 # Process
-## Domo Issue
+## Domo Issues
 * After uploading Progress Report DOMO continues to show an "Outdated" flag for the project
   * It's possible that the PnP Year & Quarter date versus the Fiscal Year & Quarter of the current date is greater than 45 days
   * DOMO will flag a project as "Outdated" when the difference between the uploaded PnP Year & Quarter date and the Fiscal Year & Quarter of the current date is more than 45 days old
