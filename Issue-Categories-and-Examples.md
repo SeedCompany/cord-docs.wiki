@@ -18,6 +18,11 @@ This page functions as a reference to the different types of production support 
 * Request for a new partner to be added
   * Needs to go through the FA/LFA on the project
 ## PnP Issues
+* Progress detail is not updating when I upload the PnP progress report for the quarter.
+  * Check to ensure step headers are correct in planning and progress sheet
+  * Check to ensure the PnP project date range in the excel file matches the actual project beginning and end dates.
+  * Check to ensure you notated the correct Qtr in your PnP progress sheet; it should match the quarter for which it was planned in your PnP planning sheet.
+  * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
 * Scripture Goal showing up as unidentifiable (e.g. Isa 34/1292 vs Isa 10:1-34)
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column
   * If not, the user will need to delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet
