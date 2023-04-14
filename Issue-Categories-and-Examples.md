@@ -21,10 +21,11 @@ This page functions as a reference to the different types of production support 
 * Scripture Goal showing up as unidentifiable (e.g. Isa 34/1292 vs Isa 10:1-34)
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column
   * If not, the user will need to delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet
-* Empty Goals
-  * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration)
-  * A possible solution is to download the original PnP Planning spreadsheet and then just re-upload it
-  * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
+* Empty Goals and/or Progress
+  * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
+    * Download the original PnP Planning spreadsheet and then just re-upload it
+      * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
+    * Check the Step Names in the spreadsheet; they must match those of the appropriate methodology or they will not parse correctly.
 ## Project | Engagement Management
 * Financial Reports card not showing monthly/quarterly records
   * Check `Financial Reporting Frequency` prompt under managing partnership has been selected (Monthly/Quarterly)
