@@ -23,6 +23,7 @@ This page functions as a reference to the different types of production support 
   * If not, the user will need to delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet
 * Empty Goals and/or Progress
   * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
+    * Check the version of the spreadsheet (found in the right of the header that contains he project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
     * Download the original PnP Planning spreadsheet and then just re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
