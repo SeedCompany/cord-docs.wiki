@@ -18,6 +18,8 @@ This page functions as a reference to the different types of production support 
 * Request for a new partner to be added
   * Needs to go through the FA/LFA on the project
 ## PnP Issues
+* Cumulative progress is not updating correctly
+
 * Progress detail is not updating when I upload the PnP progress report for the quarter.
   * Check to ensure step headers are correct in planning and progress sheet
   * Check to ensure the PnP project date range in the excel file matches the actual project beginning and end dates.
