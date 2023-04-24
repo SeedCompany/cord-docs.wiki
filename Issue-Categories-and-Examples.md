@@ -19,7 +19,7 @@ This page functions as a reference to the different types of production support 
   * Needs to go through the FA/LFA on the project
 ## PnP Issues
 * Cumulative progress is not updating correctly
-  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress xls cells.
+  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress xls cells.  If data exists, reach out to dev team to debug, otherwise it could be a formula issue and the user should reach out to Harold Good.
 * Progress detail is not updating when I upload the PnP progress report for the quarter.
   * Check to ensure step headers are correct in planning and progress sheet
   * Check to ensure the PnP project date range in the excel file matches the actual project beginning and end dates.
