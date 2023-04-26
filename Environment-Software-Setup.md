@@ -1,5 +1,11 @@
 # Software Setup Instructions
 
+> Create a file called `initial-setup.sh`
+
+> to make it executable run `chmod +x initial-setup.sh`
+
+> run it with `./initial-setup.sh`
+
 ```zsh
 # Install Homebrew
 which brew || /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
