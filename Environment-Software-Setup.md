@@ -1,10 +1,8 @@
 # Software Setup Instructions
 
-> Create a file called `initial-setup.sh`
-
-> to make it executable run `chmod +x initial-setup.sh`
-
-> run it with `./initial-setup.sh`
+> 1. Create a file called `initial-setup.sh` and copy the contents of the script below into it.
+> 2. to make it executable run `chmod +x initial-setup.sh`
+> 3. run it with `./initial-setup.sh`, be sure you are in the correct directory where you create the file when you run this command.
 
 ```zsh
 # Install Homebrew
