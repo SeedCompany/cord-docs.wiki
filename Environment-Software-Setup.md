@@ -1,7 +1,7 @@
 # Software Setup Instructions
 
 > 1. Create a file called `initial-setup.sh` and copy the contents of the script below into it.
-> 2. to make it executable open your terminal and navigate to the directory and run `chmod +x initial-setup.sh`
+> 2. to make it executable open your terminal and navigate to the directory where you created the file and run `chmod +x initial-setup.sh`
 > 3. while still in the directory in your terminal, run the script with `./initial-setup.sh`.
 
 ```zsh
