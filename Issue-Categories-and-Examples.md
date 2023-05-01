@@ -56,7 +56,7 @@ This page functions as a reference to the different types of production support 
 ## Other Issues
 * User tries to update project status to "Approve Suspension" but gets the following message: "This is not an authorized sequence", "Send back for corrections". 
   * Admin can change the status per request to "Approve Suspension". 
-    * The issue is related to projects that have been not up to date with current features; issue should die out with time 
+    * The issue is related to projects that are not up to date with current features; issue should die out with time 
 ## Data Issues
 ## DOMO Issues
 ## PnP Issues
