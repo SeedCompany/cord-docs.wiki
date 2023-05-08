@@ -42,7 +42,7 @@ This page functions as a reference to the different types of production support 
   * If s/he can't see the option it may be because the engagement is marked as `Did Not Develop`; we can change them back to `In Development` and have her/him remove it
   * If a Project is `Active`, `Suspended`, etc. (not `In Development`), we do not delete/remove engagements
   * The engagement can be completed or terminated if it is no longer part of the project, but we want to keep the history that they were included in the project originally
-## Project Team Management
+## Project | Team Management
 ## Other
 
 # System
