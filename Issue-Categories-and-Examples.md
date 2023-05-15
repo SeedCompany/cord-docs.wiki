@@ -3,9 +3,9 @@ This page functions as a reference to the different types of production support 
 # Admin
 ## New User | Role Change
 * Requests for a new user to be added to the system or for an existing user to have a new role assigned:
-  * First need to go through the user's HR Business Partner to affirm that the appropriate NDA's / etc. are signed
-  * If it's a new user, they need to sign up for an account in CordField; this will allow them to log in but see nothing
-  * Once their account exists the appropriate role(s) can be given. 
+  * First, we need to check with the User's HR Business Partner and Manager/Supervisor to confirm that the appropriate NDA's / etc. are signed and that the User has the approval for the role, respectively; 
+  * If it is a new User, they need to sign up for an account in CordField (this will allow them to log in but see/edit nothing);
+  * Once their account exists, the appropriate role(s) can be given. 
 # Process
 ## Domo Issues
 * After uploading Progress Report DOMO continues to show an "Outdated" flag for the project
