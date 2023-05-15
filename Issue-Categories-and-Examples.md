@@ -22,10 +22,10 @@ This page functions as a reference to the different types of production support 
   * Needs to go through the FA/LFA on the project
 ## PnP Issues
 * Cumulative progress is not updating correctly
-  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress xls cells.  If data exists, reach out to dev team to debug, otherwise it could be a formula issue and the user should reach out to Harold Good.
+  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to dev team to debug, otherwise it could be a formula issue and the user should reach out to Harold Good.
 * Progress detail is not updating when I upload the PnP progress report for the quarter.
   * Check to ensure step headers are correct in planning and progress sheet
-  * Check to ensure the PnP project date range in the excel file matches the actual project beginning and end dates.
+  * Check to ensure the PnP project date range in the Excel file matches the actual project beginning and end dates.
   * Check to ensure you notated the correct Qtr in your PnP progress sheet; it should match the quarter for which it was planned in your PnP planning sheet.
   * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
 * Scripture Goal showing up as unidentifiable (e.g. Isa 34/1292 vs Isa 10:1-34)
@@ -33,7 +33,7 @@ This page functions as a reference to the different types of production support 
   * If not, the user will need to delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet
 * Empty Goals and/or Progress
   * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
-    * Check the version of the spreadsheet (found in the right of the header that contains he project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches
+    * Check the version of the spreadsheet (found on the right of the header that contains the project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
     * Download the original PnP Planning spreadsheet and then just re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
@@ -50,8 +50,8 @@ This page functions as a reference to the different types of production support 
 
 # System
 ## Authorization | Permission Issues
-* User unable to see, edit, select, approve, etc. something they think they should be able to
-  * First verify with that the specific role should have the requested permission
+* User unable to see, edit, select, approve, etc. something they think they should be able to:
+  * First verify that the specific role should have the requested permission
     * Check [these documents]
     * If still unclear reach out to the Product Owners
   * Need to check the permissions for that person’s role in the API policies
