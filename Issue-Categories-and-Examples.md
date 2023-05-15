@@ -38,12 +38,11 @@ This page functions as a reference to the different types of production support 
 * Requests for any change to a language (population, name, etc.)
   * All requests should be directed to Roger Hanggi.
 * Removing a language:
-    * If the language is "In Development", the FPM should be able to remove the Language Engagements; the FPM might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; change to project back to "In Development" and have the FPM remove the Language Engagement.
-    * If the Project is "Active", "Suspended", etc. (not in development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; we want to keep the history that they were included in the project originally.* Delete language engagement
-  * If the project is in `Development` a Project Manager should be able to remove a language engagement
-  * If s/he can't see the option it may be because the engagement is marked as `Did Not Develop`; we can change them back to `In Development` and have her/him remove it
+    * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
+      * We change to project back to "In Development" and have the FPM remove the Language Engagement.
+    * If the Project is "Active", "Suspended", etc. (not in development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
+      * We want to keep the history that they were included in the project originally.* Delete language engagement.
   * If a Project is `Active`, `Suspended`, etc. (not `In Development`), we do not delete/remove engagements
-  * The engagement can be completed or terminated if it is no longer part of the project, but we want to keep the history that they were included in the project originally
 ## Project Team Management
 ## Other
 
