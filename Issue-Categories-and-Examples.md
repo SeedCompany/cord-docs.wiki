@@ -11,36 +11,35 @@ This page functions as a reference to the different types of production support 
 * After uploading Progress Report DOMO continues to show an "Outdated" flag for the project
   * It's possible that the PnP Year & Quarter date versus the Fiscal Year & Quarter of the current date is greater than 45 days
   * DOMO will flag a project as "Outdated" when the difference between the uploaded PnP Year & Quarter date and the Fiscal Year & Quarter of the current date is more than 45 days old
+## Partner Management
+* Request for a new partner to be added
+  * Needs to go through the FA/LFA on the project
+## PnP Issues
+* Cumulative progress is not updating correctly:
+  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to dev team to debug, otherwise it could be a formula issue and the user should reach out to Harold Good.
+* Progress detail is not updating when I upload the PnP progress report for the quarter:
+  * Check to ensure step headers are correct in planning and progress sheets.
+  * Check to ensure the PnP project date range in the Excel file matches the actual project beginning and end dates.
+  * Check to ensure you notated the correct Quarter in your PnP progress sheet; it should match the quarter for which it was planned in your PnP planning sheet.
+  * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
+* Scripture Goal showing up as unidentifiable (e.g. Isa 34/1292 vs Isa 10:1-34):
+  * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column.
+  * If not, the user will need to delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet.
+* Empty Goals and/or Progress:
+  * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
+    * Check the version of the spreadsheet (found on the right of the header that contains the project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches.
+    * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
+    * Download the original PnP Planning spreadsheet and then just re-upload it
+      * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
+## Project | Engagement Management
+* Financial Reports card not showing monthly/quarterly records:
+  * Check `Financial Reporting Frequency` prompt under managing partnership has been selected (Monthly/Quarterly)
 ## Language Management
 * Requests for any change to a language (population, name, etc.)
   * All requests should be directed to Roger Hanggi.
 * Removing a language:
     * If the language is "In Development", the FPM should be able to remove the Language Engagements; the FPM might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; change to project back to "In Development" and have the FPM remove the Language Engagement.
-    * If the Project is "Active", "Suspended", etc. (not in development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; we want to keep the history that they were included in the project originally.
-## Partner Management
-* Request for a new partner to be added
-  * Needs to go through the FA/LFA on the project
-## PnP Issues
-* Cumulative progress is not updating correctly
-  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to dev team to debug, otherwise it could be a formula issue and the user should reach out to Harold Good.
-* Progress detail is not updating when I upload the PnP progress report for the quarter.
-  * Check to ensure step headers are correct in planning and progress sheet
-  * Check to ensure the PnP project date range in the Excel file matches the actual project beginning and end dates.
-  * Check to ensure you notated the correct Qtr in your PnP progress sheet; it should match the quarter for which it was planned in your PnP planning sheet.
-  * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
-* Scripture Goal showing up as unidentifiable (e.g. Isa 34/1292 vs Isa 10:1-34)
-  * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column
-  * If not, the user will need to delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet
-* Empty Goals and/or Progress
-  * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
-    * Check the version of the spreadsheet (found on the right of the header that contains the project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches
-    * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
-    * Download the original PnP Planning spreadsheet and then just re-upload it
-      * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
-## Project | Engagement Management
-* Financial Reports card not showing monthly/quarterly records
-  * Check `Financial Reporting Frequency` prompt under managing partnership has been selected (Monthly/Quarterly)
-* Delete language engagement
+    * If the Project is "Active", "Suspended", etc. (not in development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; we want to keep the history that they were included in the project originally.* Delete language engagement
   * If the project is in `Development` a Project Manager should be able to remove a language engagement
   * If s/he can't see the option it may be because the engagement is marked as `Did Not Develop`; we can change them back to `In Development` and have her/him remove it
   * If a Project is `Active`, `Suspended`, etc. (not `In Development`), we do not delete/remove engagements
