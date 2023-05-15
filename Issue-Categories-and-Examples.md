@@ -14,6 +14,9 @@ This page functions as a reference to the different types of production support 
 ## Language Management
 * Requests for any change to a language (population, name, etc.)
   * All requests should be directed to Roger
+  * Removing a language:
+    * If the language is "In Development", the FPM should be able to remove the Language Engagements; the FPM might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop". Solution: Change to project back to "In Development" and have the FPM remove the Language Engagement.
+    * If the Project is "Active", "Suspended", etc. (not in development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; we want to keep the history that they were included in the project originally.
 ## Partner Management
 * Request for a new partner to be added
   * Needs to go through the FA/LFA on the project
