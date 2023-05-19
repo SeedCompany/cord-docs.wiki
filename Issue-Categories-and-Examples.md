@@ -34,8 +34,8 @@ This page functions as a reference to the different types of production support 
     * Download the original PnP Planning spreadsheet and then just re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
 ## Project | Engagement Management
-* Financial Reports card not showing monthly/quarterly records:
-  * Check `Financial Reporting Frequency` prompt under managing partnership has been selected (Monthly/Quarterly)
+* Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
+  * Check the managing partnerships under the Partnerships card, see if "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 ## Language Management
 * Requests for any change to a language (population, name, etc.)
   * All requests should be directed to Roger Hanggi.
