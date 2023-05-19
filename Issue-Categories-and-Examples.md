@@ -42,6 +42,9 @@ This page functions as a reference to the different types of production support 
       * We change to project back to "In Development" and have the Project Manager remove the Language Engagement.
     * If the Project is "Active", "Suspended", etc. (not in development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
       * We want to keep the history that they were included in the project originally.
+## Internship | Engagement Management
+* Requests to add the Intern Engagement card to Internships that already started:
+  * We can add the Intern Engagements by clicking on the "plus" icon on the intern's page.  
 ## Project Team Management
 ## Other
 
