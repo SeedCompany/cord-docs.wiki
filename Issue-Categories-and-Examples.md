@@ -6,6 +6,8 @@ This page functions as a reference to the different types of production support 
   * First, we need to check with the User's HR Business Partner and Manager/Supervisor to confirm that the appropriate paperwork is signed and that the User has the approval for the Role in Cord, respectively; 
   * If it is a new User, they need to sign up for an account in Cord Field (this will allow them to log in but see/edit nothing);
   * Once their account exists, the appropriate role(s) can be given. 
+* Project-related requests: 
+  * If a user requests to be added to a particular project and with a specific role, we should refer them to the project's Regional Director or the Field Operations Director.
 # Process
 ## Domo Issues
 * After uploading Progress Report DOMO continues to show an "Outdated" flag for the project
