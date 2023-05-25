@@ -46,7 +46,7 @@ This page functions as a reference to the different types of production support 
       * We want to keep the history that they were included in the project originally.
 * User unable to change/update the status of a Language Engagement (e.g.: from "In Development" to "Discussing Change to Plan"):
   * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active".
-  * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a proper workflow path.
+  * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a seamless workflow path.
 ## Internship | Engagement Management
 * Requests to add the Intern Engagement card to Internships that already started:
   * We can add the Intern Engagements by clicking on the "plus" icon on the intern's page.  
