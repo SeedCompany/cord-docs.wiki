@@ -14,7 +14,7 @@ This page functions as a reference to the different types of production support 
   * It's possible that the PnP Year & Quarter date versus the Fiscal Year & Quarter of the current date is greater than 45 days
   * DOMO will flag a project as "Outdated" when the difference between the uploaded PnP Year & Quarter date and the Fiscal Year & Quarter of the current date is more than 45 days old
 ## Partner Management
-* Request for a new partner to be added, changes to reporting type/frequency:
+* Request for a new partner to be added or changes to reporting type/frequency:
   * Needs to go through the FA/LFA on the project
 ## PnP Issues
 * Cumulative progress is not updating correctly:
