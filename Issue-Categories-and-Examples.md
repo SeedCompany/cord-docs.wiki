@@ -34,6 +34,8 @@ This page functions as a reference to the different types of production support 
     * Download the original PnP Planning spreadsheet and then just re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
 ## Project | Engagement Management
+* Requests to change project from "Did Not Develop" to "In Development":
+  * We don't want to make that kind of change. Projects that have been marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project for that.
 * Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
   * Check the managing partnerships under the Partnerships card, see if "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 ## Language Management
