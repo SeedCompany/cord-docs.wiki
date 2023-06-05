@@ -38,7 +38,7 @@ This page functions as a reference to the different types of production support 
   * Check the managing partnerships under the Partnerships card, see if "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 ## Language Management
 * Requests for any change to a language (population, name, etc.)
-  * All requests should be directed to Roger Hanggi.
+  * All requests should be directed to the Language Resource Coordinator (Roger Hanggi).
 * Removing a language:
     * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
       * We change to project back to "In Development" and have the Project Manager remove the Language Engagement.
@@ -64,7 +64,7 @@ This page functions as a reference to the different types of production support 
 ## Other Issues
 * User tries to update project status to "Approve Suspension" but gets the following message: "This is not an authorized sequence", "Send back for corrections". 
   * Admin can change the status per request to "Approve Suspension". 
-    * The issue is related to projects that are not up to date with current features; issue should die out with time 
+    * The issue is related to projects that are not up to date with current features; the issue should die out with time 
 ## Data Issues
 ## DOMO Issues
 ## PnP Issues
