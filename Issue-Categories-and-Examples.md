@@ -18,7 +18,7 @@ This page functions as a reference to the different types of production support 
   * Needs to go through the FA/LFA on the project
 ## PnP Issues
 * Cumulative progress is not updating correctly:
-  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to dev team to debug, otherwise it could be a formula issue and the user should reach out to the spreadsheet owner (Harold Good).
+  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to the dev team to debug, otherwise, it could be a formula issue and the user should reach out to the spreadsheet owner (Harold Good).
 * Progress detail is not updating when I upload the PnP progress report for the quarter:
   * Check to ensure step headers are correct in planning and progress sheets.
   * Check to ensure the PnP project date range in the Excel file matches the actual project beginning and end dates.
@@ -37,10 +37,10 @@ This page functions as a reference to the different types of production support 
 * Requests to change project from "Did Not Develop" to "In Development":
   * We don't want to make that kind of change. Projects that have been marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project for that.
 * Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
-  * Check the managing partnerships under the Partnerships card, see if "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
+  * Check the managing partnerships under the Partnerships card, and see if the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 ## Language Management
 * Requests for any change to a language (population, name, etc.)
-  * All requests should be directed to the Language Resource Coordinator (Roger Hanggi).
+  * All requests should be directed to the Language Resource Coordinator (Roger Hanggi) or the Field Operations Program Manager (Tonia Berthiaume), in case the LRC is unavailable.
 * Removing a language:
     * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
       * We change to project back to "In Development" and have the Project Manager remove the Language Engagement.
