@@ -35,7 +35,8 @@ This page functions as a reference to the different types of production support 
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
 ## Project | Engagement Management
 * Requests to change project from "Did Not Develop" to "In Development":
-  * We don't want to make that kind of change. Projects that have been marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project for that.
+  * We don't want to make that kind of change. Projects that have been marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project for that
+    * Since Cord requires a project/engagement name to be unique, the FPM will have to change the name (many people just add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
 * Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
   * Check the managing partnerships under the Partnerships card, and see if the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 ## Language Management
