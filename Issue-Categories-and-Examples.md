@@ -53,6 +53,8 @@ This page functions as a reference to the different types of production support 
 ## Internship | Engagement Management
 * Requests to add the Intern Engagement card to Internships that already started:
   * We can add the Intern Engagements by clicking on the "plus" icon on the intern's page.  
+* Budget Card dates not matching the MOU dates:
+  * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
 ## Project Team Management
 ## Other
 
