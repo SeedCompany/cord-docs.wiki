@@ -49,5 +49,6 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 
 ## New Hire On Boarding 
 * [Environment Software Setup](https://github.com/SeedCompany/cord-docs/wiki/Environment-Software-Setup)
-* [Git Configuration](https://github.com/SeedCompany/cord-docs/wiki/Configure-.gitconfig-file)
+* [Git Configuration](https://github.com/SeedCompany/cord-docs/wiki/Git-Configuration)
+
 * [Running a Prod DB Copy Locally in Docker](https://github.com/SeedCompany/cord-docs/wiki/How-to-use-Docker-locally-to-run-a-copy-of-the-Prod-Database)
