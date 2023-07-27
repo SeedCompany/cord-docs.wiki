@@ -5,6 +5,8 @@ This page functions as a reference to the different types of production support 
 * Requests for a new user to be added to the system or for an existing user to have a new role assigned:
   * If it is a new User, they need to sign up for an account in Cord Field (this will allow them to log in but see/edit nothing); Once their account exists, the appropriate role(s) can be given. 
   * First, we need to check with the User's HR Business Partner and Manager/Supervisor to confirm that the appropriate paperwork is signed and that the User has the approval for the Role in Cord, respectively; 
+* General permissions: 
+  * Certain users need general access to projects but do not necessarily need to become project team members; on those occasions, the "Leadership" role might be granted; check with the Project Managers for individual cases. 
 * Project-related requests: 
   * If a user requests to be added to a particular project and with a specific role, we should refer them to the project's Regional Director or the Field Operations Director.
 # Process
