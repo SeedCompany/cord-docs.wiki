@@ -7,8 +7,6 @@
         # Mount and persist database data
  	    volumes:
  	      - ./data:/var/lib/neo4j/data
- 	    environment:
- 	      NEO4J_dbms_security_auth__enabled: 'false'
     ```
 * Start the db using `docker-compose up db`; if this works then you have a working container (otherwise troubleshoot)
 * Stop the db using `docker-compose down`. You can open a second terminal to do this or press `control + c` in the current terminal and then run the command
