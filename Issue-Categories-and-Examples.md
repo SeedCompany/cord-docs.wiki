@@ -17,7 +17,7 @@ This page functions as a reference to the different types of production support 
 ## Partner Management
 * Request for a new partner to be added or changes to reporting type/frequency:
   * Needs to go through the FA/LFA on the project
-## PnP Issues
+## PnP Issues and Other XLS Issues
 * Cumulative progress is not updating correctly:
   * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to the dev team to debug, otherwise, it could be a formula issue and the user should reach out to the spreadsheet owner (Harold Good).
 * Progress detail is not updating when I upload the PnP progress report for the quarter:
@@ -33,7 +33,9 @@ This page functions as a reference to the different types of production support 
     * Check the version of the spreadsheet (found on the right of the header that contains the project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches.
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
     * Download the original PnP Planning spreadsheet and then just re-upload it
-      * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm
+      * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm.
+  * Universal Budget Template (UBT) Issues:
+    * For UBT issues not directly related to Cord Field, users must reach out to Financial Services, which owns the UBT spreadsheet. 
 ## Project | Engagement Management
 * Requests to change project from "Did Not Develop" to "In Development":
   * We don't want to make that kind of change. Projects that have been marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project for that.
