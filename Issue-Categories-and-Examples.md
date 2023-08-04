@@ -34,8 +34,8 @@ This page functions as a reference to the different types of production support 
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
     * Download the original PnP Planning spreadsheet and then just re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm.
-  * Universal Budget Template (UBT) Issues:
-    * For UBT issues not directly related to Cord Field, users must reach out to Financial Services, which owns the UBT spreadsheet. 
+* Universal Budget Template (UBT) Issues:
+   * For UBT issues not directly related to Cord Field, users must reach out to Financial Services, which owns the UBT spreadsheet. 
 ## Project | Engagement Management
 * Requests to change project from "Did Not Develop" to "In Development":
   * We don't want to make that kind of change. Projects that have been marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project for that.
