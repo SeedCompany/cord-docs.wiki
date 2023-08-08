@@ -59,6 +59,8 @@ This page functions as a reference to the different types of production support 
 * Budget Card dates not matching the MOU dates:
   * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
   * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
+* Requests to change Intern's information in the engagement section:
+ 
 ## Project Team Management
 ## Other
 
