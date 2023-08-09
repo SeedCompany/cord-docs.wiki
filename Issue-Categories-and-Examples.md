@@ -54,12 +54,15 @@ This page functions as a reference to the different types of production support 
   * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active".
   * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a seamless workflow path.
 ## Internship | Engagement Management
-* Requests to add the Intern Engagement card to Internships that already started:
+* Requests to add the Intern Engagement card to Internships that have already started:
   * We can add the Intern Engagements by clicking on the "plus" icon on the intern's page.  
 * Budget Card dates not matching the MOU dates:
   * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
   * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
-* Requests to change Intern's information in the engagement section:
+* Requests for changes to the intern's information in the engagement section:
+  * For interns in the Internship Program (external), the Interns do not need to sign the prudence protocol, as they will not access Cord Field.
+  * The FPM/RD manages the internship, and the Regional Team manages the project.
+  * If the FPM/RD wishes to update the surname of an Intern, then they are authorized to do so. Best practice is to place 1-3 sentence note documenting the change in the Notes card for future reference/management.
  
 ## Project Team Management
 ## Other
