@@ -97,7 +97,9 @@ When dealing with secured resources, this unlocks the properties that are locked
 ```
 
 ## `filterToReadable`
-TODO
+This is used inside of the repository calls to make sure that only readable nodes are passed through. Note that this requires `node` & `project` to be defined where this cypher snippet is inserted.
+
+[Language Repository Example](https://github.com/SeedCompany/cord-api-v3/blob/d6e125e5de228e82a90943404101da00d0a0487a/src/components/language/language.repository.ts#L178)
 
 ## `dbFilter`
 TODO
