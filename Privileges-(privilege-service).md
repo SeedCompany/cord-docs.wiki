@@ -15,6 +15,7 @@ export class ExampleService {
 ```
 
 ## Usage
+## `for`
 The general setup for privileges is going to require at least 2 of the following:
 - the user session
 - the shape of the resource you intend to get privileges for
@@ -27,10 +28,16 @@ These will be passed into the `for()` method meaning that we are getting privile
 ### `for` example - Language Engagement
 `this.privileges.for(session, LanguageEngagement)`
 
-This is only the beginning of using a resource, but the above combined with the below methods will get you the proper checks for getting resource privileges across the application. 
+## `forUser`
+The `forUser` method optionally will scope the privileges down to a specific user session only. 
+
+### `forUser` example
+`this.privileges.forUser(session)`
 
 ## `forContext`
 TODO
+
+The `for`, `forUser`, and `forContext` methods are the entry point for scoping the level of access. The following methods are used to determine the specific controls.
 
 ## `forEdge`
 If there is an edge node that uses the parent node's privileges, this gets used to get privilege information for that edge node. In the following example, you can see that we get the privileges for the Language Engagement and then grab the edge of product from it. 
