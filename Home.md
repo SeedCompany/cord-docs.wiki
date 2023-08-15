@@ -52,3 +52,6 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Git Configuration](https://github.com/SeedCompany/cord-docs/wiki/Git-Configuration)
 
 * [Running a Prod DB Copy Locally in Docker](https://github.com/SeedCompany/cord-docs/wiki/How-to-use-Docker-locally-to-run-a-copy-of-the-Prod-Database)
+
+## Knowledge Transfer Video Records
+* [GraphQL by Carson 08/15/2023](https://tsco.zoom.us/rec/share/uoS7g-JL-EUfHfUJ47GaR3CZnp_vfhzdpZ6gzs5LvcHhw-9vTlLVzhsNt7ifj09R.KFgNtET2i8p-t6yF?startTime=1692043471000)
