@@ -89,3 +89,5 @@ This page functions as a reference to the different types of production support 
   * Use the Admin override to change the status to "In Review"
   * Go to the story and select the first prompt
   * Use the Admin override to set the status back to "Approved"
+* Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
+  * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to make adjustments to the Partner's update. 
