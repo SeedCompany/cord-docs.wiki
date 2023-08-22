@@ -55,3 +55,4 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 
 ## Knowledge Transfer Video Records
 * [GraphQL by Carson 08/15/2023](https://tsco.zoom.us/rec/share/uoS7g-JL-EUfHfUJ47GaR3CZnp_vfhzdpZ6gzs5LvcHhw-9vTlLVzhsNt7ifj09R.KFgNtET2i8p-t6yF?startTime=1692043471000)
+* [Using AI for Story Names Validation by Andrew 08/22/2023](https://tsco.zoom.us/rec/share/jWvI713ij9Gnsw6K80sS2AIrNT7NQlWwCUarrStb8nW-4SttC96OKx-YgkhAmbKH.bgludH6sCwL43Q_R?startTime=1692731569000)
