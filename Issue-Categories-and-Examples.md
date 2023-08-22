@@ -42,6 +42,8 @@ This page functions as a reference to the different types of production support 
     * Since Cord requires a project/engagement name to be unique, the FPM will have to change the name (many people just add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
 * Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
   * Check the managing partnerships under the Partnerships card, and see if the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
+* Requests to upload a PnP into a previous/already closed Quarter:
+  * The user must go to the Language in question, click All Reports on Quarterly Reports, then click on the desired Quarter (e.g.: Q2, Q3 report). On Cumulative Progress, click View Details. If no PnP, just add it. If it is revised, then + New Version.
 ## Language Management
 * Requests for any change to a language (population, name, etc.)
   * All requests should be directed to the Language Resource Coordinator (Roger Hanggi); the Field Operations Program Manager (Tonia Berthiaume) can also be contacted if the LRC is unavailable.
