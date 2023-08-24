@@ -23,9 +23,9 @@
 * Run "dco run db /bin/bash". Once executed it should start a NEO4J shell
 * Run the following script to extract the copied db and restore it within your docker db instance; make sure to replace {filename} below with the actual filename from your /data/dumps directory:
 
-  ```bash
-     bin/neo4j-admin database restore --overwrite-destination=true --from-path=./data/dumps/{filename}.backup neo4j
-  ```
+```bash
+bin/neo4j-admin database restore --overwrite-destination=true --from-path=./data/dumps/{filename}.backup neo4j
+```
 
 * Note this last step could take up to 30 minutes or so depending on your local environment
 
