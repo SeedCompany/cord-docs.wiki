@@ -18,26 +18,19 @@
  	backupFile=$(basename $latestBackupPath)
  	aws s3 cp s3://{ask_for_path}/$latestBackupPath $dumps/$backupFile
    ```
+* Run `tar -xf $dumps/*.tar.gz -C $dumps` to unzip the file and expose the `.backup` file needed.
+* Open your /data/dumps directory in your file explorer to find your `.backup` file. It should look something like this: `neo4j-0000-00-00T00-00-00.backup`
 * Run "dco run db /bin/bash". Once executed it should start a NEO4J shell
-* Run the following script to extract the copied db and restore it within your docker db instance; make sure to replace {filename} below with the actual filename from the extraction:
-* The filename will start with `s3://` and end with `.tar.gz`
-    ```bash
- 	dumps=./data/dumps
- 	latestBackupPath={filename}.tar.gz
- 	
- 	backupFile=$(basename $latestBackupPath)
- 	backup=$(basename $latestBackupPath .tar.gz)
- 	mkdir -p $dumps/$backup
- 	tar -xf $dumps/$backupFile -C $dumps/$backup
- 	rm -rf $dumps/$backupFile
- 	for dbDir in $dumps/$backup/*/; do
- 	  bin/neo4j-admin restore --database=$(basename $dbDir) --from=$dbDir --move --force
- 	done
- 	rm -rf $dumps/$backup
-    ```
+* Run the following script to extract the copied db and restore it within your docker db instance; make sure to replace {filename} below with the actual filename from your /data/dumps directory:
+
+```bash
+   bin/neo4j-admin database restore --overwrite-destination=true --from-path=./data/dumps/{filename}.backup neo4j
+```
+
 * Note this last step could take up to 30 minutes or so depending on your local environment
 
 * After this completes you can type `exit` to leave the neo4j shell
+* run `rm -rf $dumps/*` to remove the copy from your `/data/dumps` directory.
 
 * Now you can fire up the database within your Docker container:
 
