@@ -22,7 +22,7 @@
    ```bash
        tar -xf $dumps/*.tar.gz -C $dumps
    ``` 
-* View the `/data/dumps` directory to verify that your `.backup` file looks good; it should look something like this: `neo4j-0000-00-00T00-00-00.backup`
+* View the `/data/dumps` directory to verify that your `.backup` file is there; it should look something like this: `neo4j-0000-00-00T00-00-00.backup`
 * Run the following to start a NEO4J shell
    ```bash
        dco run db /bin/bash
