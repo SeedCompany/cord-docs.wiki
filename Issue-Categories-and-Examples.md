@@ -19,7 +19,7 @@ This page functions as a reference to the different types of production support 
 ## Partner Management
 * Request for a new partner to be added or changes to reporting type/frequency:
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
-## PnP Issues and Other XLS Issues
+## PnP Issues (and Other XLS Issues)
 * PnP is not being uploaded/figures are not being imported:
   * Ensure the uploaded file is the correct PnP for the project and quarter.
   * Check if the file is not another type of spreadsheet other than a PnP.
