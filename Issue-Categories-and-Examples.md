@@ -83,6 +83,7 @@ This page functions as a reference to the different types of production support 
     * The issue is related to projects that are not up to date with current features; the issue should die out with time 
 ## Data Issues
 ## DOMO Issues
+  * For DOMO issues not directly related to Cord Field, users must reach out to Joe Reynolds.
 ## PnP Issues
 ## UI Issues
 ## Other
