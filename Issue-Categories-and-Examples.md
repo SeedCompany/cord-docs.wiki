@@ -20,6 +20,9 @@ This page functions as a reference to the different types of production support 
 * Request for a new partner to be added or changes to reporting type/frequency:
   * Needs to go through the FA/LFA on the project
 ## PnP Issues and Other XLS Issues
+* PnP is not being uploaded/figures are not being imported:
+  * Ensure the uploaded file is the correct PnP for the project and quarter.
+  * Check if the file is not another type of spreadsheet other than a PnP.
 * Cumulative progress is not updating correctly:
   * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to the dev team to debug, otherwise, it could be a formula issue and the user should reach out to the spreadsheet owner (Harold Good).
 * Progress detail is not updating when I upload the PnP progress report for the quarter:
