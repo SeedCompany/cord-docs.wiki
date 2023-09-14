@@ -86,7 +86,7 @@ This page functions as a reference to the different types of production support 
 * "This is not an authorized sequence" error: 
   * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
   * Admin can change the status per request to "Approve Suspension." 
-    * The issue is related to projects that are not up to date with current features; the issue should die out with time. 
+    * Some older projects were not sequenced after the development team deployed a new code update in early 2022. Although this issue may still occur from time to time, it should no longer be a problem for newer projects. 
 ## Data Issues
 ## DOMO Issues
 ## PnP Issues
