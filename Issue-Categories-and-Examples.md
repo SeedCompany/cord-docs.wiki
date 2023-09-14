@@ -26,15 +26,6 @@ This page functions as a reference to the different types of production support 
 * Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
   * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to make adjustments to the Partner's update. 
 
-# Admin
-## New User | Role Change
-* Requests for a new user to be added to the system or for an existing user to have a new role assigned:
-  * If it is a new User, they must sign up for an account in Cord Field (this will allow them to log in but see/edit nothing); Once their account exists, the appropriate role(s) can be given. 
-  * First, we need to check with the User's HR Business Partner and Manager/Supervisor to confirm that the appropriate paperwork is signed and that the User has the approval for the Role in Cord, respectively; 
-* General permissions: 
-  * Certain users need general access to projects but do not necessarily need to become project team members; on those occasions, the "Leadership" role might be granted; check with the Project Managers for individual cases. 
-* Project-related requests: 
-  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director or the Field Operations Director.
 # Process
 ## Domo Issues
 * For DOMO issues unrelated to Cord Field, users must contact Joe Reynolds.
@@ -96,7 +87,19 @@ This page functions as a reference to the different types of production support 
   * For interns in the Internship Program (external), the Interns do not need to sign the prudence protocol, as they will not access Cord Field.
   * The FPM/RD manages the internship, and the Regional Team manages the project.
   * If the FPM/RD wishes to update the surname of an Intern, then they are authorized to do so. Best practice is to place 1-3 sentence note documenting the change in the Notes card for future reference/management.
- 
 ## Project Team Management
 ## Other
+
+# Admin
+## New User | Role Change
+* Requests for a new user to be added to the system or for an existing user to have a new role assigned:
+  * If it is a new User, they must sign up for an account in Cord Field (this will allow them to log in but see/edit nothing); Once their account exists, the appropriate role(s) can be given. 
+  * First, we need to check with the User's HR Business Partner and Manager/Supervisor to confirm that the appropriate paperwork is signed and that the User has the approval for the Role in Cord, respectively; 
+* General permissions: 
+  * Certain users need general access to projects but do not necessarily need to become project team members; on those occasions, the "Leadership" role might be granted; check with the Project Managers for individual cases. 
+* Project-related requests: 
+  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director or the Field Operations Director.
+
+# Other
+
 
