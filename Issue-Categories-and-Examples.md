@@ -1,5 +1,31 @@
 This page functions as a reference to the different types of production support issues that arise.  It's arranged by ticket category/subcategory and contains examples of scenarios (and troubleshooting steps if applicable) where relevant.  The goal is to keep this updated with new types of issues as they occur so that the knowledge for troubleshooting production support issues is shared across domains.
 
+# System
+## Authorization | Permission Issues
+* User unable to see, edit, select, approve, etc. something they think they should be able to:
+  * First verify that the specific role should have the requested permission
+    * Check [these documents]
+    * If still unclear reach out to the Product Owners
+  * Need to check the permissions for that person’s role in the API policies
+    * Remember to check project vs global scope
+## Other Issues
+* "This status is not in an authorized sequence" error: 
+  * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
+  * Admin can change the status per request to "Approve Suspension." 
+    * Some older projects were not sequenced after the development team deployed a new code update in early 2022. Although this issue may still occur from time to time, it should no longer be a problem for newer projects. 
+## Data Issues
+## DOMO Issues
+## PnP Issues
+## UI Issues
+## Other
+* Quarterly progress report community story not accessible (note this should not happen after a fix is in place)
+  * To solve this go to the pertinent quarterly progress report
+  * Use the Admin override to change the status to "In Review"
+  * Go to the story and select the first prompt
+  * Use the Admin override to set the status back to "Approved"
+* Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
+  * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to make adjustments to the Partner's update. 
+
 # Admin
 ## New User | Role Change
 * Requests for a new user to be added to the system or for an existing user to have a new role assigned:
@@ -74,28 +100,3 @@ This page functions as a reference to the different types of production support 
 ## Project Team Management
 ## Other
 
-# System
-## Authorization | Permission Issues
-* User unable to see, edit, select, approve, etc. something they think they should be able to:
-  * First verify that the specific role should have the requested permission
-    * Check [these documents]
-    * If still unclear reach out to the Product Owners
-  * Need to check the permissions for that person’s role in the API policies
-    * Remember to check project vs global scope
-## Other Issues
-* "This status is not in an authorized sequence" error: 
-  * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
-  * Admin can change the status per request to "Approve Suspension." 
-    * Some older projects were not sequenced after the development team deployed a new code update in early 2022. Although this issue may still occur from time to time, it should no longer be a problem for newer projects. 
-## Data Issues
-## DOMO Issues
-## PnP Issues
-## UI Issues
-## Other
-* Quarterly progress report community story not accessible (note this should not happen after a fix is in place)
-  * To solve this go to the pertinent quarterly progress report
-  * Use the Admin override to change the status to "In Review"
-  * Go to the story and select the first prompt
-  * Use the Admin override to set the status back to "Approved"
-* Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
-  * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to make adjustments to the Partner's update. 
