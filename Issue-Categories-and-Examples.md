@@ -83,7 +83,7 @@ This page functions as a reference to the different types of production support 
   * Need to check the permissions for that person’s role in the API policies
     * Remember to check project vs global scope
 ## Other Issues
-* "This is not an authorized sequence" error: 
+* THIS IS NOT AN AUTHORIZED SEQUENCE" error: 
   * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
   * Admin can change the status per request to "Approve Suspension." 
     * Some older projects were not sequenced after the development team deployed a new code update in early 2022. Although this issue may still occur from time to time, it should no longer be a problem for newer projects. 
