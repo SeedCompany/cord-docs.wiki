@@ -12,8 +12,8 @@ This page functions as a reference to the different types of production support 
 # Process
 ## Domo Issues
 * For DOMO issues unrelated to Cord Field, users must contact Joe Reynolds.
-* After uploading Progress Report DOMO continues to show an "Outdated" flag for the project
-  * It's possible that the PnP Year & Quarter date versus the Fiscal Year & Quarter of the current date is greater than 45 days
+* The project is appearing in the outdated list in Domo/After uploading Progress Report, DOMO continues to flag the project as "Outdated":
+  * It's possible that the PnP Year & Quarter date versus the Fiscal Year & Quarter of the current date is greater than 45 days.
   * DOMO will flag a project as "Outdated" when the difference between the uploaded PnP Year & Quarter date and the Fiscal Year & Quarter of the current date is more than 45 days old
 ## Partner Management
 * Request for a new partner to be added or changes to reporting type/frequency:
