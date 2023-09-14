@@ -3,12 +3,12 @@ This page functions as a reference to the different types of production support 
 # Admin
 ## New User | Role Change
 * Requests for a new user to be added to the system or for an existing user to have a new role assigned:
-  * If it is a new User, they need to sign up for an account in Cord Field (this will allow them to log in but see/edit nothing); Once their account exists, the appropriate role(s) can be given. 
+  * If it is a new User, they must sign up for an account in Cord Field (this will allow them to log in but see/edit nothing); Once their account exists, the appropriate role(s) can be given. 
   * First, we need to check with the User's HR Business Partner and Manager/Supervisor to confirm that the appropriate paperwork is signed and that the User has the approval for the Role in Cord, respectively; 
 * General permissions: 
   * Certain users need general access to projects but do not necessarily need to become project team members; on those occasions, the "Leadership" role might be granted; check with the Project Managers for individual cases. 
 * Project-related requests: 
-  * If a user requests to be added to a particular project and with a specific role, we should refer them to the project's Regional Director or the Field Operations Director.
+  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director or the Field Operations Director.
 # Process
 ## Domo Issues
 * After uploading Progress Report DOMO continues to show an "Outdated" flag for the project
@@ -22,24 +22,24 @@ This page functions as a reference to the different types of production support 
   * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to the dev team to debug, otherwise, it could be a formula issue and the user should reach out to the spreadsheet owner (Harold Good).
 * Progress detail is not updating when I upload the PnP progress report for the quarter:
   * Check to ensure step headers are correct in planning and progress sheets.
-  * Check to ensure the PnP project date range in the Excel file matches the actual project beginning and end dates.
+  * Make sure the PnP project date range in the Excel file matches the actual project beginning and end dates.
   * Check to ensure you notated the correct Quarter in your PnP progress sheet; it should match the quarter for which it was planned in your PnP planning sheet.
   * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
 * Scripture Goal showing up as unidentifiable (e.g. Isa 34/1292 vs Isa 10:1-34):
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column.
-  * If not, the user will need to delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet.
+  * If not, the user must delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet.
 * Empty Goals and/or Progress:
   * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
     * Check the version of the spreadsheet (found on the right of the header that contains the project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches.
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
-    * Download the original PnP Planning spreadsheet and then just re-upload it
+    * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm.
 * Universal Budget Template (UBT) Issues:
    * For UBT issues not directly related to Cord Field, users must reach out to Financial Services, which owns the UBT spreadsheet. 
 ## Project | Engagement Management
 * Requests to change project from "Did Not Develop" to "In Development":
-  * We don't want to make that kind of change. Projects that have been marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project for that.
-    * Since Cord requires a project/engagement name to be unique, the FPM will have to change the name (many people just add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
+  * We don't want to make that kind of change. Projects marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project.
+    * Since Cord requires a project/engagement name to be unique, the FPM will have to change the name (many people add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
 * Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
   * Check the managing partnerships under the Partnerships card, and see if the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 * Requests to upload a PnP into a previous/already closed Quarter:
@@ -83,7 +83,7 @@ This page functions as a reference to the different types of production support 
     * The issue is related to projects that are not up to date with current features; the issue should die out with time 
 ## Data Issues
 ## DOMO Issues
-  * For DOMO issues not directly related to Cord Field, users must reach out to Joe Reynolds.
+  * For DOMO issues unrelated to Cord Field, users must contact Joe Reynolds.
 ## PnP Issues
 ## UI Issues
 ## Other
