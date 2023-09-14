@@ -1,6 +1,7 @@
 This page functions as a reference to the different types of production support issues that arise.  It's arranged by ticket category/subcategory and contains examples of scenarios (and troubleshooting steps if applicable) where relevant.  The goal is to keep this updated with new types of issues as they occur so that the knowledge for troubleshooting production support issues is shared across domains.
 
 # System
+## DOMO Issues
 ## Authorization | Permission Issues
 * User unable to see, edit, select, approve, etc. something they think they should be able to:
   * First verify that the specific role should have the requested permission
@@ -8,16 +9,14 @@ This page functions as a reference to the different types of production support 
     * If still unclear reach out to the Product Owners
   * Need to check the permissions for that person’s role in the API policies
     * Remember to check project vs global scope
-## Other Issues
+## Data Issues
+## PnP Isssues
+## UI Issues
+## Other
 * "This status is not in an authorized sequence" error: 
   * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
   * Admin can change the status per request to "Approve Suspension." 
     * Some older projects were not sequenced after the development team deployed a new code update in early 2022. Although this issue may still occur from time to time, it should no longer be a problem for newer projects. 
-## Data Issues
-## DOMO Issues
-## PnP Issues
-## UI Issues
-## Other
 * Quarterly progress report community story not accessible (note this should not happen after a fix is in place)
   * To solve this go to the pertinent quarterly progress report
   * Use the Admin override to change the status to "In Review"
@@ -27,16 +26,8 @@ This page functions as a reference to the different types of production support 
   * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to make adjustments to the Partner's update. 
 
 # Process
-## Domo Issues
-* For DOMO issues unrelated to Cord Field, users must contact Joe Reynolds.
-* The project is appearing in the outdated list in Domo/After uploading Progress Report, DOMO continues to flag the project as "Outdated":
-  * It's possible that the date difference between the PnP Year & Quarter and Fiscal Year & Quarter of the current date is greater than 45 days.
-  * When the uploaded PnP Year & Quarter date is 45 days older than the Fiscal Year & quarter of the current date, DOMO should label the project as "Outdated."
-  * Once the quarterly PnP progress report for the current quarter is uploaded, it should automatically update downstream, and DOMO will remove the 'outdated' status.
-## Partner Management
-* Request for a new partner to be added or changes to reporting type/frequency:
-  * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
-## PnP Issues (and Other XLS Issues)
+## Project Team Management
+## PnP Issues
 * PnP is not being uploaded/figures are not being imported:
   * Ensure the uploaded file is the correct PnP for the project and quarter.
   * Check if the file is not another type of spreadsheet other than a PnP.
@@ -56,8 +47,6 @@ This page functions as a reference to the different types of production support 
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm.
-* Universal Budget Template (UBT) Issues:
-   * For UBT issues not directly related to Cord Field, users must reach out to Financial Services, which owns the UBT spreadsheet. 
 ## Project | Engagement Management
 * Requests to change project from "Did Not Develop" to "In Development":
   * We don't want to make that kind of change. Projects marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project.
@@ -87,8 +76,18 @@ This page functions as a reference to the different types of production support 
   * For interns in the Internship Program (external), the Interns do not need to sign the prudence protocol, as they will not access Cord Field.
   * The FPM/RD manages the internship, and the Regional Team manages the project.
   * If the FPM/RD wishes to update the surname of an Intern, then they are authorized to do so. Best practice is to place 1-3 sentence note documenting the change in the Notes card for future reference/management.
-## Project Team Management
+## Partner Management
+* Request for a new partner to be added or changes to reporting type/frequency:
+  * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
 ## Other
+* Universal Budget Template (UBT) Issues:
+   * For UBT issues not directly related to Cord Field, users must reach out to Financial Services, which owns the UBT spreadsheet. 
+## Domo Issues
+* For DOMO issues unrelated to Cord Field, users must contact Joe Reynolds.
+* The project is appearing in the outdated list in Domo/After uploading Progress Report, DOMO continues to flag the project as "Outdated":
+  * It's possible that the date difference between the PnP Year & Quarter and Fiscal Year & Quarter of the current date is greater than 45 days.
+  * When the uploaded PnP Year & Quarter date is 45 days older than the Fiscal Year & quarter of the current date, DOMO should label the project as "Outdated."
+  * Once the quarterly PnP progress report for the current quarter is uploaded, it should automatically update downstream, and DOMO will remove the 'outdated' status.
 
 # Admin
 ## New User | Role Change
