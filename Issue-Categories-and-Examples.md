@@ -84,6 +84,7 @@ This page functions as a reference to the different types of production support 
 ## Data Issues
 ## DOMO Issues
   * For DOMO issues unrelated to Cord Field, users must contact Joe Reynolds.
+  * DOMO will flag the status of a project as outdated if the PnP Year and Quarter dates are more than 45 days ahead of the current date. Once the most recent quarterly PnP progress report is uploaded, it should be automatically updated downstream, and DOMO will remove the "outdated" status.
 ## PnP Issues
 ## UI Issues
 ## Other
