@@ -83,8 +83,9 @@ This page functions as a reference to the different types of production support 
   * Need to check the permissions for that person’s role in the API policies
     * Remember to check project vs global scope
 ## Other Issues
-* User tries to update project status to "Approve Suspension" but gets the following message: "This is not an authorized sequence", "Send back for corrections". 
-  * Admin can change the status per request to "Approve Suspension". 
+* "This is not an authorized sequence" error: 
+  * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
+  * Admin can change the status per request to "Approve Suspension." 
     * The issue is related to projects that are not up to date with current features; the issue should die out with time. 
 ## Data Issues
 ## DOMO Issues
