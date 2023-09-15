@@ -1,15 +1,15 @@
 This page functions as a reference to the different types of production support issues that arise.  It's arranged by ticket category/subcategory and contains examples of scenarios (and troubleshooting steps if applicable) where relevant.  The goal is to keep this updated with new types of issues as they occur so that the knowledge for troubleshooting production support issues is shared across domains.
 
 # 1. System
-## DOMO Issues
-## Authorization | Permission Issues
+## 1.1 DOMO Issues
+## 1.2 Authorization | Permission Issues
 * User is unable to access a feature (see, edit, select, approve, etc.) they expect to have access to:
   * First verify that the specific role should have the requested permission
     * Check [these documents]
     * If still unclear reach out to the Product Owners
   * Need to check the permissions for that person’s role in the API policies
     * Remember to check project vs global scope
-## Data Issues
+## 1.3 Data Issues
 ## PnP Isssues
 ## UI Issues
 ## Other
