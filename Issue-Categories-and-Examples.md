@@ -3,7 +3,7 @@ This page functions as a reference to the different types of production support 
 # System
 ## DOMO Issues
 ## Authorization | Permission Issues
-* User unable to see, edit, select, approve, etc. something they think they should be able to:
+* User is unable to access a feature (see, edit, select, approve, etc.) they expect to have access to:
   * First verify that the specific role should have the requested permission
     * Check [these documents]
     * If still unclear reach out to the Product Owners
