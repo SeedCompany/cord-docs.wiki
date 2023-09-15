@@ -1,6 +1,6 @@
 This page functions as a reference to the different types of production support issues that arise.  It's arranged by ticket category/subcategory and contains examples of scenarios (and troubleshooting steps if applicable) where relevant.  The goal is to keep this updated with new types of issues as they occur so that the knowledge for troubleshooting production support issues is shared across domains.
 
-# 1.System
+# 1. System
 ## DOMO Issues
 ## Authorization | Permission Issues
 * User is unable to access a feature (see, edit, select, approve, etc.) they expect to have access to:
