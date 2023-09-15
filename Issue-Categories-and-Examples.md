@@ -4,33 +4,33 @@ This page functions as a reference to the different types of production support 
 ## 1.1 DOMO Issues
 ## 1.2 Authorization | Permission Issues
 * User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
-  * First verify that the specific role should have the requested permission
+  * First, verify that the specific role should have the requested permission
     * Check [these documents]
-    * If still unclear reach out to the Product Owners
+    * If still unclear, reach out to the Product Owners
   * Need to check the permissions for that person’s role in the API policies
-    * Remember to check project vs global scope
+    * Remember to check project vs. global scope
 ## 1.3 Data Issues
-## 1.4 PnP Isssues
+## 1.4 PnP Issues
 ## 1.5 UI Issues
 ## 1.6 Other
 * "This status is not in an authorized sequence" error: 
   * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
   * Admin can change the status per request to "Approve Suspension." 
-    * Some older projects were not sequenced after the development team deployed a new code update in early 2022. Although this issue may still occur from time to time, it should no longer be a problem for newer projects. 
-* Quarterly progress report community story not accessible (note this should not happen after a fix is in place)
-  * To solve this go to the pertinent quarterly progress report
-  * Use the Admin override to change the status to "In Review"
+    * Some older projects were not sequenced after the development team deployed a new code update in early 2022. Although this issue may occur occasionally, it should no longer be a problem for newer projects. 
+* Quarterly progress report community story not accessible (note this should not happen after a fix is in place):
+  * To solve this, go to the pertinent quarterly progress report
+  * Use the Admin override to change the status to "In Review."
   * Go to the story and select the first prompt
-  * Use the Admin override to set the status back to "Approved"
+  * Use the Admin override to return the status to "Approved."
 * Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
-  * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to make adjustments to the Partner's update. 
+  * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to adjust the Partner's update. 
 
 # 2. Process
 ## 2.1 Project Team Management
 ## 2.2 PnP Issues
 * PnP is not being uploaded/figures are not being imported:
   * Ensure the uploaded file is the correct PnP for the project and quarter.
-  * Check if the file is not another type of spreadsheet other than a PnP.
+  * Check if the file is not a spreadsheet type other than a PnP.
 * Cumulative progress is not updating correctly:
   * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to the dev team to debug, otherwise, it could be a formula issue and the user should reach out to the spreadsheet owner (Harold Good).
 * Progress detail is not updating when I upload the PnP progress report for the quarter:
