@@ -10,9 +10,9 @@ This page functions as a reference to the different types of production support 
   * Need to check the permissions for that person’s role in the API policies
     * Remember to check project vs global scope
 ## 1.3 Data Issues
-## PnP Isssues
-## UI Issues
-## Other
+## 1.4 PnP Isssues
+## 1.5 UI Issues
+## 1.6 Other
 * "This status is not in an authorized sequence" error: 
   * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
   * Admin can change the status per request to "Approve Suspension." 
@@ -25,9 +25,9 @@ This page functions as a reference to the different types of production support 
 * Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
   * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to make adjustments to the Partner's update. 
 
-# Process
-## Project Team Management
-## PnP Issues
+# 2. Process
+## 2.1 Project Team Management
+## 2.2 PnP Issues
 * PnP is not being uploaded/figures are not being imported:
   * Ensure the uploaded file is the correct PnP for the project and quarter.
   * Check if the file is not another type of spreadsheet other than a PnP.
@@ -47,7 +47,7 @@ This page functions as a reference to the different types of production support 
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm.
-## Project | Engagement Management
+## 2.3 Project | Engagement Management
 * Requests to change project from "Did Not Develop" to "In Development":
   * We don't want to make that kind of change. Projects marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project.
     * Since Cord requires a project/engagement name to be unique, the FPM will have to change the name (many people add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
@@ -55,7 +55,17 @@ This page functions as a reference to the different types of production support 
   * Check the managing partnerships under the Partnerships card, and see if the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 * Requests to upload a PnP into a previous/already closed Quarter:
   * The user must go to the Language in question, click All Reports on Quarterly Reports, then click on the desired Quarter (e.g.: Q2, Q3 report). On Cumulative Progress, click View Details. If no PnP, just add it. If it is revised, then + New Version.
-## Language Management
+* 2.3.1 Internship | Engagement Management
+* Requests to add the Intern Engagement card to Internships that have already started:
+  * We can add the Intern Engagements by clicking on the "plus" icon on the intern's page.  
+* Budget Card dates not matching the MOU dates:
+  * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
+  * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
+* Requests for changes to the intern's information in the engagement section:
+  * For interns in the Internship Program (external), the Interns do not need to sign the prudence protocol, as they will not access Cord Field.
+  * The FPM/RD manages the internship, and the Regional Team manages the project.
+  * If the FPM/RD wishes to update the surname of an Intern, then they are authorized to do so. Best practice is to place 1-3 sentence note documenting the change in the Notes card for future reference/management.
+## 2.4 Language Management
 * Requests for any change to a language (population, name, etc.)
   * All requests should be directed to the Language Resource Coordinator (Roger Hanggi); the Field Operations Program Manager (Tonia Berthiaume) can also be contacted if the LRC is unavailable.
 * Removing a language:
@@ -66,31 +76,21 @@ This page functions as a reference to the different types of production support 
 * User unable to change/update the status of a Language Engagement (e.g.: from "In Development" to "Discussing Change to Plan"):
   * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active".
   * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a seamless workflow path.
-## Internship | Engagement Management
-* Requests to add the Intern Engagement card to Internships that have already started:
-  * We can add the Intern Engagements by clicking on the "plus" icon on the intern's page.  
-* Budget Card dates not matching the MOU dates:
-  * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
-  * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
-* Requests for changes to the intern's information in the engagement section:
-  * For interns in the Internship Program (external), the Interns do not need to sign the prudence protocol, as they will not access Cord Field.
-  * The FPM/RD manages the internship, and the Regional Team manages the project.
-  * If the FPM/RD wishes to update the surname of an Intern, then they are authorized to do so. Best practice is to place 1-3 sentence note documenting the change in the Notes card for future reference/management.
-## Partner Management
+## 2.5 Partner Management
 * Request for a new partner to be added or changes to reporting type/frequency:
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
-## Other
+## 2.6 Other
 * Universal Budget Template (UBT) Issues:
    * For UBT issues not directly related to Cord Field, users must reach out to Financial Services, which owns the UBT spreadsheet. 
-## Domo Issues
+## 2.7 Domo Issues
 * For DOMO issues unrelated to Cord Field, users must contact Joe Reynolds.
 * The project is appearing in the outdated list in Domo/After uploading Progress Report, DOMO continues to flag the project as "Outdated":
   * It's possible that the date difference between the PnP Year & Quarter and Fiscal Year & Quarter of the current date is greater than 45 days.
   * When the uploaded PnP Year & Quarter date is 45 days older than the Fiscal Year & quarter of the current date, DOMO should label the project as "Outdated."
   * Once the quarterly PnP progress report for the current quarter is uploaded, it should automatically update downstream, and DOMO will remove the 'outdated' status.
 
-# Admin
-## New User | Role Change
+# 3. Admin
+## 3.1 New User | Role Change
 * Requests for a new user to be added to the system or for an existing user to have a new role assigned:
   * If it is a new User, they must sign up for an account in Cord Field (this will allow them to log in but see/edit nothing); Once their account exists, the appropriate role(s) can be given. 
   * First, we need to check with the User's HR Business Partner and Manager/Supervisor to confirm that the appropriate paperwork is signed and that the User has the approval for the Role in Cord, respectively; 
@@ -99,6 +99,6 @@ This page functions as a reference to the different types of production support 
 * Project-related requests: 
   * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director or the Field Operations Director.
 
-# Other
+# 4. Other
 
 
