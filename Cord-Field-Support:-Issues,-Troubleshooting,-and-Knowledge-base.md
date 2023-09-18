@@ -93,8 +93,8 @@ This page functions as a reference to the different types of production support 
 # 3. Admin
 ## 3.1 New User | Role Change
 * Requests for adding a new user to the system or assigning a new role to an existing user:
-  * If the user is new, they must first sign up for a Cord Field account. This will allow them to log in, but they will not be able to see or edit anything until the appropriate role(s) are assigned. 
   * First, we need to confirm with the User's HR Business Partner and Manager/Supervisor that the appropriate paperwork is signed and that the User is approved for the Role in Cord; 
+  * In the meantime, the new user must register for a Cord Field account. This will allow them to log in, but they will not be able to view or edit anything until the appropriate role(s) are assigned.
 * General permissions: 
   * Certain users need general access to projects but do not necessarily need to become project team members; on those occasions, the "Leadership" role might be granted; check with the Project Managers for individual cases. 
 * Project-related requests: 
