@@ -54,17 +54,17 @@ This page serves as a guide to the various types of production support issues th
 * Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
   * Check the managing partnerships under the Partnerships card, and see if the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 * Requests to upload a PnP into a previous/already closed Quarter:
-  * The user must go to the Language in question, click All Reports on Quarterly Reports, then click on the desired Quarter (e.g.: Q2, Q3 report). On Cumulative Progress, click View Details. If no PnP, just add it. If it is revised, then + New Version.
+  * The user must go to the Language in question, click All Reports on Quarterly Reports, then click on the desired Quarter (e.g., Q2, Q3 report). On Cumulative Progress, click View Details. If no PnP, just add it. If it is revised, then + New Version.
 ## 2.3.1 Internship | Engagement Management
 * Requests to add the Intern Engagement card to Internships that have already started:
-  * We can add the Intern Engagements by clicking on the "plus" icon on the intern's page.  
+  * We can add the Intern Engagements by clicking the "plus" icon on the intern's page.  
 * Budget Card dates not matching the MOU dates:
   * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
   * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
 * Requests for changes to the intern's information in the engagement section:
   * For interns in the Internship Program (external), the Interns do not need to sign the prudence protocol, as they will not access Cord Field.
   * The FPM/RD manages the internship, and the Regional Team manages the project.
-  * If the FPM/RD wishes to update the surname of an Intern, then they are authorized to do so. Best practice is to place 1-3 sentence note documenting the change in the Notes card for future reference/management.
+  * If the FPM/RD wishes to update the surname of an Intern, then they are authorized to do so. The best practice is to place a 1-3 sentence note documenting the change in the Notes card for future reference/management.
 ## 2.4 Language Management
 * Requests for any change to a language (population, name, etc.)
   * All requests should be directed to the Language Resource Coordinator, Roger Hanggi; the Field Operations Program Manager, [Tonia Berthiaume](https://seedcompany.slack.com/team/UMFMV4YUQ), can also be contacted if the LRC is unavailable.
@@ -73,8 +73,8 @@ This page serves as a guide to the various types of production support issues th
       * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
     * If the Project is "Active", "Suspended", etc. (not In Development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
       * We want to keep the history that they were included in the project originally.
-* User unable to change/update the status of a Language Engagement (e.g.: from "In Development" to "Discussing Change to Plan"):
-  * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active".
+* User unable to change/update the status of a Language Engagement (e.g., from "In Development" to "Discussing Change to Plan"):
+  * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active."
   * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a seamless workflow path.
 ## 2.5 Partner Management
 * Request for a new partner to be added or changes to reporting type/frequency:
@@ -94,7 +94,7 @@ This page serves as a guide to the various types of production support issues th
 # 3. Admin
 ## 3.1 New User | Role Change
 * Requests for adding a new user to the system or assigning a new role to an existing user:
-  * First, we need to confirm with the User's HR Business Partner and Manager/Supervisor that the appropriate paperwork is signed and that the User is approved for the Role in Cord; 
+  * First, we need to confirm with the User's HR Business Partner and Manager/Supervisor that the appropriate paperwork is signed and that the User is approved for the role in Cord; 
   * In the meantime, the new user must register for a Cord Field account. This will allow them to log in, but they will not be able to view or edit anything until the appropriate role(s) are assigned.
 * General permissions: 
   * Certain users need general access to projects but do not necessarily need to become team members; on those occasions, the "Leadership" role might be granted; check with Product Owners for individual cases. 
