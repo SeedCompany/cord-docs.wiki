@@ -102,5 +102,14 @@ This page serves as a guide to the various types of production support issues th
   * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director or Field Operations Director.
 
 # 4. Other
-
+* Questions about missing folders or standard folders in Cord Field's Files card:
+  * Some users might ask about missing folders in the Files card: if we have "standardized folders or what happened to the folders that used to be there.
+    * Folders can be added to the Files card by clicking the 'Create Folder" icon on the top right corner of the card;
+    * Folders can also be renamed to better attend the projects needs;
+    * Officially, we do not have a standard set of folders in the Files card, but Cord generates the following folders when a project is created: 
+      a. Approval Documents 
+      b. Consultant Reports 
+      c. Field Correspondence 
+      d. Photos
+    
 
