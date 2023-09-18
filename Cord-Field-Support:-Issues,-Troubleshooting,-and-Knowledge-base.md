@@ -99,7 +99,7 @@ This page serves as a guide to the various types of production support issues th
 * General permissions: 
   * Certain users need general access to projects but do not necessarily need to become team members; on those occasions, the "Leadership" role might be granted; check with Product Owners for individual cases. 
 * Project-related requests: 
-  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director, Field Operations Director, or Project Manager.
+  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director or Field Operations Director.
 
 # 4. Other
 
