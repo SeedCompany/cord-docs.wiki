@@ -83,7 +83,7 @@ This page serves as a guide to the various types of production support issues th
 * Universal Budget Template (UBT) Issues:
    * For UBT issues not directly related to Cord Field, users must reach out to Financial Services, which owns the UBT spreadsheet. 
 ## 2.7 Domo Issues
-* Users who encounter DOMO issues unrelated to Cord Field should contact the Data Strategy Manager, Joe Reynolds, or the Data Architect and Analyst, Ken Jones.
+* Users who encounter DOMO issues unrelated to Cord Field should contact the Data Strategy Manager, [Joe Reynolds](https://seedcompany.slack.com/team/UJN6Z0ZDE), or the Data Architect and Analyst, [Ken Jones](https://seedcompany.slack.com/team/U2999UYGG).
   * We can also redirect tickets to the DOMO queue.
 * The project is appearing in the outdated list in Domo/After uploading Progress Report, DOMO continues to flag the project as "Outdated":
   * It's possible that the date difference between the PnP Year & Quarter and Fiscal Year & Quarter of the current date is greater than 45 days.
