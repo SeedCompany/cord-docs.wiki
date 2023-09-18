@@ -21,7 +21,7 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Context | Sensitivity](https://github.com/SeedCompany/cord-docs/wiki/Context-%7C-Sensitivity)
 
 ## Cord Field Support
-* [Issue Categories and Examples](https://github.com/SeedCompany/cord-docs/wiki/Cord-Field-Support:-Issues,-Examples,-and-Troubleshooting)
+* [Issues, Examples, and Troubleshooting](https://github.com/SeedCompany/cord-docs/wiki/Cord-Field-Support:-Issues,-Examples,-and-Troubleshooting)
 
 ## Workflow
 * [Workflow | Project](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)
