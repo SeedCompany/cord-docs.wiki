@@ -56,7 +56,7 @@ This page serves as a guide to the various types of production support issues th
 ## 2.3.1 Internship | Engagement Management
 * Requests to add the Intern Engagement card to Internships that have already started:
   * We can add the Intern Engagements by clicking the "plus" icon on the intern's page.  
-* Budget Card dates not matching the MOU dates:
+* Budget Card dates not matching the Memorandum of Understanding (MOU) dates:
   * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
   * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
 * Requests for changes to the intern's information in the engagement section:
