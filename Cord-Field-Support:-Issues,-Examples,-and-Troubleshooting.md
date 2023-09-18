@@ -32,13 +32,13 @@ This page serves as a guide to the various types of production support issues th
   * Ensure the uploaded file is the correct PnP for the project and quarter.
   * Check if the file is not a spreadsheet type other than a PnP.
 * Cumulative progress is not updating correctly:
-  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, reach out to the dev team to debug, otherwise, it could be a formula issue and the user should reach out to the spreadsheet owner (Harold Good).
+  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, contact the dev team to debug; otherwise, it could be a formula issue, and the user should contact the spreadsheet owner, Harold Good.
 * Progress detail is not updating when I upload the PnP progress report for the quarter:
   * Check to ensure step headers are correct in planning and progress sheets.
   * Make sure the PnP project date range in the Excel file matches the actual project beginning and end dates.
   * Check to ensure you notated the correct Quarter in your PnP progress sheet; it should match the quarter for which it was planned in your PnP planning sheet.
   * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
-* Scripture Goal showing up as unidentifiable (e.g. Isa 34/1292 vs Isa 10:1-34):
+* Scripture Goal showing up as unidentifiable (e.g., Isa 34/1292 vs Isa 10:1-34):
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column.
   * If not, the user must delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet.
 * Empty Goals and/or Progress:
@@ -46,7 +46,7 @@ This page serves as a guide to the various types of production support issues th
     * Check the version of the spreadsheet (found on the right of the header that contains the project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches.
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
     * Download the original PnP Planning spreadsheet and then re-upload it
-      * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already then this will cause no harm.
+      * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
 * Requests to change project from "Did Not Develop" to "In Development":
   * We don't want to make that kind of change. Projects marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project.
