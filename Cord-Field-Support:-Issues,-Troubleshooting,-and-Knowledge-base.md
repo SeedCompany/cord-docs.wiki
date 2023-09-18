@@ -1,12 +1,12 @@
-This page functions as a reference to the different types of production support issues that arise.  It's arranged by ticket category and subcategory and contains examples of scenarios (and troubleshooting steps if applicable) where relevant.  The goal is to keep this updated with new types of issues as they occur so that the knowledge for troubleshooting production support issues is shared across domains.
+This page serves as a guide to the various types of production support issues that may arise. It is organized by ticket category and subcategory and includes examples of relevant scenarios (along with troubleshooting steps, if applicable). The aim is to regularly update this page with new issues as they arise so that knowledge for troubleshooting production support issues can be shared across domains.
 
 # 1. System
 ## 1.1 DOMO Issues
 ## 1.2 Authorization | Permission Issues
 * User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
-  * First, verify that the specific role should have the requested permission
-    * Check [these documents]
-    * If still unclear, reach out to the Product Owners
+  * First, verify that the specific role should have the requested permission;
+    * Check [these documents];
+    * If it still needs to be clarified, reach out to the Product Owners.
   * Need to check the permissions for that person’s role in the API policies
     * Remember to check project vs. global scope
 ## 1.3 Data Issues
@@ -96,7 +96,7 @@ This page functions as a reference to the different types of production support 
   * First, we need to confirm with the User's HR Business Partner and Manager/Supervisor that the appropriate paperwork is signed and that the User is approved for the Role in Cord; 
   * In the meantime, the new user must register for a Cord Field account. This will allow them to log in, but they will not be able to view or edit anything until the appropriate role(s) are assigned.
 * General permissions: 
-  * Certain users need general access to projects but do not necessarily need to become team members; on those occasions, the "Leadership" role might be granted; check with Cord's Product Managers for individual cases. 
+  * Certain users need general access to projects but do not necessarily need to become team members; on those occasions, the "Leadership" role might be granted; check with Product Owners for individual cases. 
 * Project-related requests: 
   * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director, Field Operations Director, or Project Manager.
 
