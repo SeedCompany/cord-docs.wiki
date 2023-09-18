@@ -81,7 +81,7 @@ This page serves as a guide to the various types of production support issues th
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
 ## 2.6 Other
 * Universal Budget Template (UBT) Issues:
-   * For UBT issues not directly related to Cord Field, users must reach out to Financial Services, which owns the UBT spreadsheet. 
+   * For UBT issues unrelated to Cord Field, users must contact Financial Services (which owns the UBT spreadsheet). 
 ## 2.7 Domo Issues
 * Users who encounter DOMO issues unrelated to Cord Field should contact the Data Strategy Manager, [Joe Reynolds](https://seedcompany.slack.com/team/UJN6Z0ZDE), or the Data Architect and Analyst, [Ken Jones](https://seedcompany.slack.com/team/U2999UYGG).
   * We can also redirect tickets to the DOMO queue.
