@@ -7,6 +7,7 @@
    Examples include:
      - Using `let` to declare and modify variables (though there are some use-cases for this like `try/catch`)
      - Assigning properties to an existing object `object.foo = 'now bar'`. Prefer creating a new object and spreading the old in `{ ...object, foo: 'now bar' }`. For cases where you need to iteratively "build"/assign changes, ensure it's done on a new object instead of modifying the existing one.
+1. `index` files should only contain export statements. 
  
 
 # Front End
