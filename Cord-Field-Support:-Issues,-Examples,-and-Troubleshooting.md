@@ -103,13 +103,14 @@ This page serves as a guide to the various types of production support issues th
 
 # 4. Other
 * Questions about missing folders or standard folders in the Files card:
-  * Some users might ask about missing folders in the Files card: if we have "standardized folders or what happened to the folders that used to be there.
-    * Folders can be added to the Files card by clicking the 'Create Folder" icon on the top right corner of the card;
-    * Folders can also be renamed to better attend the projects needs;
-    * Officially, we do not have a standard set of folders in the Files card, but Cord generates the following folders when a project is created: 
+  * Some users may inquire about missing folders in the Files card, such as whether we have standardized folders or what happened to the folders that used to be there.
+    * When a project is created, Cord generates the following folders in the Files card:
       * Approval Documents 
       * Consultant Reports 
       * Field Correspondence 
       * Photos
+    * Folders can be added to the Files card by clicking the "Create Folder" icon located on the top right corner of the card;
+    * Folders can be renamed to better suit the needs of the project;
+    
     
 
