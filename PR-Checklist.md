@@ -15,7 +15,12 @@
 1. `Event.preventDefault()`: Interrupting natural event handling is sometimes a smell. Consider other methods so that your component doesn't need to interrupt an event handler.
 1. Ensure all css styles are actually needed. Comments describing why are helpful.
 1. Ensure the new component matches the designs, or a comment on the need for a stop-gap version exists (usually a time-constraint).
-1. The `key` attribute is only needed on dynamic lists (i.e. `Array.map`).
+
+## React
+
+- The `key` attribute is only needed on dynamic lists (i.e. `Array.map`).
+- You probably don't need `useEffect`.
+
 
 ## CSS
 - Is this a magic number/color/font?
