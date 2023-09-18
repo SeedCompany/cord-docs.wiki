@@ -22,8 +22,6 @@ This page serves as a guide to the various types of production support issues th
   * Use the Admin override to change the status to "In Review."
   * Go to the story and select the first prompt
   * Use the Admin override to return the status to "Approved."
-* Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
-  * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to adjust the Partner's update. 
 
 # 2. Process
 ## 2.1 Project Team Management
@@ -102,6 +100,8 @@ This page serves as a guide to the various types of production support issues th
   * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director or Field Operations Director.
 
 # 4. Other
+* Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
+  * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to adjust the Partner's update. 
 * Questions about missing folders or standard folders in the Files card:
   * Some users may inquire about missing folders in the Files card, such as whether we have standardized folders or what happened to the folders that used to be there.
     * When a project is created, Cord generates the following folders in the Files card:
@@ -110,7 +110,7 @@ This page serves as a guide to the various types of production support issues th
       * Field Correspondence 
       * Photos
     * Folders can be added to the Files card by clicking the "Create Folder" icon located on the top right corner of the card;
-    * Project managers have the ability to rename folders to better align with the needs of their project.
+    * Project managers may rename folders to better align with the needs of their projects.
     
     
 
