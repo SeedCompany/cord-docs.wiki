@@ -110,7 +110,7 @@ This page serves as a guide to the various types of production support issues th
       * Field Correspondence 
       * Photos
     * Folders can be added to the Files card by clicking the "Create Folder" icon located on the top right corner of the card;
-    * Folders can be renamed to better suit the needs of the project;
+    * Project managers have the ability to rename folders to better align with the needs of their project.
     
     
 
