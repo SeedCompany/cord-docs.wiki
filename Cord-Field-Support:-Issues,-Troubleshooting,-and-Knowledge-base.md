@@ -5,7 +5,7 @@ This page serves as a guide to the various types of production support issues th
 ## 1.2 Authorization | Permission Issues
 * User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
   * First, verify that the specific role should have the requested permission;
-    * Check [these documents];
+    * Check [These Documents](https://docs.google.com/spreadsheets/d/1GBAyYtzztRGgdIJY44XI27obITYCEDkxY_mLk9IS4jE/edit#gid=1963028748);
     * If it still needs to be clarified, reach out to the Product Owners.
   * Need to check the permissions for that person’s role in the API policies
     * Remember to check project vs. global scope
