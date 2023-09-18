@@ -96,7 +96,7 @@ This page functions as a reference to the different types of production support 
   * First, we need to confirm with the User's HR Business Partner and Manager/Supervisor that the appropriate paperwork is signed and that the User is approved for the Role in Cord; 
   * In the meantime, the new user must register for a Cord Field account. This will allow them to log in, but they will not be able to view or edit anything until the appropriate role(s) are assigned.
 * General permissions: 
-  * Certain users need general access to projects but do not necessarily need to become project team members; on those occasions, the "Leadership" role might be granted; check with the Product Managers for individual cases. 
+  * Certain users need general access to projects but do not necessarily need to become team members; on those occasions, the "Leadership" role might be granted; check with Cord's Product Managers for individual cases. 
 * Project-related requests: 
   * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director, Field Operations Director, or Project Manager.
 
