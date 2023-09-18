@@ -89,7 +89,7 @@ This page serves as a guide to the various types of production support issues th
   * It's possible that the date difference between the PnP Year & Quarter and Fiscal Year & Quarter of the current date is greater than 45 days.
   * When the uploaded PnP Year & Quarter date is 45 days older than the Fiscal Year & quarter of the current date, DOMO should label the project as "Outdated."
   * Once the quarterly PnP progress report for the current quarter is uploaded, it should automatically update downstream, and DOMO will remove the 'outdated' status.
-    * After the Project Manager uploads the PnP to Cord, it may take 4-8 hours for the data to be reflected in DOMO.
+    * After uploading the PnP to Cord, it may take 4-8 hours for the changes to be reflected in DOMO.
 
 # 3. Admin
 ## 3.1 New User | Role Change
