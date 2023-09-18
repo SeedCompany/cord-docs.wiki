@@ -14,7 +14,6 @@ This page serves as a guide to the various types of production support issues th
 ## 1.5 UI Issues
 ## 1.6 Other
 * "This status is not in an authorized sequence" error: 
-![Unauthorized Sequence](file:///Users/renato_rossiter/Desktop/CordField/Images/Screenshot%202023-09-14%20at%209.20.34%20AM.png)
   * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
   * Admin can change the status per request to "Approve Suspension." 
     * Some older projects were not sequenced after the development team deployed a new code update in early 2022. Although this issue may occur occasionally, it should no longer be a problem for newer projects. 
