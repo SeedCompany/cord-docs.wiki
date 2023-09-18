@@ -62,7 +62,8 @@ This page serves as a guide to the various types of production support issues th
 * Requests for changes to the intern's information in the engagement section:
   * For interns in the Internship Program (external), the Interns do not need to sign the prudence protocol, as they will not access Cord Field.
   * The FPM/RD manages the internship, and the Regional Team manages the project.
-  * If the FPM/RD wishes to update the surname of an Intern, then they are authorized to do so. The best practice is to place a 1-3 sentence note documenting the change in the Notes card for future reference/management.
+* Requests to update or change the intern's surname:
+  * If the FPM/RD wants to update the intern's surname, they are authorized to do so. Documenting the change with a 1-3 sentence note in the Notes card for future reference/management is recommended.
 ## 2.4 Language Management
 * Requests for any change to a language (population, name, etc.)
   * All requests should be directed to the Language Resource Coordinator, Roger Hanggi; the Field Operations Program Manager, [Tonia Berthiaume](https://seedcompany.slack.com/team/UMFMV4YUQ), can also be contacted if the LRC is unavailable.
