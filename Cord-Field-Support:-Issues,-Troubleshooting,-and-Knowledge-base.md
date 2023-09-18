@@ -70,8 +70,8 @@ This page serves as a guide to the various types of production support issues th
   * All requests should be directed to the Language Resource Coordinator (Roger Hanggi); the Field Operations Program Manager (Tonia Berthiaume) can also be contacted if the LRC is unavailable.
 * Removing a language:
     * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
-      * We change to project back to "In Development" and have the Project Manager remove the Language Engagement.
-    * If the Project is "Active", "Suspended", etc. (not in development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
+      * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
+    * If the Project is "Active", "Suspended", etc. (not In Development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
       * We want to keep the history that they were included in the project originally.
 * User unable to change/update the status of a Language Engagement (e.g.: from "In Development" to "Discussing Change to Plan"):
   * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active".
