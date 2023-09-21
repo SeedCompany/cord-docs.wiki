@@ -1,4 +1,4 @@
-This page serves as a guide to the various types of production support issues that may arise. It is organized by ticket category and subcategory and includes examples of relevant scenarios (along with troubleshooting steps, if applicable). The aim is to regularly update this page with new issues as they arise so that knowledge for troubleshooting production support issues can be shared across domains.
+This page serves as a guide to the various types of production support issues that may arise. It is organized by ticket category and subcategory and includes examples of relevant scenarios (along with troubleshooting steps, if applicable). The aim is to regularly update this page with new issues as they arise so that knowledge for troubleshooting production (Cord Field) support issues can be shared across domains. If the agent cannot find a satisfactory answer on this page, they should contact the Product Owner/Manager, [Sheri Jennings](https://seedcompany.slack.com/team/U041WQ7UWTS).
 
 # 1. System
 ## 1.1 DOMO Issues
@@ -6,7 +6,7 @@ This page serves as a guide to the various types of production support issues th
 * User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
   * First, verify that the specific role should have the requested permission;
     * Check [These Documents](https://docs.google.com/spreadsheets/d/1GBAyYtzztRGgdIJY44XI27obITYCEDkxY_mLk9IS4jE/edit#gid=1963028748);
-    * If it still needs to be clarified, reach out to the Product Owners.
+    * If it still needs to be clarified, contact the Product Owner.
   * Need to check the permissions for that person’s role in the API policies
     * Remember to check project vs. global scope
 ## 1.3 Data Issues
