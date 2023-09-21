@@ -67,7 +67,7 @@ This page serves as a guide to the various types of production support issues th
   * If the FPM/RD wants to update the intern's surname, they are authorized to do so. It is recommended to document the change with a brief note (1-3 sentences) on a Notes card for future reference/management.
 ## 2.4 Language Management
 * Requests for any change to a language (population, name, etc.)
-  * All requests should be directed to the Language Resource Coordinator, Roger Hanggi; the Field Operations Program Manager, [Tonia Berthiaume](https://seedcompany.slack.com/team/UMFMV4YUQ), can also be contacted if the LRC is unavailable.
+  * All requests should be directed to the Language Resource Coordinator, [Roger Hanggi](https://seedcompany.slack.com/team/U03EN4ZRFRV); the Field Operations Program Manager, [Tonia Berthiaume](https://seedcompany.slack.com/team/UMFMV4YUQ), can also be contacted if the LRC is unavailable.
 * Removing a language:
     * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
       * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
