@@ -26,7 +26,7 @@ This page serves as a guide to the various types of production support issues th
 # 2. Process
 ## 2.1 Project Team Management
 ## 2.2 PnP Issues
-* If users encounter PnP issues unrelated to Cord Field, they should contact the PnP spreadsheet owner (Harold Good) at pnp_info@tsco.org.
+* If users encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, directly at harold_good@tsco.org or via the official channel at pnp_info@tsco.org.
 * PnP is not being uploaded/figures are not being imported:
   * Ensure the uploaded file is the correct PnP for the project and quarter.
   * Check if the file is not a spreadsheet type other than a PnP.
