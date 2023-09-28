@@ -90,6 +90,9 @@ This page serves as a guide to the various types of production support issues th
   * When the uploaded PnP Year & Quarter date is 45 days older than the Fiscal Year & quarter of the current date, DOMO should label the project as "Outdated."
   * Once the quarterly PnP progress report for the current quarter is uploaded, it should automatically update downstream, and DOMO will remove the 'outdated' status.
     * After uploading the PnP to Cord, it may take 4-8 hours for the changes to be reflected in DOMO.
+* Invalid project status and engagement status combination; Domo Alert triggered.
+  * It's possible that the engagement was added after the Internship started but was not set to "Active".
+    * We must inform the FPM about the alert and request changes to the engagement status. If necessary, we can use Admin to override.
 
 # 3. Admin
 ## 3.1 New User | Role Change
