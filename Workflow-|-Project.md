@@ -167,6 +167,7 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 * project_revision@tsco.org
 ## Step B2 | Pending Change to Plan Approval
 ### Approvers
+* Project Manager
 * Regional Director
 * Field Operations Director
 ### Next Step Options
