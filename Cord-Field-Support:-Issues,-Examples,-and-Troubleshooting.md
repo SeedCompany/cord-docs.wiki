@@ -80,6 +80,8 @@ This page serves as a guide to the various types of production support issues th
 * Request for a new partner to be added or changes to reporting type/frequency:
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
 ## 2.6 Other
+* Requests to update the Field Budget amounts:
+   * The Field Project Manager works alongside the Financial Analyst to develop a budget during project development. Once the project and budget have been approved and the project is Active, the budget must go through a Change Request to be updated. To maintain financial oversite, the Financial Analyst is the only person who can update the budget.
 * Universal Budget Template (UBT) Issues:
    * For UBT issues unrelated to Cord Field, users must contact Financial Services (which owns the UBT spreadsheet). 
 ## 2.7 Domo Issues
