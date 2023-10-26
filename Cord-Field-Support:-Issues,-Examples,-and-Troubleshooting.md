@@ -47,9 +47,11 @@ This page serves as a guide to the various types of production support issues th
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
-* Requests to change project from "Did Not Develop" to "In Development":
-  * We don't want to make that kind of change. Projects marked as "Did Not Develop" should be left in that status for historic record. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project.
-    * Since Cord requires a project/engagement name to be unique, the FPM will have to change the name (many people add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
+* Requests to change projects from an end state (Did Not Develop, Completed, Terminated) to an active state (In Development, Active):
+  * If a project has progressed to its natural conclusion, we should not make any changes to it for historical purposes. Projects that have been marked as "Did Not Develop" or "Completed", for example, should remain in their respective statuses. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project.
+    * Since Cord requires a project name to be unique, the FPM will have to change the name (many people add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
+  * If the change was made by mistake recently, the agent can make the necessary correction.
+    * When changing the status from an end state, the agent must update the project and engagement statuses individually, as the engagement will not automatically follow the project status update.
 * Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
   * Check the managing partnerships under the Partnerships card, and see if the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 * Requests to upload a PnP into a previous/already closed Quarter:
