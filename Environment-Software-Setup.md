@@ -25,7 +25,7 @@ fi
 
 
 # Install packages
-brew install zsh git hub gpg fzf node corepack stripe/stripe-cli/stripe awscli
+brew install zsh git hub gpg fzf node corepack stripe/stripe-cli/stripe awscli edgedb/tap/edgedb-cli
 
 # Enable yarn via corepack
 corepack enable
