@@ -25,7 +25,10 @@ fi
 
 
 # Install packages
-brew install zsh git hub gpg fzf node yarn stripe/stripe-cli/stripe awscli
+brew install zsh git hub gpg fzf node corepack stripe/stripe-cli/stripe awscli
+
+# Enable yarn via corepack
+corepack enable
 
 # Create AWS config file as AWS nodejs lib requires it when AWS_SDK_LOAD_CONFIG=true
 aws configure set region us-east-2
@@ -46,7 +49,7 @@ export NODE_ENV=development
 EOT
 
 # Good dev GUI apps
-for app in authy rectangle gitify sfdx docker; do brew install --cask $app; done
+for app in authy rectangle gitify sf docker; do brew install --cask $app; done
 ```
 
 1. Update your system by running the following command, `softwareupdate --all --install --force`
