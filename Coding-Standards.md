@@ -9,16 +9,16 @@ The proper way to commit code into a codebase for a single PR is to break each a
 1. It allows the code review process to be much simpler as each logical piece can be reviewed separately
 2. It allows the possibility of isolating and/or reverting explicit changes in the future
 
-## # Functional Quality：
+## Functional Quality：
 Make sure that all of the functions are implemented and all of the Acceptance Criteria are checked/tested
 * Unit testing (Dev, JEST)
 * Regression Testing (Prod)
 * Smoke Testing (Prod or/and Dev)
 * The PR reviewers need to validate the functional quality and developers demo the functionality to the code reviewer when it’s needed.
 
-# Structural Quality 
-## Consistency:
-### Commenting (optional): 
+## Structural Quality 
+### Consistency:
+**Commenting (optional): **
 * Purpose
 * Description 
 ## Naming conventions: camelCase, clear, and descriptive, enforce homogeneous naming conventions.
