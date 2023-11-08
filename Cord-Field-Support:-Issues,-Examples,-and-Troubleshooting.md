@@ -67,9 +67,11 @@ This page serves as a guide to the various types of production support issues th
     * The FPM/RD manages the internship, and the Regional Team manages the project.
 * Requests to update or change the intern's surname:
   * If the FPM/RD wants to update the intern's surname, they are authorized to do so. It is recommended to document the change with a brief note (1-3 sentences) on a Notes card for future reference/management.
+* Requests to update project's sensitivity: see Language Management section
 ## 2.4 Language Management
-* Requests for any change to a language (population, name, etc.)
+* Requests for any change to a language (population, name, sensitivity, etc.)
   * All requests should be directed to the Language Resource Coordinator, [Roger Hanggi](https://seedcompany.slack.com/team/U03EN4ZRFRV); the Field Operations Program Manager, [Tonia Berthiaume](https://seedcompany.slack.com/team/UMFMV4YUQ), can also be contacted if the LRC is unavailable.
+    * Project sensitivity: it is not possible to change the sensitivity of a project, as it is determined by the highest sensitivity level of all the engaged languages. If the Project Manager wishes to change the project's sensitivity, he or she will need to request a change in the sensitivity level of the individual languages involved.
 * Removing a language:
     * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
       * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
