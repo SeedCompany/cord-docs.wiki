@@ -1,5 +1,8 @@
 Welcome to the Cord Field wiki, covering both the api and the frontend!
 
+## EdgeDB
+* [EdgeDB](https://github.com/SeedCompany/cord-docs/wiki/EdgeDB)
+
 ## Schema
 * [Database Schema](https://github.com/SeedCompany/cord-docs/wiki/Database-Schema)   
 * [Field Level Permissions](https://github.com/SeedCompany/cord-docs/wiki/Field-Level-Permissions) 
