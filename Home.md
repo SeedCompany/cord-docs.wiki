@@ -1,9 +1,5 @@
 Welcome to the Cord Field wiki, covering both the api and the frontend!
 
-## Roadmap
-* [Cord Roadmap](https://docs.google.com/document/d/1J4ANxuw_uA6Fzfw1V6qLBx3G2UegM-Cy3uus0lbNaL0/edit?usp=sharing)
-* [Cord Roadmap Technical Dependencies](https://docs.google.com/drawings/d/1uCEz9OukWTNeIcYLhS4ibW2cwXwcq0AT1tCrZYkPjK0/edit?usp=sharing)
-
 ## Schema
 * [Database Schema](https://github.com/SeedCompany/cord-docs/wiki/Database-Schema)   
 * [Field Level Permissions](https://github.com/SeedCompany/cord-docs/wiki/Field-Level-Permissions) 
