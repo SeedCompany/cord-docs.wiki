@@ -11,6 +11,10 @@ This page serves as a guide to the various types of production support issues th
     * Remember to check project vs. global scope
 ## 1.3 Data Issues
 ## 1.4 PnP Issues
+* Cord Field does not display/extract Actual Progress exceeding 100% from OBS or Storytelling PnPs.
+  * Cord is actually extracting the cumulative progress but converting percentages over 100% into different numbers.
+  * In the past, it was acceptable to have percentages that exceeded 100%, but Field has since revised this policy.
+  * The Project Manager needs to update the Planning tab to match/reflect completed stories, then re-upload the Planning PnP and the Progress PnP.
 ## 1.5 UI Issues
 ## 1.6 Other
 * "This status is not in an authorized sequence" error: 
