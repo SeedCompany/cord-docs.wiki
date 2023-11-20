@@ -56,8 +56,6 @@ This page serves as a guide to the various types of production support issues th
     * Since Cord requires a project name to be unique, the FPM will have to change the name (many people add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
   * If the change was made by mistake recently, the agent can make the necessary correction.
     * When changing the status from an end state, the agent must update the project and engagement statuses individually, as the engagement will not automatically follow the project status update.
-* Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
-  * Check the managing partnerships under the Partnerships card, and see if the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
 * Requests to upload a PnP into a previous/already closed Quarter:
   * The user must go to the Language in question, click All Reports on Quarterly Reports, then click on the desired Quarter (e.g., Q2, Q3 report). On Cumulative Progress, click View Details. If no PnP, just add it. If it is revised, then + New Version.
 ## 2.3.1 Internship | Engagement Management
@@ -85,7 +83,8 @@ This page serves as a guide to the various types of production support issues th
   * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active."
   * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a seamless workflow path.
 ## 2.5 Partner Management
-* Request for a new partner to be added or changes to reporting type/frequency:
+* Financial Reports card not showing monthly/quarterly records | User not being able to upload financial reports:
+  * Check the managing partnerships under the Partnerships card, and see if the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).* Request for a new partner to be added or changes to reporting type/frequency:
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
 ## 2.6 Other
 * Requests to update the Field Budget amounts:
