@@ -56,10 +56,13 @@ Make sure that all of the functions are implemented and all of the Acceptance Cr
 * Process data in smaller chunks rather than loading entire datasets into memory, especially for large files or databases.
 * Use constants or enums instead of magic numbers and strings to reduce memory usage and make code more readable.
 * Optimize database queries and indexes for efficient data retrieval.
+
 ### Security
-* Check the websites below for security:
-https://snyk.io/
-https://snyk.io/node-js/lodash
+> Because security is crucial, yet a vast topic, it can be difficult for one to asses things on their own. This is where dependency analyzers come into play.
+
+* An example of a dependency analyzer is [Snyk](https://snyk.io) (but there are many other free alternatives).
+  * When adding a new dependency, it's recommended to check with Snyk (or other dependency analyzers) and make sure there are no outstanding vulnerabilities in the needed version (e.g. lodash latest: https://snyk.io/node-js/lodash)
+
 ### Architecture design
 * Identify the major components and modules of the system. Define their responsibilities, interfaces, and relationships.
 * Define clear and well-documented interfaces for the components, specifying how they interact with each other. Contracts should outline the expectations and responsibilities of each component.
