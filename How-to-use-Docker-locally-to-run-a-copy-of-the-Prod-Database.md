@@ -7,6 +7,9 @@
         # Mount and persist database data
  	    volumes:
  	      - ./data:/var/lib/neo4j/data
+        # memory Settings
+            environment:
+              NEO4J_dbms_memory_transaction_total_max: 2.0GB
     ```
 * Start the db using `docker-compose up db`; if this works then you have a working container (otherwise troubleshoot)
 * Stop the db using `docker-compose down`. You can open a second terminal to do this or press `control + c` in the current terminal and then run the command
