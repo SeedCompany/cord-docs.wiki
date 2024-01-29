@@ -60,3 +60,4 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [Seed API Permission by Carson 10/09/2023](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/EaGM8lWsQ6dGiiLPiD8E6rcBqy-J6pZbRaBlzJs3gnmxIQ?e=6yDidI)
 * [EdgeDB by Bryan 11/20/2023](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/EaxL0r9qn6tDptGgqQUh3d0BaBwyzi5eNMO2PsMMCl32Ng?e=EBPatD)
 * [EdgeDB Schema by Bryan 1/8/2024](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/EdflEOVATa9JirusNPYwZmMBZw6FVqAoA3AuhaeeidiQrg?e=pRdiPv)
+* [EdgeDB Seeding by Bryan 1/29/2024](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/EbgIbQKsawVErdMi18G9X1gBD93Qp2gLnb4w1ueHM3oZXQ?e=5Twz5K)
