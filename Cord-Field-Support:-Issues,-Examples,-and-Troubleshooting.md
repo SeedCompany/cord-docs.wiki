@@ -30,16 +30,19 @@ This page serves as a guide to the various types of production support issues th
 # 2. Process
 ## 2.1 Project Team Management
 ## 2.2 PnP Issues
-* If users encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, directly at harold_good@tsco.org or via the official channel at pnp_info@tsco.org.
+* If users encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, via the official channel at pnp_info@tsco.org.
 * PnP is not being uploaded/figures are not being imported:
   * Ensure the uploaded file is the correct PnP for the project and quarter.
   * Check if the file is not a spreadsheet type other than a PnP.
 * Cumulative progress is not updating correctly:
-  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  If data exists, contact the dev team to debug; otherwise, it could be a formula issue, and the user should contact the spreadsheet owner, Harold Good.
+  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  
+    * If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should contact Harold Good, the spreadsheet owner.
+    * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
 * Progress detail is not updating when I upload the PnP progress report for the quarter:
   * Check to ensure step headers are correct in planning and progress sheets.
   * Make sure the PnP project date range in the Excel file matches the actual project beginning and end dates.
-  * Check to ensure you notated the correct Quarter in your PnP progress sheet; it should match the quarter for which it was planned in your PnP planning sheet.
+  * Make sure the Reporting Quarter selected in the PnP progress sheet matches the Quarter you are uploading the file for.
+    * The "Percent Finished & Cumulative sections" will only update if the reporting quarter is correct, as CF reads them to obtain progress updates.
   * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
 * Scripture Goal showing up as unidentifiable (e.g., Isa 34/1292 vs Isa 10:1-34):
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column.
