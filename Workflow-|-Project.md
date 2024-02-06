@@ -44,8 +44,8 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 * Field Operations Director
 ### Next Step Options
 * Preparing for Financial Endorsement
-* (Endorse Project Plan)
-* (Do Not Endorse Project Plan)
+  * (Endorse Project Plan)
+  * (Do Not Endorse Project Plan)
 ### Notifications
 * Team
 ## Step 5 | Preparing for Financial Endorsement
