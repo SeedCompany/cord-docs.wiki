@@ -137,8 +137,6 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 * Finalizing Completion (Finalize Completion)
 ### Notifications
 * Team
-* Controllers
-* project_approval@tsco.org
 ## Step A2 | Active - Changed Plan
 ### Approvers
 * Project Manager
@@ -150,6 +148,7 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 * Finalizing Completion (Finalize Completion)
 ### Notifications
 * Team
+* Controller
 * project_extension@tsco.org
 * project_revision@tsco.org
 ## Step B1 | Discussing Change to Plan
@@ -208,7 +207,7 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 ### Next Step Options
 * Discussing Suspension (Send Back for Corrections)
 * Suspended (Approve Suspension)
-* Active/Active - Changed Plan (Reject Suspension)
+* Active / Active - Changed Plan (Reject Suspension)
 ### Notifications
 * Team
 * project_suspension@tsco.org
@@ -252,7 +251,7 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 * Field Operations Director
 ### Next Step Options
 * Pending Termination Approval (Submit for Approval)
-* Discussing ReActivation / Suspended / Active (Will Not Terminate)
+* Discussing ReActivation / Suspended / Active / Active - Changed Plan  (Will Not Terminate)
 ### Notifications
 * Team
 * project_termination@tsco.org
@@ -263,16 +262,18 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 ### Next Step Options
 * Terminated (Approve Termination)
 * Discussing Termination (Send Back for Corrections)
-* Discussing ReActivation / Suspended / Active (Will Not Terminate)
+* Discussing ReActivation / Suspended / Active / Active - Changed Plan (Will Not Terminate)
 ### Notifications
 * Team
 * project_termination@tsco.org
 ## Workflow F1 | Finalizing Completion
 ### Approvers
+* Controller
 * Project Manager
 * Regional Director
 * Field Operations Director
 * Financial Analyst
+* Lead Financial Analyst
 ### Next Step Options
 * Active / Active - Changed Plan (Still Working)
 * Completed (Complete)
