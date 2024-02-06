@@ -66,8 +66,8 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 * Financial Analyst
 ### Next Step Options
 * Finalizing Project Proposal 
-> (Endorse Project Plan)
-> (Do Not Endorse Project Plan)
+  * (Endorse Project Plan)
+  * (Do Not Endorse Project Plan)
 ### Notifications
 * Team
 ## Step 7 | Finalizing Project Proposal
