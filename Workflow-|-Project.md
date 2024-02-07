@@ -266,7 +266,7 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 ### Next Step Options
 * Terminated (Approve Termination)
 * Discussing Termination (Send Back for Corrections)
-* Discussing ReActivation / Suspended / Active / Active - Changed Plan (Will Not Terminate)
+* Discussing ReActivation / Suspended / Active/Active - Changed Plan (Will Not Terminate)
 ### Notifications
 * Team
 * project_termination@tsco.org
@@ -279,7 +279,7 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 * Financial Analyst
 * Lead Financial Analyst
 ### Next Step Options
-* Active / Active - Changed Plan (Still Working)
+* Active/Active - Changed Plan (Still Working)
 * Completed (Complete)
 ### Notifications
 * Team
