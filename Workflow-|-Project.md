@@ -302,7 +302,7 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 * None
 ### Notifications
 * Team
-* project_ termination@tsco.org
+* project_termination@tsco.org
 
 # Status | Completed
 ## Step | Completed
