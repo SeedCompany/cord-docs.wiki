@@ -114,6 +114,8 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 ### Notifications
 * Team
 * Controllers
+* project_approval@tsco.org (Active)
+* projects@tsco.org (Active)
 ## Step 11 | On Hold for Finance Confirmation
 ### Approvers
 * Controller
