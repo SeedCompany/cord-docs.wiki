@@ -255,7 +255,7 @@ Diagrams for **In Development** and **Active** workflows can be viewed here: htt
 * Field Operations Director
 ### Next Step Options
 * Pending Termination Approval (Submit for Approval)
-* Discussing ReActivation / Suspended / Active / Active - Changed Plan  (Will Not Terminate)
+* Discussing ReActivation / Suspended / Active/Active - Changed Plan  (Will Not Terminate)
 ### Notifications
 * Team
 * project_termination@tsco.org
