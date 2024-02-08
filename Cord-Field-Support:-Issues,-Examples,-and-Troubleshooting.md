@@ -55,7 +55,7 @@ This page serves as a guide to the various types of production support issues th
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
 * "You do not have permission to delete this budget record" message:
-  * Currently, it's not possible to delete a budget record in Cord Field. This is a limitation of Cord, but the development team has created a ticket to address it. The issue is not related to the amounts but rather to the fiscal years. When you update the MOU dates by removing a fiscal year from the original plan, you are essentially "deleting" the budget record for that FY.
+  * Currently, it's not possible to delete a budget record in Cord Field. This is a limitation of Cord, but the development team has created a ticket to address it. The issue is not related to the amounts but rather to the fiscal years. When the team updates the MOU dates by removing a fiscal year from the original plan, they are essentially "deleting" the budget record for that FY.
     * "In development" projects: the agent can use Admin privileges to update the MOU dates.
     * "Active" projects: The Lead Financial Analyst and/or Financial Analyst must be added to the ticket for confirmation before the agent updates MOU dates.
 * "Submit _incomplete_ report" message:
