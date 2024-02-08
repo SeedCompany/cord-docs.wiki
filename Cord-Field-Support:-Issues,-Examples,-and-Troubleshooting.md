@@ -54,6 +54,10 @@ This page serves as a guide to the various types of production support issues th
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
+* "You do not have permission to delete this budget record" message:
+  * Currently, it's not possible to delete a budget record in Cord Field. This is a limitation of Cord, but the development team has created a ticket to address it. The issue is not related to the amounts but rather to the fiscal years. When you update the MOU dates by removing a fiscal year from the original plan, you are essentially "deleting" the budget record for that FY.
+    * "In development" projects: the agent can use Admin privileges to update the MOU dates.
+    * "Active" projects: The Lead Financial Analyst and/or Financial Analyst must be added to the ticket for confirmation before the agent updates MOU dates.
 * "Submit _incomplete_ report" message:
   * The "submit incomplete report" message is a new feature recently added to Cord Field. In the progress report's Team News and Stories sections, each variant box (Investor Communication, Field Operations, Translation, Partner) has a responsible role (Project Manager, Marketing, Partner, etc.). If the person logged in does not complete one of those sections, a notification pop-up dialog box will appear to remind them to fill it in before submitting. It's not an error, just a reminder. They can ignore it and submit the report with an empty response if they wish to do so.
     * For Project Managers, the notifications are tied to the Field Operations section. If the Story and Team News sections for the Field Operations box are filled out, they should not receive any notifications. They can edit other sections, including the Partner one. However, they will receive notifications only for the Field Operations section if no data exists.
