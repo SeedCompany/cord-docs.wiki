@@ -9,4 +9,4 @@ This page will contain the documentation for EdgeDB as it is built out.
 * TBD
 
 # Queries
-* TBD
+* [Creation/Refactoring Work](https://github.com/SeedCompany/cord-docs/wiki/Creation-Migration-of-queries-from-Neo4j-to-EdgeDB)
