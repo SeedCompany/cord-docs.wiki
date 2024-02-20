@@ -10,20 +10,20 @@ Although the primary task here is to create new EdgeDB repos that are completely
   * Remove `async`; the previous API was potentially fetching things from the DB, but the current API assumes it already has everything
   * The above will allow the unwrapping of all `Promise.all` calls throughout the entire service; remove the method doing this
 * Reads
-  * Should only be one db call
+  * Should only be one repo call
 * Creates
-  * Should only be one db call
+  * Should only be one repo call
   * Move constraint checks to repo
   * Okay to leave `this.privileges(...)` calls for now
 * Updates
-  * Two db calls (one read and one update; everything else should be moved to the repo)
+  * Two repo calls (one read and one update; everything else should be moved to the repo)
   * `verifyChanges` and `getActualChanges` previously needed secure objects, but the new API doesn't need those
   * Switch from the `readOne` method in the service to the `readOne` method in the repo
 * Deletes
-  * Two db calls
+  * Two repo calls
   * Okay to leave `this.privileges(...)` calls for now
 * Lists
-  * Should only be one db call
+  * Should only be one repo call
   * Remove any `mapListResults` methods
   * Move any "can read redacted" checks to the repo
 
