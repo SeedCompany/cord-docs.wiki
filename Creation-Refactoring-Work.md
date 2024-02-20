@@ -30,3 +30,8 @@ Although the primary task here is to create new EdgeDB repos that are completely
 ### Repository
 * Updates
   * Adjust update input to accept `UnsecuredDto<Object>`
+
+### Examples
+* [Field Region Queries](https://github.com/SeedCompany/cord-api-v3/pull/3052)
+* Location - Coming Soon!
+* Language - Coming Soon!
