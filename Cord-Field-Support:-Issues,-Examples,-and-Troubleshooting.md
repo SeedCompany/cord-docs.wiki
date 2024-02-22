@@ -35,7 +35,7 @@ This page serves as a guide to the various types of production support issues th
 ## 2.2 PnP Issues
 * Questions about the percentages under the PnP step headers:
   * Although the headers should correspond to the step names in Cord Field, percentages may be updated to reflect different processes by field partners.
-    * The percentages are not directly imported into Cord Field, but they are taken into account with the PnP's cumulative summary percentages.. 
+    * The percentages are not directly imported into Cord Field, but they are taken into account with the PnP's cumulative summary percentages. 
 * If users encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, via the official channel at pnp_info@tsco.org.
 * PnP is not being uploaded/figures are not being imported:
   * Ensure the uploaded file is the correct PnP for the project and quarter.
