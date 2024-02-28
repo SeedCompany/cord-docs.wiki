@@ -132,8 +132,7 @@ This page serves as a guide to the various types of production support issues th
 # 4. Other
 * Training site requests (Cord Field Training):
   * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact Abby Reynolds or Mike McCord.
-  * For systems issues, we may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
-  * Requests to add users to the training site can be fulfilled since it does not provide access to real projects.  
+  * For systems issues, we may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).  
 * Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
   * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to adjust the Partner's update. 
 * Questions about missing folders or standard folders in the Files card:
