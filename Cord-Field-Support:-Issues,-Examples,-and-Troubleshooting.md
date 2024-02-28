@@ -106,7 +106,7 @@ This page serves as a guide to the various types of production support issues th
 * Requests to update the Field Budget amounts:
    * The Field Project Manager works alongside the Financial Analyst to develop a budget during project development. Once the project and budget have been approved and the project is Active, the budget must go through a Change Request to be updated. To maintain financial oversite, the Financial Analyst is the only person who can update the budget.
 * Universal Budget Template (UBT) Issues:
-   * For UBT issues unrelated to Cord Field, users must contact Financial Services (which owns the UBT spreadsheet). 
+   * For issues with the UBT not related to Cord Field, users must contact Financial Services, which manages the UBT spreadsheet. 
 ## 2.7 Domo Issues
 * Users who encounter DOMO issues unrelated to Cord Field should contact the Data Strategy Manager, [Joe Reynolds](https://seedcompany.slack.com/team/UJN6Z0ZDE), or the Data Architect and Analyst, [Ken Jones](https://seedcompany.slack.com/team/U2999UYGG).
   * We can also redirect tickets to the DOMO queue.
