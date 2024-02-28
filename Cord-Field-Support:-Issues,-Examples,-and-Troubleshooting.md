@@ -99,7 +99,7 @@ This page serves as a guide to the various types of production support issues th
   * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a seamless workflow path.
 ## 2.5 Partner Management
 * Financial Reports card does not display monthly or quarterly records | users cannot upload financial reports. 
-  * Please check the managing partnerships under the Partnerships card and ensure that the "Financial Reporting Frequency" prompt has been selected (Monthly/Quarterly).
+  * User must check the managing partnerships under the Partnerships card and ensure that the "Financial Reporting Frequency" prompt has been selected for Monthly or Quarterly.
 * Request for a new partner to be added or changes to reporting type/frequency:
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
 ## 2.6 Other
