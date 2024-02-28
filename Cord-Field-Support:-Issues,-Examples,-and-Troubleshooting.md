@@ -18,10 +18,8 @@ This page serves as a guide to the various types of production support issues th
 ## 1.5 UI Issues
 ## 1.6 Other
 * "This status is not in an authorized sequence" error: 
-  * Example: User tries to update project status to "Approve Suspension" but gets the error message. 
-  * Agent may check the workflow to confirm that the user should have permission to make the change.
-    * If the user has permission, the Agent may use Admin privileges to override the status.
-    * If the user does not have permission, the Agent must indicate the team member authorized to update the status. 
+  * The user receives the "sequence" message while attempting to update the project status despite having the correct permissions.
+    * After verifying the workflow to confirm the user's permission to update the status, the agent may use Admin privileges to override the status.
       * This data issue is recurring and should be resolved after the EdgeDB migration.
 * Quarterly progress report community story not accessible (note this should not happen after a fix is in place):
   * To solve this, go to the pertinent quarterly progress report
