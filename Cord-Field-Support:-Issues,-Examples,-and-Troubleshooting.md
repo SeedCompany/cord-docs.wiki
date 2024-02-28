@@ -130,8 +130,9 @@ This page serves as a guide to the various types of production support issues th
   * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director or Field Operations Director.
 
 # 4. Other
-* Questions about the Cord Field Training site:
-  * For issues with the training environment, we may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
+* Cord Field Training requests:
+  * Field is responsible for managing the training site, so for general requests, such as role assignments or partner addition, the user must contact Abby Reynolds or Mike McCord.
+  * For systems issues, we may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
   * Requests to add users to the training site can be fulfilled since it does not provide access to real projects.  
 * Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
   * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to adjust the Partner's update. 
