@@ -127,7 +127,7 @@ This page serves as a guide to the various types of production support issues th
   * Certain users need general access to projects but do not necessarily need to become team members; on those occasions, the "Leadership" role might be granted; check with Product Owners for individual cases. 
     * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
 * Project-related requests: 
-  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Regional Director or Field Operations Director.
+  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Project Manager, Regional Director, or Field Operations Director.
 
 # 4. Other
 * Training site requests (Cord Field Training):
