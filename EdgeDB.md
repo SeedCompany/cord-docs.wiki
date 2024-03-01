@@ -9,4 +9,4 @@ This page will contain the documentation for EdgeDB as it is built out.
 * TBD
 
 # Queries
-* [Migration/Refactoring Work](https://github.com/SeedCompany/cord-docs/wiki/Creation-%5C---Refactoring-Work)
+* [Migration/Refactoring Work](https://github.com/SeedCompany/cord-docs/wiki/Migration--%5C---Refactoring-Work)
