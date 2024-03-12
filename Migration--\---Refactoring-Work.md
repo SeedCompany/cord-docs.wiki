@@ -34,5 +34,5 @@ Although the primary task here is to create new EdgeDB repos that are completely
 
 ### Examples
 * [Field Region Queries](https://github.com/SeedCompany/cord-api-v3/pull/3052)
-* Location - Coming Soon!
+* [Location Queries](https://github.com/SeedCompany/cord-api-v3/pull/3074)
 * Language - Coming Soon!
