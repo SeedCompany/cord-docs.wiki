@@ -30,7 +30,7 @@ Although the primary task here is to create new EdgeDB repos that are completely
 ### Repository
 * Updates
   * Adjust update input to accept `UnsecuredDto<Object>`
-  * A final read call should be performed (and returned) after the update call
+  * A final read call should be performed (and returned) after the update call (if the result is being used in the service)
 
 ### Examples
 * [Field Region Queries](https://github.com/SeedCompany/cord-api-v3/pull/3052)
