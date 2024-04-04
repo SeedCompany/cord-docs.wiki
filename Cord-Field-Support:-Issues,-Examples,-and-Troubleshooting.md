@@ -60,6 +60,8 @@ This page serves as a guide to the various types of production support issues th
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
+* Multiplication Projects:
+  * Multiplication Projects are either not funded by Seed Company or Minority funded (The majority are minority funded). Sometimes, Seed Company provides resources (like consulting to the organization) without providing funding to the project(s).
 * Requests to change or update the project's start and end dates:
   * For projects _In Development_: Project managers should be able to update the start and end dates. If they are unable to do so, please contact the development team for debugging. In the meantime, Agents can use their admin privileges to update the dates.
   * For _Active_ projects: any changes to active projects must be processed through a Change to Plan, so the Agent must contact the Financial Analyst for approval. The Financial Analyst may change the dates, or the Agent may make the change after receiving approval from the FA.
