@@ -102,9 +102,12 @@ This page serves as a guide to the various types of production support issues th
   * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active."
   * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a seamless workflow path.
 ## 2.5 Partner Management
+* Request for a new Partner to be added to Cord Field:
+  * Must go through the Director of Financial Services ([Bety Garcia](https://seedcompany.slack.com/archives/D0686UFPC3T)) or other Controller in Cord.
+    * In the event that none of the Controllers are available, the agent may contact a Lead Financial Analyst.
 * Financial Reports card does not display monthly or quarterly records | users cannot upload financial reports. 
   * User must check the managing partnerships under the Partnerships card and ensure that the "Financial Reporting Frequency" prompt has been selected for Monthly or Quarterly.
-* Request for a new partner to be added or changes to reporting type/frequency:
+* Requests for changes to reporting type/frequency:
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
 ## 2.6 Other
 * Requests to update the Field Budget amounts:
