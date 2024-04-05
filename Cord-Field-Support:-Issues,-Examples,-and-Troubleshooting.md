@@ -97,6 +97,8 @@ This page serves as a guide to the various types of production support issues th
 ## 2.4 Language Management
 * Requests for any change to a language (population, name, sensitivity, etc.)
   * All requests should be directed to the Language Resource Coordinator, [Roger Hanggi](https://seedcompany.slack.com/team/U03EN4ZRFRV); the Field Operations Program Manager, [Tonia Berthiaume](https://seedcompany.slack.com/team/UMFMV4YUQ), may be contacted if the LRC is unavailable.
+* Language Names in Cord:
+  * The strict Seed Company rule is that any language with a sensitivity level of medium or high must have and use a SC name (pseudonym) that is different from the actual/official language name. 
 * Removing a language:
     * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
       * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
