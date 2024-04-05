@@ -30,7 +30,7 @@ This page serves as a guide to the various types of production support issues th
 # 2. Process
 ## 2.1 Project Team Management
 * Requests to temporarily add Consultant roles to people's profiles:
-  * It is common practice to have other Seed Company Consultants assigned for a limited period of time to review and endorse projects when the project's Consultant is unavailable.
+  * It is common practice to have other Seed Company Staff assigned for a limited period of time to review and endorse projects when the project's Consultant is unavailable.
     * The agent can add the requested role, but it is advised to keep track of the change to remove the role when no longer needed.
 ## 2.2 PnP Issues
 * If users encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, via the official channel at pnp_info@tsco.org.
