@@ -62,7 +62,7 @@ This page serves as a guide to the various types of production support issues th
 ## 2.3 Project | Engagement Management
 * Requests to change Project sensitivity: 
   * It is not possible to adjust a project's sensitivity, as it is determined by the highest sensitivity level of all the languages involved. 
-   * If the Project Manager wants to change the project's sensitivity, they need to request a change in the sensitivity level of the individual languages (refer to 2.4 Language Management).
+    * If the Project Manager wants to change the project's sensitivity, they need to request a change in the sensitivity level of the individual languages (refer to 2.4 Language Management).
 * Project Sensitivity defaulted to "High" upon creation: 
   * When creating a project in Cord, the sensitivity level is set to "High" by default. However, once an engagement is added, the project's sensitivity level will be updated to match the engagement's level.
 * Multiplication Projects:
