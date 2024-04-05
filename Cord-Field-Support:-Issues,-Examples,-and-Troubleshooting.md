@@ -60,8 +60,8 @@ This page serves as a guide to the various types of production support issues th
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
-* Project Sensitivity defaulted to "High" upon creation:
-  * When creating a project in Cord, the sensitivity level is set to "High" by default. However, once an engagement is added, the project's sensitivity level will be updated to match the engagement's level.
+* Requests to change Project sensitivity: It is not possible to adjust a project's sensitivity, as it is determined by the highest sensitivity level of all the languages involved. If the Project Manager wants to change the project's sensitivity, they need to request a change in the sensitivity level of the individual languages (refer to 2.4 Language Management).
+* Project Sensitivity defaulted to "High" upon creation: When creating a project in Cord, the sensitivity level is set to "High" by default. However, once an engagement is added, the project's sensitivity level will be updated to match the engagement's level.
 * Multiplication Projects:
   * Multiplication projects at Seed Company refer to initiatives where partners take primary responsibility for designing, monitoring, and funding the projects. These projects are either not funded by Seed Company or are minority funded, with the majority being minority funded. Seed Company may provide resources such as consulting to the organization without providing direct funding to the projects. This information was confirmed by Justin Stanford, who received clarification from Mark Farr.
 * Requests to change or update the project's start and end dates:
@@ -94,7 +94,6 @@ This page serves as a guide to the various types of production support issues th
 ## 2.4 Language Management
 * Requests for any change to a language (population, name, sensitivity, etc.)
   * All requests should be directed to the Language Resource Coordinator, [Roger Hanggi](https://seedcompany.slack.com/team/U03EN4ZRFRV); the Field Operations Program Manager, [Tonia Berthiaume](https://seedcompany.slack.com/team/UMFMV4YUQ), may be contacted if the LRC is unavailable.
-    * Project sensitivity: it is not possible to change the sensitivity of a project, as it is determined by the highest sensitivity level of all the engaged languages. If the Project Manager wishes to change the project's sensitivity, he or she will need to request a change in the sensitivity level of the individual languages involved.
 * Removing a language:
     * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
       * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
