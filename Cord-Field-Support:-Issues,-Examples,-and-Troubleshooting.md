@@ -60,6 +60,8 @@ This page serves as a guide to the various types of production support issues th
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
+* Project Sensitivity defaulted to "High" upon creation:
+  * By default, Cord sets the sensitivity level to "High" when creating a project. However, the project's sensitivity level is updated to match the engagement's sensitivity level once an engagement is added to the project.
 * Multiplication Projects:
   * Multiplication projects at Seed Company refer to initiatives where partners take primary responsibility for designing, monitoring, and funding the projects. These projects are either not funded by Seed Company or are minority funded, with the majority being minority funded. Seed Company may provide resources such as consulting to the organization without providing direct funding to the projects. This information was confirmed by Justin Stanford, who received clarification from Mark Farr.
 * Requests to change or update the project's start and end dates:
