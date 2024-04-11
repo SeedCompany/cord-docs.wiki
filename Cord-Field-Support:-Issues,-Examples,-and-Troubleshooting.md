@@ -60,13 +60,13 @@ This page serves as a guide to the various types of production support issues th
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
+* Multiplication Projects:
+  * Multiplication projects at Seed Company refer to initiatives where partners take primary responsibility for designing, monitoring, and funding the projects. These projects are either not funded by Seed Company or are minority funded, with the majority being minority funded. Seed Company may provide resources such as consulting to the organization without providing direct funding to the projects.
 * Requests to change Project sensitivity: 
   * It is not possible to adjust a project's sensitivity, as it is determined by the highest sensitivity level of all the languages involved. 
     * If the Project Manager wants to change the project's sensitivity, they need to request a change in the sensitivity level of the individual languages (refer to 2.4 Language Management).
 * Project Sensitivity defaulted to "High" upon creation: 
   * When creating a project in Cord, the sensitivity level is set to "High" by default. However, once an engagement is added, the project's sensitivity level will be updated to match the engagement's level.
-* Multiplication Projects:
-  * Multiplication projects at Seed Company refer to initiatives where partners take primary responsibility for designing, monitoring, and funding the projects. These projects are either not funded by Seed Company or are minority funded, with the majority being minority funded. Seed Company may provide resources such as consulting to the organization without providing direct funding to the projects. This information was confirmed by Justin Stanford, who received clarification from Mark Farr.
 * Requests to change or update the project's start and end dates:
   * For projects _In Development_: Project managers should be able to update the start and end dates. If they are unable to do so, please contact the development team for debugging. In the meantime, Agents can use their admin privileges to update the dates.
   * For _Active_ projects: any changes to active projects must be processed through a Change to Plan, so the Agent must contact the Financial Analyst for approval. The Financial Analyst may change the dates, or the Agent may make the change after receiving approval from the FA.
