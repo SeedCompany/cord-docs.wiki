@@ -24,6 +24,13 @@ git config --global push.default current
 
 # Remove remote branches locally if the remote has deleted them
 git config --global remote.origin.prune true
+
+# Automatically updates branches based on other branches when rebasing the branch closest to develop
+git config --global rebase.updateRefs true
+
+# Automatically squashes commits like "fixup! ..." and "squash! ..." when rebasing.
+# This allows adjusting branch commits without having to do an interactive rebase.
+git config --global rebase.autosquash true
 ```
 
 Here are some other optional, more opinionated ones:
