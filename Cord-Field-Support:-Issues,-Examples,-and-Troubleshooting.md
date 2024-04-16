@@ -60,6 +60,8 @@ This page serves as a guide to the various types of production support issues th
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
+* Requests to upload more photos to reports:
+  * At this time, users can only upload one photo in the quarterly report section. Additional photos can be uploaded to a photos folder in the files card.
 * Multiplication Projects:
   * Multiplication projects at Seed Company refer to initiatives where partners take primary responsibility for designing, monitoring, and funding the projects. These projects are either not funded by Seed Company or are minority funded, with the majority being minority funded. Seed Company may provide resources such as consulting to the organization without providing direct funding to the projects.
 * Requests to change Project sensitivity: 
