@@ -17,6 +17,8 @@ This page serves as a guide to the various types of production support issues th
   * The Project Manager needs to update the Planning tab to match/reflect completed stories, then re-upload the Planning PnP and the Progress PnP.
 ## 1.5 UI Issues
 ## 1.6 Other
+* Upload Files button:
+  * The "Upload Files" button on the project's main page allows users to upload files to the Files card. From there, they can drag and drop the files to any folder within the card.
 * "This status is not in an authorized sequence" error: 
   * The user receives the "sequence" message while attempting to update the project status despite having the correct permissions.
     * After verifying the workflow to confirm the user's permission to update the status, the agent may use Admin privileges to override the status.
