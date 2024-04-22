@@ -21,6 +21,7 @@ Although the primary task here is to create new EdgeDB repos that are completely
   * Switch from the `readOne` method in the service to the `readOne` method in the repo
 * Deletes
   * Two repo calls
+  * Switch from the `readOne` method in the service to the `readOne` method in the repo
   * Okay to leave `this.privileges(...)` calls for now
 * Lists
   * Should only be one repo call
