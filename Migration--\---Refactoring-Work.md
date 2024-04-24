@@ -13,7 +13,7 @@ Although the primary task here is to create new EdgeDB repos that are completely
   * Should only be one repo call
 * Creates
   * Should only be one repo call
-  * Move constraint checks to repo
+  * Move constraints / checks to repo
   * Okay to leave `this.privileges(...)` calls for now
 * Updates
   * Two repo calls (one read and one update; everything else should be moved to the repo)
