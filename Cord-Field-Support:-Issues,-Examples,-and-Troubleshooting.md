@@ -62,6 +62,13 @@ This page serves as a guide to the various types of production support issues th
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 ## 2.3 Project | Engagement Management
+* Requests to verify photos that were included in previous Quarterly Reports:
+  1. Go to the respective Quarterly Reports card.
+  2. Click on "All Reports".
+  3. Select the Quarter you want to review.
+  4. On the cumulative progress card, click on "View Details".
+  5. Once you're there, click on the "Media" step in the sidebar on the right.
+  6. To access the images, click on the drop-down arrow located on the right side of each variant box (Investor Communications, Field Operations, etc.).
 * Requests to upload more photos to reports:
   * At this time, users can only upload one photo in the quarterly report section. Additional photos can be uploaded to a photos folder in the files card.
 * Multiplication Projects:
