@@ -1,6 +1,7 @@
 # Common errors and their resolutions when working with Edge + Neo4j migration
 ## Issues with Dates not being nullable
-Here's a detailed convo from Carson about Dates and how the nullability can throw certain TS errors: 
+Here's a detailed convo from Carson about Dates and how the nullability can throw certain TS errors. 
+*Note* This is a specific example about Ceremony, but this same issue has crept up on many resources. 
 
 Finally TS tells us the error is
 
