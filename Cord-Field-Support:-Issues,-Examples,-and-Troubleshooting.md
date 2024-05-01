@@ -153,6 +153,9 @@ This page serves as a guide to the various types of production support issues th
     * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
 * Project-related requests: 
   * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Project Manager, Regional Director, or Field Operations Director.
+* Contractors Access to Cord:
+  * Contractors are granted access to Cord Field only after they have an active contract with Seed Company, which includes signing an NDA.
+  * Currently, we do not require contractors to sign the Prudence Protocol.
 
 # 4. Other
 * Training site requests (Cord Field Training):
