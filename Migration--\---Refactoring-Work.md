@@ -37,4 +37,4 @@ Although the primary task here is to create new EdgeDB repos that are completely
 * [Field Region Queries](https://github.com/SeedCompany/cord-api-v3/pull/3052)
 * [Location Queries](https://github.com/SeedCompany/cord-api-v3/pull/3074)
 * [Variance Explanation](https://github.com/SeedCompany/cord-api-v3/pull/3116)
-* Language - Coming Soon!
+* [Language](https://github.com/SeedCompany/cord-api-v3/pull/3118)
