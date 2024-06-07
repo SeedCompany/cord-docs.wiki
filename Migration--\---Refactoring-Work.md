@@ -29,6 +29,9 @@ Although the primary task here is to create new EdgeDB repos that are completely
   * Move any "can read redacted" checks to the repo
 
 ### Repository
+* Hydrate
+  * Any `ID`s that were changed to `LinkTo`s in the dto need to have their reference adjusted here to be an object as well
+    * Example `language: 'language.id'` -> `language: 'language { .id }'` 
 * Updates
   * Adjust update input to accept `UnsecuredDto<Object>`
   * A final read call should be performed (and returned) after the update call (if the result is being used in the service)
