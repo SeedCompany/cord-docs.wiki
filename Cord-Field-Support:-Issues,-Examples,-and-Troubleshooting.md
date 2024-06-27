@@ -6,9 +6,9 @@ This page serves as a guide to the various types of production support issues th
 * User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
   * First, verify that the specific role should have the requested permission;
     * One of the developers may be asked by the agent to provide an updated version of the permissions file.
+      * The developer may need to check the permissions for that person’s role in the API policies
+        * Remember to check project vs. global scope
     * If it still needs to be clarified, contact the Product Manager.
-  * Need to check the permissions for that person’s role in the API policies
-    * Remember to check project vs. global scope
 ## 1.3 Data Issues
 ## 1.4 PnP Issues
 * Cord Field does not display/extract Actual Progress exceeding 100% from OBS or Storytelling PnPs.
