@@ -6,7 +6,7 @@ This page serves as a guide to the various types of production support issues th
 * User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
   * First, verify that the user's role should have the requested permission.
     * If needed, ask one of the developers to provide an updated version of the permissions file from the API policies.
-  * Consider the difference between project-specific and global permissions
+  * Consider the difference between project-specific and global permissions.
   * If there is still uncertainty, contact the Product Manager for further clarification.
 ## 1.3 Data Issues
 ## 1.4 PnP Issues
