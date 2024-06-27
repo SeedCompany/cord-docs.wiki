@@ -49,8 +49,9 @@ This page serves as a guide to the various types of production support issues th
 
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
 
-    * If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should contact Harold Good, the spreadsheet owner.
-    * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
+
+        * If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should contact Harold Good, the spreadsheet owner.
+        * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
 * Progress detail is not updating when I upload the PnP progress report for the quarter:
   * Check to ensure step headers are correct in planning and progress sheets.
   * Make sure the PnP project date range in the Excel file matches the actual project beginning and end dates.
