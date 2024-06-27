@@ -45,7 +45,7 @@ This page serves as a guide to the various types of production support issues th
   * Ensure the uploaded file is the correct PnP for the project and quarter.
   * Check if the file is not a spreadsheet type other than a PnP.
 * Cumulative progress is not updating correctly:
-  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  
+  * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells:  
 
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
 
