@@ -46,8 +46,8 @@ This page serves as a guide to the various types of production support issues th
   * Check if the file is not a spreadsheet type other than a PnP.
 * Cumulative progress is not updating correctly:
   * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells.  
-        * If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should contact Harold Good, the spreadsheet owner.
-        * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
+    * If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should contact Harold Good, the spreadsheet owner.
+    * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
 
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
 
