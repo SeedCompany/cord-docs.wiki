@@ -19,9 +19,11 @@ This page serves as a guide to the various types of production support issues th
 * Upload Files button:
   * The "Upload Files" button on the project's main page allows users to upload files to the Files card. From there, they can drag and drop the files to any folder within the card.
 * "This status is not in an authorized sequence" error: 
-![Authorized Sequence Error Message](https://github.com/SeedCompany/cord-docs/assets/131717000/bc620b7f-0353-40d4-a4d3-f2411b4dc635)
   * The user receives the "sequence" message while attempting to update the project status despite having the correct permissions.
     * After verifying the workflow to confirm the user's permission to update the status, the agent may use Admin privileges to override the status.
+
+![Authorized Sequence Error Message](https://github.com/SeedCompany/cord-docs/assets/131717000/bc620b7f-0353-40d4-a4d3-f2411b4dc635)
+
       * This data issue is recurring and should be resolved after the EdgeDB migration.
 * Quarterly progress report community story not accessible (note this should not happen after a fix is in place):
   * To solve this, go to the pertinent quarterly progress report
