@@ -18,7 +18,7 @@ This page serves as a guide to the various types of production support issues th
 ## 1.6 Other
 * Upload Files button:
   * The "Upload Files" button on the project's main page allows users to upload files to the Files card. From there, they can drag and drop the files to any folder within the card.
-* [Needs update]"This status is not in an authorized sequence" error: 
+* **[Needs update]**"This status is not in an authorized sequence" error: 
 
 ![Authorized Sequence Error Message](https://github.com/SeedCompany/cord-docs/assets/131717000/bc620b7f-0353-40d4-a4d3-f2411b4dc635)
 
