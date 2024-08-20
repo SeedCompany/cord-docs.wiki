@@ -22,9 +22,8 @@ This page serves as a guide to the various types of production support issues th
 
 ![Screenshot 2024-08-20 at 09 36 49](https://github.com/user-attachments/assets/dbfffd2b-0851-425f-8923-774ee9acba4d)
 
-  * The user receives the "sequence" message while attempting to update the project status despite having the correct permissions.
-    * After verifying the workflow to confirm the user's permission to update the status, the agent may use Admin privileges to override the status.
-      * This data issue is recurring and should be resolved after the EdgeDB migration.
+  * The user receives the message while attempting to update the project status despite having the correct permissions.
+    * Tell the user to verify and update the engagement(s) status before proceeding with updating the project status.
 * **[Needs update]** Quarterly progress report community story not accessible (note this should not happen after a fix is in place):
   * To solve this, go to the pertinent quarterly progress report
   * Use the Admin override to change the status to "In Review."
