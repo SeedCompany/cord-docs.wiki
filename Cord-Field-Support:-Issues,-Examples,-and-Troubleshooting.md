@@ -18,9 +18,9 @@ This page serves as a guide to the various types of production support issues th
 ## 1.6 Other
 * Upload Files button:
   * The "Upload Files" button on the project's main page allows users to upload files to the Files card. From there, they can drag and drop the files to any folder within the card.
-* **[Needs update]**"This status is not in an authorized sequence" error: 
+* "Please check engagement statuses" error message: 
 
-![Authorized Sequence Error Message](https://github.com/SeedCompany/cord-docs/assets/131717000/bc620b7f-0353-40d4-a4d3-f2411b4dc635)
+![Screenshot 2024-08-20 at 09 36 49](https://github.com/user-attachments/assets/dbfffd2b-0851-425f-8923-774ee9acba4d)
 
   * The user receives the "sequence" message while attempting to update the project status despite having the correct permissions.
     * After verifying the workflow to confirm the user's permission to update the status, the agent may use Admin privileges to override the status.
