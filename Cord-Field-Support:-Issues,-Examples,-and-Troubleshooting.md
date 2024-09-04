@@ -32,7 +32,8 @@ This page is a guide to different types of production support issues. It is orga
   * It is common practice to have other Seed Company Staff assigned for a limited period of time to review and endorse projects when the project's Consultant is unavailable.
     * The agent can add the requested role, but it is advised to keep track of the change to remove the role when no longer needed.
 ## 2.2 PnP Issues
-* If users encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, via the official channel at pnp_info@tsco.org.
+* After the implementation of the PnP extraction validation feature, Cord Field will now indicate any data issues with the PnP, addressing most common user problems.
+* If users still encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, via the official channel at pnp_info@tsco.org.
 * Questions about the percentages under the PnP step headers:
   * Although the headers should correspond to the step names in Cord Field, percentages may be updated to reflect different processes by field partners.
     * The percentages are not directly imported into Cord Field, but they are taken into account with the PnP's cumulative summary percentages. 
@@ -53,7 +54,7 @@ This page is a guide to different types of production support issues. It is orga
 * Scripture Goal showing up as unidentifiable (e.g., Isa 34/1292 vs Isa 10:1-34):
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column.
   * If not, the user must delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet.
-* Empty Goals and/or Progress:
+* Empty Goals and/or Progress or Step(s) not planned for a particular Goal/Book:
   * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
     * Check the version of the spreadsheet (found on the right of the header that contains the project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches.
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
@@ -82,18 +83,21 @@ This page is a guide to different types of production support issues. It is orga
 * "Submit _incomplete_ report" message:
   * The "submit incomplete report" message is a new feature recently added to Cord Field. In the progress report's Team News and Stories sections, each variant box (Investor Communication, Field Operations, Translation, Partner) has a responsible role (Project Manager, Marketing, Partner, etc.). If the person logged in does not complete one of those sections, a notification pop-up dialog box will appear to remind them to fill it in before submitting. It's not an error, just a reminder. They can ignore it and submit the report with an empty response if they wish to do so.
     * For Project Managers, the notifications are tied to the Field Operations section. If the Story and Team News sections for the Field Operations box are filled out, they should not receive any notifications. They can edit other sections, including the Partner one. However, they will receive notifications only for the Field Operations section if no data exists.
-* Requests to change projects from an end state (Did Not Develop, Completed, Terminated) to an active state (In Development, Active):
-  * If a project has progressed to its natural conclusion, we should not make any changes to it for historical purposes. Projects that have been marked as "Did Not Develop" or "Completed", for example, should remain in their respective statuses. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project.
+* Requests to reactivate projects from the "Did Not Develop" or other final states (Completed, Terminated) to an active state (In Development, Active):
+  * If a project has progressed to its natural conclusion, we should not make any changes to it for historical purposes. Projects that have been marked as "Did Not Develop" or "Completed", should remain in their respective statuses. If a Project later develops with that Language (or Languages), the Project Manager should create a new Project.
     * Since Cord requires a project name to be unique, the FPM will have to change the name (many people add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
-  * If the change was made by mistake recently, the agent can make the necessary correction.
+  * If a recent change was made by mistake, the agent can make the necessary correction. It is advisable to confirm the mistake by checking with the Project Manager and/or Regional Director, reviewing activity logs, and noting the date of the status update, if possible.
     * When changing the status from an end state, the agent must update the project and engagement statuses individually, as the engagement will not automatically follow the project status update.
 * Requests to upload a PnP into a previous/already closed Quarter:
   * The user must go to the Language in question, click All Reports on Quarterly Reports, then click on the desired Quarter (e.g., Q2, Q3 report). On Cumulative Progress, click View Details. If no PnP, just add it. If it is revised, then + New Version.
 ## 2.3.1 Internship | Engagement Management
-* Requests to add the Intern Engagement card to Internships that have already started:
-  * We can add the Intern Engagements by clicking the "plus" icon on the intern's page. 
-  * (To be reviewed) Field Programs approves of FPMs having permission to add an intern engagement to an Internship Project once it is active.
-  * (To be reviewed) Field Programs would also like to request, if possible, that an internship engagement be a required field for an internship project to be approved.
+* Requests to add Consultant, Mentor, or other roles to Interns:
+  * This is a standard procedure as interns advance in their training. The request can be approved after confirming with Tonia Berthiaume, the Field Operations Program Manager, or Abby Roberts, the Field Operations Services Director.
+    * In case of security concerns, please note that interns in Cord have already undergone vetting and have access to their project data. If they gain access to CORD, they will only be able to access authorized information.
+* Requests to add an Intern Engagement to Internships that have been moved to "Active":
+  * A feature has been implemented that prevents the project from progressing from "early conversations" without an engagement. Thus, we should no longer receive requests like this from users.
+    * In the case of Cohorts, the team may need to add an Intern Engagement to an Active project. The agent can add the Intern Engagement by clicking the "plus" icon on the internship's page.
+      * Please ensure to consult with the Financial team on the project before making the requested addition.
 * Budget Card dates not matching the Memorandum of Understanding (MOU) dates:
   * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
   * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
