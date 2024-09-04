@@ -1,10 +1,10 @@
-This page serves as a guide to the various types of production support issues that may arise. It is organized by ticket category and subcategory and includes examples of relevant scenarios (along with troubleshooting steps, if applicable). The aim is to regularly update this page with new issues as they arise so that knowledge for troubleshooting production (Cord Field) support issues can be shared across domains. If the agent cannot find a satisfactory answer on this page, they may contact Cord Field's Product Manager/Owner, [Sheri Jennings](https://seedcompany.slack.com/team/U041WQ7UWTS).
+This page is a guide to different types of production support issues. It is organized by ticket category and subcategory and includes examples of relevant scenarios, along with troubleshooting steps if applicable. The goal is to regularly update this page with new issues as they arise so that knowledge for troubleshooting production support issues can be shared across groups. If the agent cannot find a satisfactory answer on this page, they may contact Cord Field's Product Manager/Owner. [Sheri Jennings](https://seedcompany.slack.com/team/U041WQ7UWTS).
 
 # 1. System
 ## 1.1 DOMO Issues
 ## 1.2 Authorization | Permission Issues
 * User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
-  * First, verify that the user's role should have the requested permission.
+  * First, verify that the user's role(s) should have the requested permission. For Permissions at the Project and Engagement levels, the agent can check the workflow UI in Cord Field (https://cordfield.com/projects/workflow).
     * If needed, ask one of the developers to provide an updated version of the permissions file from the API policies.
   * Consider the difference between project-specific and global permissions.
   * If there is still uncertainty, contact the Product Manager for further clarification.
