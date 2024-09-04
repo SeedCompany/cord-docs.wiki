@@ -5,7 +5,7 @@ This page is a guide to different types of production support issues. It is orga
 ## 1.2 Authorization | Permission Issues
 * User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
   * First, verify that the user's role(s) should have the requested permission. For Permissions at the Project and Engagement levels, the agent can check the workflow UI in Cord Field (https://cordfield.com/projects/workflow).
-    * If needed, ask one of the developers to provide an updated version of the permissions file from the API policies.
+    * For global permissions, ask a developer for an updated version of the permissions file from the API policies.
   * Consider the difference between project-specific and global permissions.
   * If there is still uncertainty, contact the Product Manager for further clarification.
 ## 1.3 Data Issues
@@ -22,13 +22,9 @@ This page is a guide to different types of production support issues. It is orga
 
 ![Screenshot 2024-08-20 at 09 36 49](https://github.com/user-attachments/assets/dbfffd2b-0851-425f-8923-774ee9acba4d)
 
-  * The user receives the message while attempting to update the project status despite having the correct permissions.
-    * Tell the user to verify and update the engagement(s) status before proceeding with updating the project status.
-* **[Needs update]** Quarterly progress report community story not accessible (note this should not happen after a fix is in place):
-  * To solve this, go to the pertinent quarterly progress report
-  * Use the Admin override to change the status to "In Review."
-  * Go to the story and select the first prompt
-  * Use the Admin override to return the status to "Approved."
+  * The user encounters an error message when trying to update the project status, despite having the correct permissions. The error typically occurs when the engagement is already at the status the user is attempting to update the project to.
+    * Tell the user to verify and update the engagement(s) status, typically by reverting the status one or a few steps back, before updating the project status.
+    * If the user is still confused and does not know how to fix the issue, the agent may either guide them to the Workflow UI or rectify the problem on the user's behalf.
 
 # 2. Process
 ## 2.1 Project Team Management
