@@ -21,7 +21,7 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 
 ## Cord Field Support
 * [Issues, Examples, and Troubleshooting](https://github.com/SeedCompany/cord-docs/wiki/Cord-Field-Support:-Issues,-Examples,-and-Troubleshooting)
-* [Issues, Examples, and Troubleshooting](https://github.com/SeedCompany/cord-docs/wiki/PnP Validation Check Issues)
+* [Issues, Examples, and Troubleshooting](https://github.com/SeedCompany/cord-docs/wiki/PnP-Validation-Check)
 
 ## Workflow
 * [Workflow | Project](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)
