@@ -1,12 +1,14 @@
-Numeral Formats:
-* 1: ['1', 'I', 'First'],
-* 2: ['2', 'II', 'Second'],
-* '3', 'III', 'Third',
+# Numeral Formats:
 
-Book Name Formats:
-* 'Genesis Ge Gen'
-* names: 'Exodus Ex Exo'
-* names: 'Leviticus Le Lev'
+* '1', 'I', 'First'
+* '2', 'II', 'Second'
+* '3', 'III', 'Third'
+
+# Book Name Formats:
+
+* 'Genesis', 'Ge', 'Gen'
+* 'Exodus', 'Ex', 'Exo'
+* 'Leviticus', 'Le', 'Lev'
 * names: 'Numbers Nu Num'
 * names: 'Deuteronomy Dt Deut Deu De'
 * names: 'Joshua Js Jos Jos Josh'
