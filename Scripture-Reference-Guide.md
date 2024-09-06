@@ -62,7 +62,7 @@
 * names: 'Jude Jud'
 * names: 'Revelation Re Rev Rvltn'
 
-# Examples of properly notes scripture reference
+# Examples of properly formatted scripture reference
 
 * Isaiah 44:21-28
 * Numbers 6:22-27
