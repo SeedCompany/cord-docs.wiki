@@ -59,7 +59,7 @@ Book Name Formats:
 * names: 'Philemon Phm Pm Phile Philm'
 * names: 'Hebrews He Heb Hw'
 * 'James', 'Jm', 'Jam', 'Jas'
-* 'Peter', 'Pe', 'Pet', 'P'
+* 'Peter', 'Pe', 'Pet'
 * 'John', 'Joh', 'Jn'
 * 'Jude', 'Jud'
 * 'Revelation', 'Re', 'Rev'
