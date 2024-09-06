@@ -35,7 +35,7 @@ Remedy: Please ensure that progress for the reporting quarter has been updated. 
 # 2. Warnings
 
 ## Unspecified scripture reference
-Remedy: For better accuracy and fewer errors, it is advisable to include the scripture reference in either the "Verses in Books" column or the "My Notes" column. You can find approved scripture reference formats in the examples here. After updating and saving the Excel planning sheet with the specific scripture reference, please re-upload the planning sheet to the planning card.
+Remedy: For better accuracy and fewer errors, it is advisable to include the scripture reference in either the "Verses in Books" column or the "My Notes" column. You can find approved scripture reference formats in the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide). After updating and saving the Excel planning sheet with the specific scripture reference, please re-upload the planning sheet to the planning card.
 
 
 
