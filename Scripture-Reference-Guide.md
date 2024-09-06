@@ -58,11 +58,11 @@ Book Name Formats:
 * names: 'Titus Ti Tit Tt Ts'
 * names: 'Philemon Phm Pm Phile Philm'
 * names: 'Hebrews He Heb Hw'
-* names: 'James Jm Jam Jas Ja'
-* names: 'Peter Pe Pet P'
-* names: 'John Joh Jo Jn J'
-* names: 'Jude Jud'
-* names: 'Revelation Re Rev Rvltn'
+* 'James', 'Jm', 'Jam', 'Jas'
+* 'Peter', 'Pe', 'Pet', 'P'
+* 'John', 'Joh', 'Jn'
+* 'Jude', 'Jud'
+* 'Revelation', 'Re', 'Rev'
 
 # Examples of properly formatted scripture reference
 
