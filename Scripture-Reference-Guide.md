@@ -1,8 +1,10 @@
+Numeral Formats:
 * 1: ['1', 'I', 'First'],
 * 2: ['2', 'II', 'Second'],
-* 3: ['3', 'III', 'Third'],
+* '3', 'III', 'Third',
 
-* names: 'Genesis Ge Gen'
+Book Name Formats:
+* 'Genesis Ge Gen'
 * names: 'Exodus Ex Exo'
 * names: 'Leviticus Le Lev'
 * names: 'Numbers Nu Num'
