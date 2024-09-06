@@ -32,6 +32,10 @@ Remedy: Please add the goals to the PnP planning sheet and then upload it to the
 ## Missing progress summary percents
 Remedy: Please ensure that progress for the reporting quarter has been updated. Once updated, please re-upload the progress sheet to the Quarterly Report card.
 
+# 2. Warnings
+
+## Unspecified scripture reference
+Remedy: For better accuracy and fewer errors, it is advisable to include the scripture reference in either the "Verses in Books" column or the "My Notes" column. You can find approved scripture reference formats in the examples here. After updating and saving the Excel planning sheet with the specific scripture reference, please re-upload the planning sheet to the planning card.
 
 
 
