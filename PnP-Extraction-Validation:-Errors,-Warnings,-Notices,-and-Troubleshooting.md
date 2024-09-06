@@ -20,6 +20,19 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 ## Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
 * Remedy: Please update the planning sheet to ensure that the goals are scheduled for completion within the project's fiscal years. Once updated, save and re-upload the planning sheet to the planning card.
 
+## Step(s) of goal(s) are marked complete **after** this project's date range
+* Remedy: Please review the progress sheet to ensure that the goals are set to be completed within the project's date range. Once reviewed, save and re-upload the progress sheet in the Quarterly Report card.
+
+## Unable to distinguish goal row to goal in CORD
+Remedy: This issue may occur when there are multiple goals on the planning sheet that refer to the same book and have the same number of lifetime verses to translate, but no scripture references are provided. To fix this, you will need to remove the existing unspecified goals (e.g. Genesis 25/1533) from the Cordfield user interface. Then, update the planning sheet by adding the specific scripture references in the "My Notes" column for each goal in the set. After updating and saving the specific scripture references, re-upload the planning sheet to the planning card in Cordfield.
+
+## No goals found
+Remedy:
+
+
+
+
+
 
 
 
