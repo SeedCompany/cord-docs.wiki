@@ -1,10 +1,10 @@
-# Numeral Formats:
+## Numeral Formats:
 
 * '1', 'I', 'First'
 * '2', 'II', 'Second'
 * '3', 'III', 'Third'
 
-# Book Name Formats:
+## Book Name Formats:
 
 * 'Genesis', 'Ge', 'Gen'
 * 'Exodus', 'Ex', 'Exo'
