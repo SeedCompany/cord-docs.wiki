@@ -84,7 +84,7 @@
 
 # Examples of references that do NOT work
 
-* Psalms 67:1-7,68:2-3.            //across non-contiguous verses
-* Isaiah 60:1-7,8-22               //does not get recognized as part of the same chapter so results in "Isaiah (22/1292)"
-* Jeremiah 33:1 (other notes)      //scripture references with additional comments/notes
+* Psalms 67:1-7,68:2-3. (across non-contiguous verses)
+* Isaiah 60:1-7,8-22 (Does not get recognized as part of the same chapter, resulting in "Isaiah (22/1292)")
+* Jeremiah 33:1 (team will also work on audio versions for the book of Jeremiah) (scripture references with additional comments/notes)
 
