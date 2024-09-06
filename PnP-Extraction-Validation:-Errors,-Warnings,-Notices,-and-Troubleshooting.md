@@ -37,6 +37,17 @@ Remedy: Please ensure that progress for the reporting quarter has been updated. 
 ## Unspecified scripture reference
 Remedy: For improved accuracy and reduced errors, it is recommended to only include the scripture reference in the "My Notes" column without adding any extra notes. The approved formats for scripture reference can be found in the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide). Once you update and save the planning sheet with the specific scripture reference, re-upload the planning sheet to the planning card.
 
+## No book name given
+* Remedy: Please ensure that the book name is entered for all the desired goals. Once updated, save and re-upload the planning sheet to the planning card.
+
+# 3. Notices
+
+## Step(s) of goal(s) were finished **before** this project's fiscal years
+* Remedy: If the goal(s) are planned to be completed within the project's fiscal year, this notice is for informational purposes only (historical data), and no action is required.
+
+## Step(s) of goal(s) were finished **before** this project
+* Remedy: If the goal(s) are planned to be completed within the project's date range, this notice is for informational purposes only (historical data), and no action is required.
+
 
 
 
