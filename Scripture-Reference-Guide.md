@@ -70,15 +70,21 @@
 * Psa 51:1-19
 * Psalms 119:25-32, 119:105-112
 * Proverbs 3:9-10
-Proverbs 11:24-25
-Psalm 1-2
-Psalm 1&2
-Malachi 3:6-12
-Isaiah 60:1-7,60:8-22
-1 Kings 2, 3
-1 Timothy 3 & 4
-Jeremiah 33:1-13
-Isaiah 1:10-20
-Gen 2:8-25
-2 Samuel 7:18-29
+* Proverbs 11:24-25
+* Psalm 1-2
+* Psalm 1&2
+* Malachi 3:6-12
+* Isaiah 60:1-7,60:8-22
+* 1 Kings 2, 3
+* 1 Timothy 3 & 4
+* Jeremiah 33:1-13
+* Isaiah 1:10-20
+* Gen 2:8-25
+* 2 Samuel 7:18-29
+
+# Examples of references that do NOT work
+
+* Psalms 67:1-7,68:2-3.            //across non-contiguous verses
+* Isaiah 60:1-7,8-22               //does not get recognized as part of the same chapter so results in "Isaiah (22/1292)"
+* Jeremiah 33:1 (other notes)      //scripture references with additional comments/notes
 
