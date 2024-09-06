@@ -64,9 +64,9 @@ names: 'Revelation Re Rev Rvltn'
 
 # Examples of properly notes scripture reference include:
 
-Isaiah 44:21-28
-Numbers 6:22-27
-Psalms 124
+*Isaiah 44:21-28
+*Numbers 6:22-27
+*Psalms 124
 Psa 51:1-19
 Psalms 119:25-32, 119:105-112
 Proverbs 3:9-10
