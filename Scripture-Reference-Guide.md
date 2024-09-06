@@ -66,7 +66,7 @@
 * 'Jude', 'Jud'
 * 'Revelation', 'Re', 'Rev'
 
-# Examples of properly formatted scripture reference
+## Examples of properly formatted scripture reference
 
 * Isaiah 44:21-28
 * Numbers 6:22-27
@@ -86,7 +86,7 @@
 * Gen 2:8-25
 * 2 Samuel 7:18-29
 
-# Examples of references that do NOT work
+## Examples of references that do NOT work
 
 * Psalms 67:1-7,68:2-3. (across non-contiguous verses)
 * Isaiah 60:1-7,8-22 (Does not get recognized as part of the same chapter, resulting in "Isaiah (22/1292)")
