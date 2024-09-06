@@ -7,4 +7,6 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 2. **The step header label is non-standard**
 * Remedy: Please update the column label for the step header in the planning tab. After making the correction, save and re-upload the PnP. Refer to https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies#methodology-steps for approved step header labels.
+
+3. 
   
