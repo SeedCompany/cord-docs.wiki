@@ -43,10 +43,10 @@ Remedy: For improved accuracy and reduced errors, it is recommended to only incl
 # 3. Notices
 
 ## Step(s) of goal(s) were finished **before** this project's fiscal years
-* Ignoring goal(s) completed before this project's fiscal years, this notice is informational only and requires no action.
+* Ignoring goal(s) completed before the project's fiscal years, this notice is informational only and requires no action.
 
 ## Step(s) of goal(s) were finished **before** this project started
-* Ignoring goal(s) completed before this project started, this notice is informational only and requires no action.
+* Ignoring goal(s) completed before the project started, this notice is informational only and requires no action.
 
 
 
