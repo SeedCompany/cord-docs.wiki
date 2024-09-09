@@ -1,7 +1,8 @@
 This page serves as a guide to the new PnP extraction validation feature in Cord Field. The guide is organized by type and may include examples of different scenarios, along with applicable troubleshooting steps.
 
 
-# 1. Errors  ![Screenshot 2024-09-09 at 09 38 36](https://github.com/user-attachments/assets/96da9673-ab8c-4357-a218-649892bf9039)
+# 1. Errors  ![Screenshot 2024-09-09 at 09 38 36](https://github.com/user-attachments/assets/a111c934-01c5-43cb-8183-1c9c7494ceea)
+
 
 ## Mismatch between the planned scripture in "My Notes" column and the number of verses to translate
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "My Notes" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
@@ -34,7 +35,7 @@ Remedy: Please add the goals to the PnP planning sheet and then upload it to the
 Remedy: Please ensure that progress for the reporting quarter has been updated. Once updated, please re-upload the progress sheet to the Quarterly Report card.
 
 
-# 2. Warnings  ![Screenshot 2024-09-09 at 09 39 54](https://github.com/user-attachments/assets/6839f27a-df3f-46f2-aa3b-3803540d2c32)
+# 2. Warnings  ![Screenshot 2024-09-09 at 09 39 54](https://github.com/user-attachments/assets/f8c95779-c4ca-4fb8-99e6-b55d04957044)
 
 ## Unspecified scripture reference
 Remedy: For improved accuracy and reduced errors, it is recommended to only include the scripture reference in the "My Notes" column without adding any extra notes. The approved formats for scripture reference can be found in the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide). Once you update and save the planning sheet with the specific scripture reference, re-upload the planning sheet to the planning card.
@@ -42,7 +43,8 @@ Remedy: For improved accuracy and reduced errors, it is recommended to only incl
 ## No book name given
 * Remedy: Please ensure that the book name is entered for all the desired goals. Once updated, save and re-upload the planning sheet to the planning card.
 
-# 3. Notices  ![Screenshot 2024-09-09 at 09 40 07](https://github.com/user-attachments/assets/2c9d403f-3918-4591-9e78-bf4cceba89c7)
+
+# 3. Notices  ![Screenshot 2024-09-09 at 09 40 07](https://github.com/user-attachments/assets/52d636fe-0b5b-4ac2-8160-4452878cc005)
 
 
 ## Step(s) of goal(s) were finished **before** this project's fiscal years
