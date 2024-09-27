@@ -6,7 +6,7 @@ The page below outlines the Monday Ticket Status and Workflow. It also details t
 
 ### Weekly Meeting Schedule
 
-1. Daily virtual Daily Standup Meeting
+1. Daily virtual Standup Meeting
 2. Monday: 10-11am DSU and Software Development Team Meeting
 3. Tuesday: 10-12am Cord Squad Meeting (connect, refining, grooming)
 4. Wednesday
