@@ -1,3 +1,7 @@
-### Workflow 
+### Workflow Diagram and Description 
 
-[Task Status Diagram, Process, and Responsibilities](https://lucid.app/lucidchart/f76f87e6-9883-46f8-b04a-bfff59c973c0/edit?invitationId=inv_185188b0-ba67-43b6-95cc-dda66cfd176a&page=0_0#)
+The page below outlines the [Monday Ticket Status and Workflow. It also details the expectations and responsibilities of various parties based on the different ticket statuses.
+[Monday  Status Workflow and Description](https://lucid.app/lucidchart/f76f87e6-9883-46f8-b04a-bfff59c973c0/edit?invitationId=inv_185188b0-ba67-43b6-95cc-dda66cfd176a&page=0_0#)
+
+### Product Roadmap
+[Product Roadmap](https://www.canva.com/design/DAGPDSnn0_Q/76BocaOk93KX1_QAtAFBuQ/view?utm_content=DAGPDSnn0_Q&utm_campaign=designshare&utm_medium=link&utm_source=editor)
