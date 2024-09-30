@@ -11,6 +11,7 @@
    * The requirements doc has the necessary information to understand what is needed and a general direction of how we will implement
    * Any engineer who has been onboarded to the repo could look at the story and would be clear with what they need to do to start work
 * It is the Tech Leads responsibility to identify when Carson’s input is needed as part of Refining and to gather that input.
+
 **2. Grooming**
 * The Tech Lead is responsible for ensuring a story is groomed
 * The Product Squad is responsible for participating in story grooming
@@ -20,6 +21,7 @@
    * Has any additional information added to it that was identified in the Grooming conversations
    * Has Story Points if it is not a Bug or a Spike
 * The Tech Lead is responsible for moving a story from Grooming to Ready to Start after Grooming is complete
+
 **3. Story Completion**
 
 ### Monday Tickets Status Diagram and Readiness Process  
