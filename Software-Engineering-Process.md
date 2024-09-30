@@ -3,7 +3,7 @@
 1. Before a story is started, the developer confirms with the Tech Lead/Carson about the Tech design/details 
 2. PR review requestor should take the ownership of adding coding standard related to his PRs to the [Coding Standards](https://github.com/SeedCompany/cord-docs/wiki/Coding-Standards) if the standard is not stated at the document.
 ### Readiness Process
-1. **Refining**
+**1. Refining**
 * The Tech Lead is responsible for ensuring the story is well refined with help/participant from other engineers.
 * The Tech Lead is responsible for moving stories from Refining to Grooming when they agree with Product that it is ready.
 * A story is done with refinement when
@@ -11,8 +11,16 @@
    * The requirements doc has the necessary information to understand what is needed and a general direction of how we will implement
    * Any engineer who has been onboarded to the repo could look at the story and would be clear with what they need to do to start work
 * It is the Tech Leads responsibility to identify when Carson’s input is needed as part of Refining and to gather that input.
-2. **Grooming**
-
+**2. Grooming**
+* The Tech Lead is responsible for ensuring a story is groomed
+* The Product Squad is responsible for participating in story grooming
+* A well-groomed story
+   * Has a shared understanding among squad members
+   * Has been moved from Refining to Grooming by the Tech Lead
+   * Has any additional information added to it that was identified in the Grooming conversations
+   * Has Story Points if it is not a Bug or a Spike
+* The Tech Lead is responsible for moving a story from Grooming to Ready to Start after Grooming is complete
+**3. Story Completion**
 
 ### Monday Tickets Status Diagram and Readiness Process  
 
