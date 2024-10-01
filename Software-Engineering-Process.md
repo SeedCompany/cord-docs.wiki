@@ -1,5 +1,3 @@
-## Software Engineering Processes
-
 ### Refining
 * The Tech Lead is responsible for ensuring the story is well refined with help/participant from other engineers.
 * The Tech Lead is responsible for moving stories from Refining to Grooming when they agree with Product that it is ready.
