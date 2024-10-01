@@ -1,7 +1,4 @@
 ## Software Engineering Processes
-### Code Standards: 
-1. Before a story is started, the developer confirms with the Tech Lead/Carson about the Tech design/details 
-2. PR review requestor should take the ownership of adding coding standard related to his PRs to the [Coding Standards](https://github.com/SeedCompany/cord-docs/wiki/Coding-Standards) documentation if the standard is not stated at the document.
 
 ### Refining
 * The Tech Lead is responsible for ensuring the story is well refined with help/participant from other engineers.
@@ -22,10 +19,14 @@
    * has story points if it is not a bug or a spike
 * The Tech Lead is responsible for moving a story from **Grooming** to **Ready to Start** after Grooming is complete
 
+### Ready to Start: 
+* Before a story is started, the developer confirms with the Tech Lead/Carson about the Tech design/details 
+
 ### PR Reviews
 * 2 reviewers are required to approve and merge
 * Final review
-   * Tech Lead or Carson can be the final reviewer.
+   * Tech Lead or Carson can be the final reviewer
+* PR review requestor should take the ownership of adding coding standard related to his PRs to the [Coding Standards](https://github.com/SeedCompany/cord-docs/wiki/Coding-Standards) documentation if the standard is not stated at the document.
 
 ### Monday Tickets Status Diagram and Readiness Process  
 
@@ -34,15 +35,13 @@ The page below outlines the Monday Ticket Status and Workflow. It also details t
 [Monday  Status Workflow and Description](https://lucid.app/lucidchart/f76f87e6-9883-46f8-b04a-bfff59c973c0/edit?invitationId=inv_185188b0-ba67-43b6-95cc-dda66cfd176a&page=0_0#)
 
 ### Weekly Meeting Schedule
-
-1. Daily virtual Standup Meeting
-2. Monday: 10-11am DSU and Software Development Team Meeting
-3. Tuesday: 10-12am Cord Squad Meeting (connect, refining, grooming)
-4. Wednesday
-> Sprint Week: 10-11am (connect, Sprint Planning/Retro)
-
-> Mid-Sprint Week: 10-10:30am (connect)?
-5. Thursday: 10-11:30am Rogue Squad Meeting 
+* M-F: Daily virtual Standup Meeting
+* Monday: 10-11am DSU and Software Development Team Meeting
+* Tuesday: 10-12am Cord Squad Meeting (connect, refining, grooming)
+* Wednesday
+   * Sprint Week: 10-11am (connect, Sprint Planning/Retro)
+   * Mid-Sprint Week: 10-10:30am (connect)?
+* Thursday: 10-11:30am Rogue Squad Meeting 
 
 
 ### Product Roadmap
