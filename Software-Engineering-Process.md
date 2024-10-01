@@ -17,7 +17,7 @@
    * has story points if it is not a bug or a spike
 * The Tech Lead is responsible for moving a story from **Grooming** to **Ready to Start** after Grooming is complete
 
-### Ready to Start: 
+### Ready to Start
 * Before a story is started, the developer confirms with the Tech Lead/Carson about the Tech design/details 
 
 ### PR Reviews
