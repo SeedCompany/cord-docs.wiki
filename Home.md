@@ -47,6 +47,7 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 * [GraphQL Queries](https://github.com/SeedCompany/cord-docs/wiki/GraphQL-Queries)  
 * [Project Step Change Details](https://github.com/SeedCompany/cord-docs/wiki/Project-Step-Change-Details)
 * [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide)
+* [Software Engineering Process](https://github.com/SeedCompany/cord-docs/wiki/Software-Engineering-Process)
 
 ## New Hire On Boarding 
 * [Environment Software Setup](https://github.com/SeedCompany/cord-docs/wiki/Environment-Software-Setup)
