@@ -18,7 +18,14 @@
 * The Tech Lead is responsible for moving a story from **Grooming** to **Ready to Start** after Grooming is complete
 
 ### Ready to Start
-* Before a story is started, the developer confirms with the Tech Lead/Carson about the Tech design/details 
+* Before a story is started, the developer confirms with the Tech Lead/Carson about the Tech design/details. Solid architecture solution 
+ needs to be confirmed before the story is started.
+   * Will & Andre reach to seniors for their ideas, go to to Carson after that
+   * Brent/Bryan consult with each other and go to Carson
+   * Andrew/Rob consult with each other and go to Carson
+* When the story has 1/4 or 1/3 finished, the developers do another check for the current and future work
+* Depends on the complexity of the story, there could be another check before the PR is raised.  
+
 
 ### PR Reviews
 * 2 reviewers are required to approve and merge
