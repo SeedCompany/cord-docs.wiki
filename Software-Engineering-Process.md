@@ -31,7 +31,7 @@
 * 2 reviewers are required to approve and merge
 * Final review
    * Tech Lead or Carson can be the final reviewer
-* PR review requestor should take the ownership of adding coding standard related to his PRs to the [Coding Standards](https://github.com/SeedCompany/cord-docs/wiki/Coding-Standards) documentation if the standard is not stated at the document.
+* PR review requestor should take the ownership of adding coding standard related to their PRs to the [Coding Standards](https://github.com/SeedCompany/cord-docs/wiki/Coding-Standards) documentation if the standard is not stated at the document.
 
 ### Monday Tickets Status Diagram and Readiness Process  
 The [Monday  Status Workflow and Description](https://lucid.app/lucidchart/f76f87e6-9883-46f8-b04a-bfff59c973c0/edit?invitationId=inv_185188b0-ba67-43b6-95cc-dda66cfd176a&page=0_0#) outlines the Monday Ticket Status and Workflow. It also details the expectations and responsibilities of various parties based on the different ticket statuses.
