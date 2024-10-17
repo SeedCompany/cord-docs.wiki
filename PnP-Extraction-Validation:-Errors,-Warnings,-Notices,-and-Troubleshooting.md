@@ -7,34 +7,34 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 # 1. Errors   ![Screenshot 2024-09-09 at 09 38 36](https://github.com/user-attachments/assets/a111c934-01c5-43cb-8183-1c9c7494ceea)
 
 
-## 1.2 Mismatch between the planned scripture in "My Notes" column and the number of verses to translate
+## 1.1 Mismatch between the planned scripture in "My Notes" column and the number of verses to translate
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "My Notes" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
 
-## Mismatch between the planned scripture in "Books" column and the number of verses to translate
+## 1.2 Mismatch between the planned scripture in "Books" column and the number of verses to translate
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "Verses in Book" column. Once corrected, update and save the planning sheet before re-uploading it to the planning card.
 
-## The step header label is non-standard
+## 1.3 The step header label is non-standard
 Remedy: Please update the column label for the step header in the planning tab. After making the correction, save and re-upload the PnP. Refer to [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies#methodology-steps) for approved step header labels.
 
-## The verses to translate exceeds total verses in book
+## 1.4 The verses to translate exceeds total verses in book
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" does not exceed the number of verses in the "Verses in Book" column. Make the necessary corrections, save the planning sheet, and re-upload it to the planning card.
 
-## Could not determine book reference
+## 1.5 Could not determine book reference
 Remedy: Please ensure that the book name entered is valid. After updating, please save and re-upload the planning sheet to the planning card.
 
-## Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
+## 1.6 Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
 Remedy: Please update the planning sheet to ensure that the goals are scheduled for completion within the project's fiscal years. Once updated, save and re-upload the planning sheet to the planning card.
 
-## Step(s) of goal(s) are marked complete **after** this project's date range
+## 1.7 Step(s) of goal(s) are marked complete **after** this project's date range
 Remedy: Please review the progress sheet to ensure that the goals are set to be completed within the project's date range. Once reviewed, save and re-upload the progress sheet in the Quarterly Report card.
 
-## Unable to distinguish goal row to goal in CORD
+## 1.8 Unable to distinguish goal row to goal in CORD
 Remedy: This issue may occur when there are multiple goals on the planning sheet that refer to the same book and have the same number of lifetime verses to translate, but no scripture references are provided. To fix this, you will need to remove the existing unspecified goals (e.g. Genesis 25/1533) from the Cordfield user interface. Then, update the planning sheet by adding the specific scripture references in the "My Notes" column for each goal in the set. After updating and saving the specific scripture references, re-upload the planning sheet to the planning card in Cordfield.
 
-## No goals found
+## 1.9 No goals found
 Remedy: Please add the goals to the PnP planning sheet and then upload it to the planning card.
 
-## Missing progress summary percents
+## 1.10 Missing progress summary percents
 Remedy: Please ensure that progress for the reporting quarter has been updated. Once updated, please re-upload the progress sheet to the Quarterly Report card.
 
 
