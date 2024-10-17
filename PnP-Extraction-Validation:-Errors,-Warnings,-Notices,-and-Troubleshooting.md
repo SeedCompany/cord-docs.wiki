@@ -40,20 +40,20 @@ Remedy: Please ensure that progress for the reporting quarter has been updated. 
 
 # 2. Warnings   ![Screenshot 2024-09-09 at 09 39 54](https://github.com/user-attachments/assets/f8c95779-c4ca-4fb8-99e6-b55d04957044)
 
-## Unspecified scripture reference
+## 2.1 Unspecified scripture reference
 Remedy: For improved accuracy and reduced errors, it is recommended to only include the scripture reference in the "My Notes" column without adding any extra notes. The approved formats for scripture reference can be found in the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide). Once you update and save the planning sheet with the specific scripture reference, re-upload the planning sheet to the planning card.
 
-## No book name given
+## 2.2 No book name given
 * Remedy: Please ensure that the book name is entered for all the desired goals. Once updated, save and re-upload the planning sheet to the planning card.
 
 
 # 3. Notices   ![Screenshot 2024-09-09 at 09 40 07](https://github.com/user-attachments/assets/52d636fe-0b5b-4ac2-8160-4452878cc005)
 
 
-## Step(s) of goal(s) were finished **before** this project's fiscal years
+## 3.1 Step(s) of goal(s) were finished **before** this project's fiscal years
 * Ignoring goal(s) completed before the project's fiscal years, this notice is informational only and requires no action.
 
-## Step(s) of goal(s) were finished **before** this project started
+## 3.2 Step(s) of goal(s) were finished **before** this project started
 * Ignoring goal(s) completed before the project started, this notice is informational only and requires no action.
 
 
