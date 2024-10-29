@@ -1,7 +1,7 @@
 This page serves as a guide to the new PnP extraction validation feature in Cord Field. The guide is organized by type and may include examples of different scenarios, along with applicable troubleshooting steps.
 
 
-![Screenshot 2024-09-09 at 09 35 01](https://github.com/user-attachments/assets/428a4095-5352-461b-946b-42caca753bee)
+![PnP Validation 1](https://github.com/user-attachments/assets/8b18208c-2a84-44e7-8e09-702b080ae88e)
 
 
 # 1. Errors   ![Screenshot 2024-09-09 at 09 38 36](https://github.com/user-attachments/assets/a111c934-01c5-43cb-8183-1c9c7494ceea)
