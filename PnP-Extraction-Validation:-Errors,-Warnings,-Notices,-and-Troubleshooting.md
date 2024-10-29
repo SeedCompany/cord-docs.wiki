@@ -50,7 +50,8 @@ Remedy: For improved accuracy and reduced errors, it is recommended to only incl
 * Remedy: Please ensure that the book name is entered for all the desired goals. Once updated, save and re-upload the planning sheet to the planning card.
 
 
-# 3. Notices   ![Screenshot 2024-09-09 at 09 40 07](https://github.com/user-attachments/assets/52d636fe-0b5b-4ac2-8160-4452878cc005)
+# 3. Notices: ![Notice](https://github.com/user-attachments/assets/4419190c-2d7e-4c71-8b71-1dedd1c7ccf6)
+
 
 
 ## 3.1 Step(s) of goal(s) were finished **before** this project's fiscal years
