@@ -16,7 +16,17 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "Verses in Book" column. Once corrected, update and save the planning sheet before re-uploading it to the planning card.
 
 ## 1.3 The step header label is non-standard
-Remedy: Please update the column label for the step header in the planning tab. After making the correction, save and re-upload the PnP. Refer to [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies#methodology-steps) for approved step header labels.
+Description: We recognize that partners often have unique workflows, and updating step labels can help align with the translation work being carried out. However, Cord Field currently offers limited flexibility concerning the step labels in the PnP spreadsheet. While minor adjustments that closely resemble the original headers are permissible and should not create issues, significant changes to these labels have resulted in data extraction problems. These problems hinder our ability to extract goals and evaluate progress effectively.
+
+See the standard step headers for written translation projects in the provided screenshot below. For a list of approved step header labels for different methodologies, refer to [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies#methodology-steps).
+
+![Good Labels](https://github.com/user-attachments/assets/1a14ef14-c44f-4c5b-aa5a-de76e3ca444f)
+
+Below is an example of step headers that caused data extraction issues.
+
+<img width="470" alt="Bad Labels" src="https://github.com/user-attachments/assets/795c2332-cae3-4d14-8327-5dece4ad3497">
+  
+Remedy: Please review and update the step headers according to the approved labels in the planning tab. After making the corrections, save and re-upload the PnP to the Planning and Quarterly Reports cards.
 
 ## 1.4 The verses to translate exceeds total verses in book
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" does not exceed the number of verses in the "Verses in Book" column. Make the necessary corrections, save the planning sheet, and re-upload it to the planning card.
