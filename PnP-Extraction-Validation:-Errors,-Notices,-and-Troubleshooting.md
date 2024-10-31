@@ -13,6 +13,7 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
+
 **How to Fix:** Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "My Notes" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
 
 
