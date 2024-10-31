@@ -35,7 +35,7 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 * **Methodology Steps for Oral Stories Approach:**
 
-<img width="292" alt="Oral Steps" src="https://github.com/user-attachments/assets/8a69c7dd-8b46-4146-95ed-65d620767d1d">
+<img width="351" alt="Oral Stories Steps" src="https://github.com/user-attachments/assets/07926478-57bc-4413-bdc1-03ab13aee868">
  
 For more information on Approaches and Methodologies, visit the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page.
 
