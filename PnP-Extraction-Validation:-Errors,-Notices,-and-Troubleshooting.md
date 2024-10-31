@@ -11,6 +11,13 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "My Notes" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
 
 ## Mismatch between the planned scripture in "Books" column and the number of verses to translate
+
+Description:
+
+Where:
+
+![Screenshot 2024-10-31 at 4 12 16 PM](https://github.com/user-attachments/assets/391b06ef-becc-4415-ad99-be2fc771ef7c)
+
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "Verses in Book" column. Once corrected, update and save the planning sheet before re-uploading it to the planning card.
 
 ## Step Header Label is Non Standard  
