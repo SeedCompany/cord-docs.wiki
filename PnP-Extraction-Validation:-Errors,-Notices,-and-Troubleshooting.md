@@ -8,11 +8,11 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 
 ## Mismatch between the planned scripture in "My Notes" column and the number of verses to translate
-Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "My Notes" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
+How to Fix: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "My Notes" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
 
 ## Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
 
-**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, does not match the total verse count found in the number of verses to translate column.
+**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, does not match the total verse count found in the number of verses to translate column. Goals with mismatching verse counts cannot be uploaded and require 
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
