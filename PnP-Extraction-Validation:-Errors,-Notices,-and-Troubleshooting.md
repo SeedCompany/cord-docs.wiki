@@ -12,9 +12,9 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 ## Mismatch between the planned scripture in "Books" column and the number of verses to translate
 
-Description:
+**Description:** 
 
-Where:
+**Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 ![Screenshot 2024-10-31 at 4 12 16 PM](https://github.com/user-attachments/assets/391b06ef-becc-4415-ad99-be2fc771ef7c)
 
