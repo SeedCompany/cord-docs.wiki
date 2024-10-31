@@ -12,7 +12,7 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 ## Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
 
-**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, does not match the total verse count found in the Verses to Translate column.
+**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, does not match the total verse count found in the number of verses to translate column.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
