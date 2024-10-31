@@ -3,7 +3,7 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 <img width="578" alt="PnP Validation 1" src="https://github.com/user-attachments/assets/623041ee-2ef8-447e-90d7-1cf679542b97">
 
-<img width="1252" alt="PnP Validation Summary" src="https://github.com/user-attachments/assets/0a459473-01f1-4acf-b2de-d263d93713fc">
+![Problems Summary](https://github.com/user-attachments/assets/72713ced-2a84-4d36-9d4d-926a08d974b0)
 
 
 # 1. Errors: ![Errors](https://github.com/user-attachments/assets/14bbbccc-0e67-46b3-96a8-e2b426483e86)
