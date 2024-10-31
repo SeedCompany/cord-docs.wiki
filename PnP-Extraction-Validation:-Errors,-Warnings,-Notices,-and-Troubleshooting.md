@@ -15,7 +15,8 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 ## 1.2 Mismatch between the planned scripture in "Books" column and the number of verses to translate
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "Verses in Book" column. Once corrected, update and save the planning sheet before re-uploading it to the planning card.
 
-## 1.3  <img width="317" alt="Step headers are non standard" src="https://github.com/user-attachments/assets/b5b1dedf-1495-4285-8c1b-d74059b57683">
+## 1.3 Step Header Lable is Non Standard  
+<img width="317" alt="Step headers are non standard" src="https://github.com/user-attachments/assets/b5b1dedf-1495-4285-8c1b-d74059b57683">
 
 
 **Description:** Changes to the step headers may lead to failures in data extraction for goals and their progress. If these changes are not addressed, Cord Field may not show your goals when you upload them to the Planning Spreadsheet card, and it may also fail to record the progress of those goals when you upload your PnP to the Quarterly Reports card.
