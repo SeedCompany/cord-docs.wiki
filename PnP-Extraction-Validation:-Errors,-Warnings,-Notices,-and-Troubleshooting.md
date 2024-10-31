@@ -20,6 +20,8 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 Description: Changes to the step headers may lead to failures in data extraction for goals and their progress. If these changes are not addressed, Cord Field may not show your goals when you upload them to the Planning Spreadsheet card, and it may also fail to record the progress of those goals when you upload your PnP to the Quarterly Reports card.
 
+Where: Planning tab (PnP / Planning Spreadsheet card (Cord)
+
 How to Fix: Please review and correct the step headers in the planning tab to align with the approved labels found on the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page. After making the necessary corrections, save the document and re-upload the PnP to the Planning Spreadsheet and Quarterly Reports cards. 
 
 <img width="1470" alt="Pnp Planning Tab" src="https://github.com/user-attachments/assets/ef46920e-3a39-4778-8c2b-30f9390685fd">
