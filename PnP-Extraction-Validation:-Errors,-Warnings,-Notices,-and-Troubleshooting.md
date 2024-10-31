@@ -26,9 +26,9 @@ How to Fix: Please review and correct the step headers in the planning tab to al
 
 <img width="1470" alt="Pnp Planning Tab" src="https://github.com/user-attachments/assets/ef46920e-3a39-4778-8c2b-30f9390685fd">
 
-Below is an example of step headers that caused data extraction issues.
+Methodology Steps for Written and Visual Approaches: 
 
-<img width="470" alt="Bad Labels" src="https://github.com/user-attachments/assets/795c2332-cae3-4d14-8327-5dece4ad3497">
+<img width="439" alt="Written Visual" src="https://github.com/user-attachments/assets/863ba161-d900-4503-8de6-191ab3c08982">
 
 ## 1.4 The verses to translate exceeds total verses in book
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" does not exceed the number of verses in the "Verses in Book" column. Make the necessary corrections, save the planning sheet, and re-upload it to the planning card.
