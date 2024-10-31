@@ -79,9 +79,6 @@ Remedy: Please review the progress sheet to ensure that the goals are set to be 
 ## Unable to distinguish goal row to goal in CORD
 Remedy: This issue may occur when there are multiple goals on the planning sheet that refer to the same book and have the same number of lifetime verses to translate, but no scripture references are provided. To fix this, you will need to remove the existing unspecified goals (e.g. Genesis 25/1533) from the Cordfield user interface. Then, update the planning sheet by adding the specific scripture references in the "My Notes" column for each goal in the set. After updating and saving the specific scripture references, re-upload the planning sheet to the planning card in Cordfield.
 
-## No goals found
-Remedy: Please add the goals to the PnP planning sheet and then upload it to the planning card.
-
 ## Missing Summary Percents
 
 ![Missing Summary Percents](https://github.com/user-attachments/assets/2eab5777-0b35-4ddf-a228-486890e0df67)
