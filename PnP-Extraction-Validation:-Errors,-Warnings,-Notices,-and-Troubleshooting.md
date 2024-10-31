@@ -31,7 +31,9 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 **Methodology Steps for Written and Visual Approaches:** 
 
-{{Indent}} <img width="439" alt="Written Visual" src="https://github.com/user-attachments/assets/863ba161-d900-4503-8de6-191ab3c08982">
+
+***
+<img width="439" alt="Written Visual" src="https://github.com/user-attachments/assets/863ba161-d900-4503-8de6-191ab3c08982">
 
 For more information on Approaches and Methodologies, visit the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page.
 
@@ -138,3 +140,5 @@ Remedy: For improved accuracy and reduced errors, it is recommended to only incl
 
 
 
+
+***
