@@ -13,7 +13,8 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
-![Matthew 1 verse count](https://github.com/user-attachments/assets/bbe62b3d-db2d-4bbf-8d5c-b0d185d05628)
+![Matthew 1 verse count (1)](https://github.com/user-attachments/assets/a2960cb4-6261-4eeb-970e-f3b5c8f443ab)
+
 
 **How to Fix:** Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "My Notes" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
 
