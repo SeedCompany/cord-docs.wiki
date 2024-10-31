@@ -11,9 +11,11 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 **Description:** The total verse count in the scripture range, found in the My Notes column, does not match the total verse count found in the number of verses to translate column. Cordfield is unable to process and upload goals with mismatching verse counts.
 
+**Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
+
 **How to Fix:** Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "My Notes" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
 
-**Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
+
 
 ## Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
 
