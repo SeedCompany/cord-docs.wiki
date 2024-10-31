@@ -20,7 +20,7 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 Description: Changes to the step headers may cause data extraction failures for goals and their corresponding progress. 
 
-See the standard step headers for written translation projects in the provided screenshot below. For a list of approved step header labels for different methodologies, refer to [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies#methodology-steps).
+How to Fix: Review and correct the step headers in the planning tab according to the approved labels you find on the  page. After making the corrections, save and re-upload the PnP to the Planning and Quarterly Reports cards. See the standard step headers for written translation projects in the screenshot below. 
 
 <img width="439" alt="Good Labels" src="https://github.com/user-attachments/assets/794fddd6-4d28-4636-9c07-440beb2306a9">
 
@@ -28,8 +28,10 @@ Below is an example of step headers that caused data extraction issues.
 
 <img width="470" alt="Bad Labels" src="https://github.com/user-attachments/assets/795c2332-cae3-4d14-8327-5dece4ad3497">
 
+For a list of approved step header labels for different methodologies, refer to [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies#methodology-steps).
 
-How to Fix: Review and correct the step headers in the planning tab according to the approved labels you find on the  page. After making the corrections, save and re-upload the PnP to the Planning and Quarterly Reports cards.
+
+
 
 ## 1.4 The verses to translate exceeds total verses in book
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" does not exceed the number of verses in the "Verses in Book" column. Make the necessary corrections, save the planning sheet, and re-upload it to the planning card.
