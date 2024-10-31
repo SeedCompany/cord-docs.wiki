@@ -20,8 +20,7 @@ Description: We recognize that partners often have unique workflows, and updatin
 
 See the standard step headers for written translation projects in the provided screenshot below. For a list of approved step header labels for different methodologies, refer to [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies#methodology-steps).
 
-<img width="431" alt="Good Labels" src="https://github.com/user-attachments/assets/f4c73c51-df80-43c1-a1b9-8eb733d4e79b">
-
+<img width="439" alt="Good Labels" src="https://github.com/user-attachments/assets/794fddd6-4d28-4636-9c07-440beb2306a9">
 
 Below is an example of step headers that caused data extraction issues.
 
