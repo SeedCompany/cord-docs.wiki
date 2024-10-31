@@ -1,4 +1,4 @@
-This page serves as a guide to the new PnP extraction validation feature in Cord Field. Once a quarterly progress report has been uploaded to the progress card, Cordfield will log any Errors and Notices that were captured during the extraction process. A red Error Icon will be displayed with a badge that contains the count for the number of Errors found during the upload process. Notices will be marked by a blue comment icon.
+This page serves as a guide to the new PnP extraction validation feature in Cord Field. Once a quarterly progress report has been uploaded to the progress card, Cordfield will log any Errors and Notices that were captured during the extraction process. A red error icon will be displayed with a badge that contains the count for the number of Errors found during the upload process. Notices will be marked by a blue comment icon.
 
 
 <img width="578" alt="PnP Validation 1" src="https://github.com/user-attachments/assets/623041ee-2ef8-447e-90d7-1cf679542b97">
