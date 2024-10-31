@@ -25,7 +25,7 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 **How to Fix:** Please review and correct the step headers in the planning tab to align with the approved labels found on the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page. After making the necessary corrections, save the document and re-upload the PnP to the Planning Spreadsheet and Quarterly Reports cards. 
 
 <img width="1470" alt="Pnp Planning Tab" src="https://github.com/user-attachments/assets/ef46920e-3a39-4778-8c2b-30f9390685fd">
-
+<br/>
 
 **Methodology Steps for Written and Visual Approaches:** 
 
