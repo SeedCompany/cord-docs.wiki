@@ -74,8 +74,6 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 **How to Fix**: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "Verses in Book" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
 
-## Could not determine book reference
-Remedy: Please ensure that the book name entered is valid. After updating, please save and re-upload the planning sheet to the planning card.
 
 ## Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
 Remedy: Please update the planning sheet to ensure that the goals are scheduled for completion within the project's fiscal years. Once updated, save and re-upload the planning sheet to the planning card.
