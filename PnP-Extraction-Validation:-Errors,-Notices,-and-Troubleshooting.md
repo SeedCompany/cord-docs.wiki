@@ -83,7 +83,7 @@ How to Fix: In the Progress tab, please review and ensure that your PnP shows pe
 * Remedy: Please ensure that the book name is entered for all the desired goals. Once updated, save and re-upload the planning sheet to the planning card.
 
 
-# 3. Notices: ![Notice](https://github.com/user-attachments/assets/4419190c-2d7e-4c71-8b71-1dedd1c7ccf6)
+# ![Notice](https://github.com/user-attachments/assets/7176b5d4-3558-4865-8230-cf2f4db851c8) Notices
 
 ## 3.1 Unspecified scripture reference
 Remedy: For improved accuracy and reduced errors, it is recommended to only include the scripture reference in the "My Notes" column without adding any extra notes. The approved formats for scripture reference can be found in the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide). Once you update and save the planning sheet with the specific scripture reference, re-upload the planning sheet to the planning card.
