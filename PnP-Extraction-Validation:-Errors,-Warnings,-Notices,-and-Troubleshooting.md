@@ -25,6 +25,7 @@ See the standard step headers for written translation projects in the provided s
 Below is an example of step headers that caused data extraction issues.
 
 <img width="470" alt="Bad Labels" src="https://github.com/user-attachments/assets/795c2332-cae3-4d14-8327-5dece4ad3497">
+
   
 Remedy: Please review and update the step headers according to the approved labels in the planning tab. After making the corrections, save and re-upload the PnP to the Planning and Quarterly Reports cards.
 
