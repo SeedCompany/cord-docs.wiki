@@ -22,7 +22,8 @@ Description: Changes to the step headers may cause data extraction failures for 
 
 How to Fix: Review and correct the step headers in the planning tab according to the approved labels you find on the  page. After making the corrections, save and re-upload the PnP to the Planning and Quarterly Reports cards. See the standard step headers for written translation projects in the screenshot below. 
 
-<img width="439" alt="Good Labels" src="https://github.com/user-attachments/assets/794fddd6-4d28-4636-9c07-440beb2306a9">
+<img width="1470" alt="Pnp Planning Tab" src="https://github.com/user-attachments/assets/ef46920e-3a39-4778-8c2b-30f9390685fd">
+
 
 Below is an example of step headers that caused data extraction issues.
 
