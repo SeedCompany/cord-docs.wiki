@@ -25,6 +25,7 @@ How to Fix: Review and correct the step headers in the planning tab according to
 <img width="1470" alt="Pnp Planning Tab" src="https://github.com/user-attachments/assets/ef46920e-3a39-4778-8c2b-30f9390685fd">
 
 
+
 Below is an example of step headers that caused data extraction issues.
 
 <img width="470" alt="Bad Labels" src="https://github.com/user-attachments/assets/795c2332-cae3-4d14-8327-5dece4ad3497">
