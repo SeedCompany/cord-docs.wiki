@@ -49,25 +49,25 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 For more information on Approaches and Methodologies, visit the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page.
 
-## 1.4 The verses to translate exceeds total verses in book
+## The verses to translate exceeds total verses in book
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" does not exceed the number of verses in the "Verses in Book" column. Make the necessary corrections, save the planning sheet, and re-upload it to the planning card.
 
-## 1.5 Could not determine book reference
+## Could not determine book reference
 Remedy: Please ensure that the book name entered is valid. After updating, please save and re-upload the planning sheet to the planning card.
 
-## 1.6 Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
+## Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
 Remedy: Please update the planning sheet to ensure that the goals are scheduled for completion within the project's fiscal years. Once updated, save and re-upload the planning sheet to the planning card.
 
-## 1.7 Step(s) of goal(s) are marked complete **after** this project's date range
+## Step(s) of goal(s) are marked complete **after** this project's date range
 Remedy: Please review the progress sheet to ensure that the goals are set to be completed within the project's date range. Once reviewed, save and re-upload the progress sheet in the Quarterly Report card.
 
-## 1.8 Unable to distinguish goal row to goal in CORD
+## Unable to distinguish goal row to goal in CORD
 Remedy: This issue may occur when there are multiple goals on the planning sheet that refer to the same book and have the same number of lifetime verses to translate, but no scripture references are provided. To fix this, you will need to remove the existing unspecified goals (e.g. Genesis 25/1533) from the Cordfield user interface. Then, update the planning sheet by adding the specific scripture references in the "My Notes" column for each goal in the set. After updating and saving the specific scripture references, re-upload the planning sheet to the planning card in Cordfield.
 
-## 1.9 No goals found
+## No goals found
 Remedy: Please add the goals to the PnP planning sheet and then upload it to the planning card.
 
-## 1.10 Missing Summary Percents
+## Missing Summary Percents
 
 ![Missing Summary Percents](https://github.com/user-attachments/assets/2eab5777-0b35-4ddf-a228-486890e0df67)
 
@@ -79,19 +79,19 @@ How to Fix: In the Progress tab, please review and ensure that your PnP shows pe
 
 ![Planning Tab Missing Percents](https://github.com/user-attachments/assets/a68ff486-dc2d-48ae-a32d-df7fc45c78c3)
 
-## 1.11 No book name given
+## No book name given
 * Remedy: Please ensure that the book name is entered for all the desired goals. Once updated, save and re-upload the planning sheet to the planning card.
 
 
 # ![Notice](https://github.com/user-attachments/assets/7176b5d4-3558-4865-8230-cf2f4db851c8) Notices
 
-## 3.1 Unspecified scripture reference
+## Unspecified scripture reference
 Remedy: For improved accuracy and reduced errors, it is recommended to only include the scripture reference in the "My Notes" column without adding any extra notes. The approved formats for scripture reference can be found in the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide). Once you update and save the planning sheet with the specific scripture reference, re-upload the planning sheet to the planning card.
 
-## 3.2 Step(s) of goal(s) were finished **before** this project's fiscal years
+## Step(s) of goal(s) were finished **before** this project's fiscal years
 * Ignoring goal(s) completed before the project's fiscal years, this notice is informational only and requires no action.
 
-## 3.3 Step(s) of goal(s) were finished **before** this project started
+## Step(s) of goal(s) were finished **before** this project started
 * Ignoring goal(s) completed before the project started, this notice is informational only and requires no action.
 
 
