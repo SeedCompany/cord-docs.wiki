@@ -30,9 +30,8 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 * **Methodology Steps for Written and Visual Approaches:** 
 
-<img width="439" alt="Written Visual" src="https://github.com/user-attachments/assets/863ba161-d900-4503-8de6-191ab3c08982">
+* <img width="439" alt="Written Visual" src="https://github.com/user-attachments/assets/863ba161-d900-4503-8de6-191ab3c08982">
 
-<br> <br>
 For more information on Approaches and Methodologies, visit the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page.
 
 ## 1.4 The verses to translate exceeds total verses in book
