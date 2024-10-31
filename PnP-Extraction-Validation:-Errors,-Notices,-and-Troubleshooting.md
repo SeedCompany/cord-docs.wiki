@@ -65,7 +65,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ## The verses to translate exceeds total verses in book
 
-**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, does not match the total verse count found in the number of verses to translate column. Cordfield is unable to process and upload goals with mismatching verse counts.
+**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, exceeds the total verse count found in the number of verses to translate column. Cordfield is unable to process and upload goals with mismatching verse counts.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
