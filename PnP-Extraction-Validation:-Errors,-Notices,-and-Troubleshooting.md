@@ -96,9 +96,6 @@ How to Fix: In the Progress tab, please review and ensure that your PnP shows pe
 
 ![Planning Tab Missing Percents](https://github.com/user-attachments/assets/a68ff486-dc2d-48ae-a32d-df7fc45c78c3)
 
-## No book name given
-* Remedy: Please ensure that the book name is entered for all the desired goals. Once updated, save and re-upload the planning sheet to the planning card.
-
 
 # ![Notice](https://github.com/user-attachments/assets/7176b5d4-3558-4865-8230-cf2f4db851c8) Notices
 
