@@ -15,7 +15,7 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 ## 1.2 Mismatch between the planned scripture in "Books" column and the number of verses to translate
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "Verses in Book" column. Once corrected, update and save the planning sheet before re-uploading it to the planning card.
 
-## 1.3 Step Header Lable is Non Standard  
+## 1.3 Step Header Label is Non Standard  
 <img width="317" alt="Step headers are non standard" src="https://github.com/user-attachments/assets/b5b1dedf-1495-4285-8c1b-d74059b57683">
 
 
