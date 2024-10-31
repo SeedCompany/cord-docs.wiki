@@ -20,18 +20,13 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 Description: Changes to the step headers may lead to failures in data extraction for goals and their progress. As a result, Cord Field may not display your goals when you upload them to the Planning Card, and it may also fail to record the progress of those goals when you upload your PnP to the Quarterly Reports card.
 
-How to Fix: Please review and correct the step headers in the planning tab to align with the approved labels found on the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page. After making the necessary corrections, save the document and re-upload the PnP to the Planning and Quarterly Reports cards. Refer to the screenshot below for the standard step headers used in written translation projects.
+How to Fix: Please review and correct the step headers in the planning tab to align with the approved labels found on the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page. After making the necessary corrections, save the document and re-upload the PnP to the Planning and Quarterly Reports cards. 
 
 <img width="1470" alt="Pnp Planning Tab" src="https://github.com/user-attachments/assets/ef46920e-3a39-4778-8c2b-30f9390685fd">
 
 Below is an example of step headers that caused data extraction issues.
 
 <img width="470" alt="Bad Labels" src="https://github.com/user-attachments/assets/795c2332-cae3-4d14-8327-5dece4ad3497">
-
-For a list of approved step header labels for different methodologies, refer to [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies#methodology-steps).
-
-
-
 
 ## 1.4 The verses to translate exceeds total verses in book
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" does not exceed the number of verses in the "Verses in Book" column. Make the necessary corrections, save the planning sheet, and re-upload it to the planning card.
