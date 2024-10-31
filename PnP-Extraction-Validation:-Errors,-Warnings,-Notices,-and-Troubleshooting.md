@@ -6,7 +6,7 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 <img width="896" alt="Problems Summary" src="https://github.com/user-attachments/assets/4f7588fb-7c5d-4a67-b1e3-32b870b93803">
 
 
-# Errors: ![Errors](https://github.com/user-attachments/assets/14bbbccc-0e67-46b3-96a8-e2b426483e86)
+# <img width="33" alt="Error" src="https://github.com/user-attachments/assets/d519920d-1ec5-4702-af1e-f17b7a815421"> Errors
 
 
 ## Mismatch between the planned scripture in "My Notes" column and the number of verses to translate
