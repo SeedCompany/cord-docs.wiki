@@ -54,24 +54,19 @@ How to Fix: In the Progress tab, please review and ensure that your PnP shows pe
 
 ![Planning Tab Missing Percents](https://github.com/user-attachments/assets/a68ff486-dc2d-48ae-a32d-df7fc45c78c3)
 
-# 2. Warnings: ![Medium Warnings](https://github.com/user-attachments/assets/7dda2f9a-c7f6-4784-b68b-cb59a9ea6c54)
-
-
-## 2.1 Unspecified scripture reference
-Remedy: For improved accuracy and reduced errors, it is recommended to only include the scripture reference in the "My Notes" column without adding any extra notes. The approved formats for scripture reference can be found in the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide). Once you update and save the planning sheet with the specific scripture reference, re-upload the planning sheet to the planning card.
-
-## 2.2 No book name given
+## 1.11 No book name given
 * Remedy: Please ensure that the book name is entered for all the desired goals. Once updated, save and re-upload the planning sheet to the planning card.
 
 
 # 3. Notices: ![Notice](https://github.com/user-attachments/assets/4419190c-2d7e-4c71-8b71-1dedd1c7ccf6)
 
+## 3.1 Unspecified scripture reference
+Remedy: For improved accuracy and reduced errors, it is recommended to only include the scripture reference in the "My Notes" column without adding any extra notes. The approved formats for scripture reference can be found in the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide). Once you update and save the planning sheet with the specific scripture reference, re-upload the planning sheet to the planning card.
 
-
-## 3.1 Step(s) of goal(s) were finished **before** this project's fiscal years
+## 3.2 Step(s) of goal(s) were finished **before** this project's fiscal years
 * Ignoring goal(s) completed before the project's fiscal years, this notice is informational only and requires no action.
 
-## 3.2 Step(s) of goal(s) were finished **before** this project started
+## 3.3 Step(s) of goal(s) were finished **before** this project started
 * Ignoring goal(s) completed before the project started, this notice is informational only and requires no action.
 
 
