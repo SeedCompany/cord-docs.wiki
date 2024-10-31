@@ -26,7 +26,7 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 <br> <br> 
 
-**How to Fix:** Please review and correct the step headers in the planning tab to align with the approved labels for the desired approach beloew. After making the necessary corrections, save the document and re-upload the PnP to the Planning Spreadsheet and Quarterly Reports cards. 
+**How to Fix:** Please review and correct the step headers in the planning tab to align with the approved labels for the desired approach below. After making the necessary corrections, save the document and re-upload the PnP to the Planning Spreadsheet and Quarterly Reports cards. 
 
 * **Methodology Steps for Written and Visual Approaches:** 
 
