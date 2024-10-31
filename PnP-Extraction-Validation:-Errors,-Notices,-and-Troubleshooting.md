@@ -64,7 +64,15 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 For more information on Approaches and Methodologies, visit the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page.
 
 ## The verses to translate exceeds total verses in book
-Remedy: Please ensure that the number of "Lifetime Verses to Translate" does not exceed the number of verses in the "Verses in Book" column. Make the necessary corrections, save the planning sheet, and re-upload it to the planning card.
+
+**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, does not match the total verse count found in the number of verses to translate column. Cordfield is unable to process and upload goals with mismatching verse counts.
+
+**Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
+
+![Screenshot 2024-10-31 at 5 30 55 PM](https://github.com/user-attachments/assets/3988e07f-aa03-407d-99b2-b0ee601746b9)
+
+
+**How to Fix**: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "Verses in Book" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
 
 ## Could not determine book reference
 Remedy: Please ensure that the book name entered is valid. After updating, please save and re-upload the planning sheet to the planning card.
