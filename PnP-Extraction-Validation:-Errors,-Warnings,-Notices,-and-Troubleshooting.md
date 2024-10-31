@@ -47,8 +47,12 @@ Remedy: This issue may occur when there are multiple goals on the planning sheet
 Remedy: Please add the goals to the PnP planning sheet and then upload it to the planning card.
 
 ## 1.10 Missing progress summary percents
-Remedy: Please ensure that progress for the reporting quarter has been updated. Once updated, please re-upload the progress sheet to the Quarterly Report card.
 
+Description: If your PnP is missing progress summary percentages, Cord Field will flag it. Missing summary percentages lead to inaccurate progress data reporting for Seed Company projects.
+
+How to Fix: In the Progress tab, please review and ensure that your PnP shows percentages for the current quarter in the “Cumulative” section and that the correct progress information is recorded in the Progress Table section for each goal.
+
+![Planning Tab Missing Percents](https://github.com/user-attachments/assets/a68ff486-dc2d-48ae-a32d-df7fc45c78c3)
 
 # 2. Warnings: ![Medium Warnings](https://github.com/user-attachments/assets/7dda2f9a-c7f6-4784-b68b-cb59a9ea6c54)
 
