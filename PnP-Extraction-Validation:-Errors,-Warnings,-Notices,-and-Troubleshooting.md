@@ -24,13 +24,15 @@ Remedy: Please ensure that the number of "Lifetime Verses to Translate" matches 
 
 <img width="1470" alt="Pnp Planning Tab" src="https://github.com/user-attachments/assets/ef46920e-3a39-4778-8c2b-30f9390685fd">
 
-<br>
+<br> <br> 
 
-**How to Fix:** Please review and correct the step headers in the planning tab to align with the approved labels found on the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page. After making the necessary corrections, save the document and re-upload the PnP to the Planning Spreadsheet and Quarterly Reports cards. 
+**How to Fix:** Please review and correct the step headers in the planning tab to align with the approved labels for the desired approach beloew. After making the necessary corrections, save the document and re-upload the PnP to the Planning Spreadsheet and Quarterly Reports cards. 
 
 * **Methodology Steps for Written and Visual Approaches:** 
 
 <img width="439" alt="Written Visual" src="https://github.com/user-attachments/assets/863ba161-d900-4503-8de6-191ab3c08982">
+
+For more information on Approaches and Methodologies, visit the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page.
 
 ## 1.4 The verses to translate exceeds total verses in book
 Remedy: Please ensure that the number of "Lifetime Verses to Translate" does not exceed the number of verses in the "Verses in Book" column. Make the necessary corrections, save the planning sheet, and re-upload it to the planning card.
