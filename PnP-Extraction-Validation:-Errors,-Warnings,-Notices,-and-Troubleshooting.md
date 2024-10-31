@@ -29,8 +29,6 @@ Below is an example of step headers that caused data extraction issues.
 <img width="470" alt="Bad Labels" src="https://github.com/user-attachments/assets/795c2332-cae3-4d14-8327-5dece4ad3497">
 
 
-Reason for error message: Cord Field currently offers limited flexibility concerning the step labels in the PnP spreadsheet. Significant changes to these labels may lead to issues with data extraction. As a result, goals might not be extracted to Cord Field, and corresponding progress may also not be captured.
-
 How to Fix: Review and correct the step headers in the planning tab according to the approved labels you find on the  page. After making the corrections, save and re-upload the PnP to the Planning and Quarterly Reports cards.
 
 ## 1.4 The verses to translate exceeds total verses in book
