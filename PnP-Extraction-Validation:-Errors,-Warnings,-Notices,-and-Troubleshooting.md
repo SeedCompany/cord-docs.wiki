@@ -67,7 +67,9 @@ Remedy: This issue may occur when there are multiple goals on the planning sheet
 ## 1.9 No goals found
 Remedy: Please add the goals to the PnP planning sheet and then upload it to the planning card.
 
-## 1.10 ![Missing Summary Percents](https://github.com/user-attachments/assets/2eab5777-0b35-4ddf-a228-486890e0df67)
+## 1.10 Missing Summary Percents
+
+![Missing Summary Percents](https://github.com/user-attachments/assets/2eab5777-0b35-4ddf-a228-486890e0df67)
 
 Description: If your PnP is missing progress summary percentages, Cord Field will flag it. Missing summary percentages lead to inaccurate progress data reporting for Seed Company projects.
 
