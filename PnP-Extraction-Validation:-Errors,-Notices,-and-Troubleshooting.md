@@ -12,7 +12,7 @@ How to Fix: Please ensure that the number of "Lifetime Verses to Translate" matc
 
 ## Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
 
-**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, does not match the total verse count found in the number of verses to translate column. Goals with mismatching verse counts cannot be uploaded and require 
+**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, does not match the total verse count found in the number of verses to translate column. Cordfield is unable to process and upload goals with mismatching verse counts.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
