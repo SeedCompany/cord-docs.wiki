@@ -104,6 +104,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="594" alt="Date Range 1" src="https://github.com/user-attachments/assets/46ce45ee-433b-45ba-abe6-5f04500b8296">
 <img width="753" alt="Date Range 2" src="https://github.com/user-attachments/assets/b6eaf436-5fbd-4c05-a0b1-13cf94df543e">
 
+
 **How to Fix:** In the Progress tab of your PnP, please review the goals and ensure they are marked to be completed within the project's date range. After making any necessary updates, save your document and re-upload it to the Quarterly Reports card in Cord.
 
 ## Unable to distinguish goal row to goal in CORD
