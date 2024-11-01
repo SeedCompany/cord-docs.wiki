@@ -9,6 +9,8 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 ## Mismatch between the planned scripture in "My Notes" column and the number of verses to translate
 
+<img width="766" alt="Mismatch MyNotes" src="https://github.com/user-attachments/assets/55a81fdc-9744-47f1-8804-2b30fd2382a4">
+
 **Description:** The total verse count in the scripture range, found in the My Notes column, does not match the total verse count found in the number of verses to translate column. Cordfield is unable to process and upload goals with mismatching verse counts.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
