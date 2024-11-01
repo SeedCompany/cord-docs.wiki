@@ -95,10 +95,16 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 **How to Fix:** In the Planning tab of your PnP, please review the goals and ensure they are scheduled for completion within the project's fiscal years. After making any necessary updates, be sure to save the changes. In Cord Field, manually delete any affected goals. Once you have completed these steps, re-upload the revised PnP to the Planning Spreadsheet card.
 
 ## Step(s) of goal(s) are marked complete **after** this project's date range
-
 ![Completion after date range](https://github.com/user-attachments/assets/ecc80dbb-dd54-4175-94d0-f32cc37bd5de)
 
+Description: If any of your goals are incorrectly marked in the Progress tab to be completed after the specified date range of the project, Cord will display an error message. As a result, Cord will not extract progress for the goals that are labeled as "Completed" beyond the designated date range.
+
 Where: Progress tab (PnP) | Quarterly Reports card (Cord)
+
+<img width="594" alt="Date Range 1" src="https://github.com/user-attachments/assets/46ce45ee-433b-45ba-abe6-5f04500b8296">
+<img width="753" alt="Date Range 2" src="https://github.com/user-attachments/assets/b6eaf436-5fbd-4c05-a0b1-13cf94df543e">
+
+
 Remedy: Please review the progress sheet to ensure that the goals are set to be completed within the project's date range. Once reviewed, save and re-upload the progress sheet in the Quarterly Report card.
 
 ## Unable to distinguish goal row to goal in CORD
