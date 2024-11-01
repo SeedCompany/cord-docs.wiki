@@ -67,6 +67,8 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ## The verses to translate exceeds total verses in book
 
+![Verses to Translate Exceed](https://github.com/user-attachments/assets/464238a5-6ef2-41c5-ba25-a176a64a8dab)
+
 **Description:** The total verse count in the verses to translate column exceeds the total verse count found in the Books column. Cordfield is unable to process and upload goals with mismatching verse counts.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
