@@ -91,7 +91,7 @@ Where: Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 ![Screenshot 2024-11-01 at 09 20 20](https://github.com/user-attachments/assets/01a8b3cd-d51b-4c62-a521-3beabff507c3)
 
-**How to Fix:** In the Planning tab of your PnP, please review and ensure that the goals are scheduled for completion within the project's fiscal years. Once updated, save the changes and re-upload the document to the Planning Spreadsheet card.
+**How to Fix:** In the Planning tab of your PnP, please review the goals and ensure they are scheduled for completion within the project's fiscal years. After making any necessary updates, be sure to save the changes. In Cord Field, manually delete any affected goals. Once you have completed these steps, re-upload the revised PnP to the Planning Spreadsheet card.
 
 ## Step(s) of goal(s) are marked complete **after** this project's date range
 
