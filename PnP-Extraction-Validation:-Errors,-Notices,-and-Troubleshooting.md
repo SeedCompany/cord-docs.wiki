@@ -1,4 +1,4 @@
-This page serves as a guide to the new PnP extraction validation feature in Cord Field. Once a quarterly progress report has been uploaded to the Quarterly Reports card, Cord Field will log any Errors and Notices that were captured during the extraction process. A red Error icon will appear, displaying a badge that indicates the number of errors found during the upload. Notices will be marked with a blue comment icon.
+This page serves as a guide to the new PnP extraction validation feature in Cord Field. Once a quarterly progress report has been uploaded to the Quarterly Reports card, Cord Field will log any Errors and Notices that were captured during the extraction process. A red Error icon will appear, displaying a badge that indicates the number of errors found during the upload. 
 
 
 <img width="578" alt="PnP Validation 1" src="https://github.com/user-attachments/assets/623041ee-2ef8-447e-90d7-1cf679542b97">
@@ -129,16 +129,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 ![Planning Tab Missing Percents](https://github.com/user-attachments/assets/a68ff486-dc2d-48ae-a32d-df7fc45c78c3)
 
 **How to Fix:** In the Progress tab, please review and ensure that your PnP shows percentages for the quarter in the “Cumulative” section and that the correct progress information is recorded in the Progress Table section for each goal. If you notice summary percentages and progress data in your file, it may indicate that your PnP file is corrupted. In this case, download the latest file from the [Field Operations Library](https://seedcompany.sharepoint.com/sites/FieldLibrary/SitePages/Field-Operations-Library.aspx). Transfer all the information from the corrupted document to the new file, and then re-upload the updated PnP to the appropriate cards.
-# ![Notice](https://github.com/user-attachments/assets/7176b5d4-3558-4865-8230-cf2f4db851c8) Notices
 
-## Unspecified scripture reference
-Remedy: For improved accuracy and reduced errors, it is recommended to only include the scripture reference in the "My Notes" column without adding any extra notes. The approved formats for scripture reference can be found in the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide). Once you update and save the planning sheet with the specific scripture reference, re-upload the planning sheet to the planning card.
-
-## Step(s) of goal(s) were finished **before** this project's fiscal years
-* Ignoring goal(s) completed before the project's fiscal years, this notice is informational only and requires no action.
-
-## Step(s) of goal(s) were finished **before** this project started
-* Ignoring goal(s) completed before the project started, this notice is informational only and requires no action.
 
 
 
