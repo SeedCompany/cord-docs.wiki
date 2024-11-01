@@ -107,7 +107,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 ![Unable to distinguish Goal row](https://github.com/user-attachments/assets/00d1f63b-b721-461a-9c02-13704fe0d036)
 
 
-**Description:** This issue can occur in the rare situation where you have multiple goals on the planning tab that refer to the same book and have the same number of lifetime verses to translate, yet no scripture references are provided to distinguish them. While Cord Field may be able to extract the goals, the real challenge arises when the system attempts to match the progress information to the correct goal. Without scripture references, the progress may not be recorded accurately.
+**Description:** This issue can occur in the rare situation where you have multiple goals on the planning tab that refer to the same book and have the same number of lifetime verses to translate, yet no scripture references are provided to distinguish them. While CordField may be able to extract the goals initially, the real challenge arises when the system attempts to match additional goals that have the same book and verse count if a change to plan occurs. Because the system is not able to match these additional "unspecified" scripture references, the system may drop a goal inadvertently thinking its a duplicate. Without correction the goal may not be uploaded and progress information will not be captured. 
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
