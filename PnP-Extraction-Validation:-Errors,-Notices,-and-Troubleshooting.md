@@ -39,7 +39,7 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
-<img width="1470" alt="Pnp Planning Tab" src="https://github.com/user-attachments/assets/ef46920e-3a39-4778-8c2b-30f9390685fd">
+<img width="787" alt="Step Header example" src="https://github.com/user-attachments/assets/cb37c852-3392-4ac1-b21e-b99ef6fd914c">
 
 <br> <br> 
 
