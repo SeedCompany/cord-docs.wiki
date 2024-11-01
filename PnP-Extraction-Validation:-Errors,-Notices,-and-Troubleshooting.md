@@ -81,7 +81,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ## Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
 
-![After Fiscal Year](https://github.com/user-attachments/assets/50b89c83-fcf8-45b8-b04a-959e5db8e463)
+![After Fiscal Year](https://github.com/user-attachments/assets/be834183-8f33-4c9d-88cf-712905a2d35f)
 
 Where: Planning tab (PnP)
 
