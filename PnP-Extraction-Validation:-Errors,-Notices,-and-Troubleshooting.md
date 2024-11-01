@@ -83,7 +83,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ![After Fiscal Year](https://github.com/user-attachments/assets/be834183-8f33-4c9d-88cf-712905a2d35f)
 
-Where: Planning tab (PnP)
+Where: Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 Remedy: Please update the planning sheet to ensure that the goals are scheduled for completion within the project's fiscal years. Once updated, save and re-upload the planning sheet to the planning card.
 
@@ -91,6 +91,7 @@ Remedy: Please update the planning sheet to ensure that the goals are scheduled 
 
 ![Completion after date range](https://github.com/user-attachments/assets/ecc80dbb-dd54-4175-94d0-f32cc37bd5de)
 
+Where: Progress tab (PnP) | Quarterly Reports card (Cord)
 Remedy: Please review the progress sheet to ensure that the goals are set to be completed within the project's date range. Once reviewed, save and re-upload the progress sheet in the Quarterly Report card.
 
 ## Unable to distinguish goal row to goal in CORD
