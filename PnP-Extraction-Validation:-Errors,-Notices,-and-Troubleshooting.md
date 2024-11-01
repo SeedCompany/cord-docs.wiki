@@ -115,8 +115,9 @@ Description: This issue can occur in the rare situation where you have multiple 
 
 Where: Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
-<img width="1070" alt="Screenshot 2024-11-01 at 10 46 31" src="https://github.com/user-attachments/assets/3f186493-cae9-44ea-a2a2-f4098d0c7389">
-![Screenshot 2024-11-01 at 10 45 05](https://github.com/user-attachments/assets/f459e583-34ea-4c04-be79-dd5b27f86357)
+<img width="1070" alt="Screenshot 2024-11-01 at 10 46 31" src="https://github.com/user-attachments/assets/37f6fd0a-a8ec-48d7-9bb5-4fc2824add24">
+
+![Screenshot 2024-11-01 at 10 45 05](https://github.com/user-attachments/assets/d64271a2-8baa-41f4-a381-3c788e1772db)
 
 
 How to Fix: In Cord Field, manually delete any existing unspecified goals (for example, Genesis 25/1533) from the user interface. After that, update the Planning tab by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
