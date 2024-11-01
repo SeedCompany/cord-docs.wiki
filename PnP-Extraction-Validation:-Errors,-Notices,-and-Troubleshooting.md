@@ -1,4 +1,4 @@
-This page serves as a guide to the new PnP extraction validation feature in Cord Field. Once a quarterly progress report has been uploaded to the progress card, Cordfield will log any Errors and Notices that were captured during the extraction process. A red error icon will be displayed with a badge that contains the count for the number of errors found during the upload process. Notices will be marked by a blue comment icon.
+This page serves as a guide to the new PnP extraction validation feature in Cord Field. Once a quarterly progress report has been uploaded to the Quarterly Reports card, Cord Field will log any Errors and Notices that were captured during the extraction process. A red Error icon will appear, displaying a badge that indicates the number of errors found during the upload. Notices will be marked with a blue comment icon.
 
 
 <img width="578" alt="PnP Validation 1" src="https://github.com/user-attachments/assets/623041ee-2ef8-447e-90d7-1cf679542b97">
@@ -11,7 +11,7 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 <img width="766" alt="Mismatch MyNotes" src="https://github.com/user-attachments/assets/55a81fdc-9744-47f1-8804-2b30fd2382a4">
 
-**Description:** The total verse count in the scripture range, found in the My Notes column, does not match the total verse count found in the number of verses to translate column. Cordfield is unable to process and upload goals with mismatching verse counts.
+**Description:** The total verse count in the scripture range listed in the "My Notes" column does not match the total verse count in the "Lifetime Verses to Translate" column. As a result, Cord Field cannot process and upload goals when there is a discrepancy in the verse counts.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
