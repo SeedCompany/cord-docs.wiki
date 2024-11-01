@@ -108,7 +108,18 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 **How to Fix:** In the Progress tab of your PnP, please review the goals and ensure they are marked to be completed within the project's date range. After making any necessary updates, save your document and re-upload it to the Quarterly Reports card in Cord.
 
 ## Unable to distinguish goal row to goal in CORD
-Remedy: This issue may occur when there are multiple goals on the planning sheet that refer to the same book and have the same number of lifetime verses to translate, but no scripture references are provided. To fix this, you will need to remove the existing unspecified goals (e.g. Genesis 25/1533) from the Cordfield user interface. Then, update the planning sheet by adding the specific scripture references in the "My Notes" column for each goal in the set. After updating and saving the specific scripture references, re-upload the planning sheet to the planning card in Cordfield.
+![Unable to distinguish Goal row](https://github.com/user-attachments/assets/00d1f63b-b721-461a-9c02-13704fe0d036)
+
+
+Description: This issue can occur in the rare situation where you have multiple goals on the planning tab that refer to the same book and have the same number of lifetime verses to translate, yet no scripture references are provided to distinguish them. While Cord Field may be able to extract the goals, the real challenge arises when the system attempts to match the progress information to the correct goal. Without scripture references, the progress may not be recorded accurately.
+
+Where: Planning tab (PnP) | Planning Spreadsheet card (Cord)
+
+<img width="1070" alt="Screenshot 2024-11-01 at 10 46 31" src="https://github.com/user-attachments/assets/3f186493-cae9-44ea-a2a2-f4098d0c7389">
+![Screenshot 2024-11-01 at 10 45 05](https://github.com/user-attachments/assets/f459e583-34ea-4c04-be79-dd5b27f86357)
+
+
+How to Fix: In Cord Field, manually delete any existing unspecified goals (for example, Genesis 25/1533) from the user interface. After that, update the Planning tab by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
 
 ## Missing Summary Percents
 
