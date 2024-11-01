@@ -18,24 +18,24 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 ![Matthew 1 verse count (1)](https://github.com/user-attachments/assets/a2960cb4-6261-4eeb-970e-f3b5c8f443ab)
 
 
-**How to Fix:** Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "My Notes" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
+**How to Fix:** Please verify that the number of "Lifetime Verses to Translate" corresponds with the total number of verses in the scripture range noted in the "My Notes" column. After making any necessary corrections, update and save your document, then re-upload it to the Planning Spreadsheet card in Cord.
 
 
 ## Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
 
-**Description:** The total verse count in the scripture range, found in the Books or Scripture Reference column, does not match the total verse count found in the number of verses to translate column. Cordfield is unable to process and upload goals with mismatching verse counts.
+**Description:** The total number of verses in the scripture range listed in the "Books" or "Scripture Reference" column does not match the total verse count shown in the "Number of Verses to Translate" column. Cord Field is unable to process and upload goals when there are discrepancies in the verse counts.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 ![Screenshot 2024-10-31 at 4 12 16 PM](https://github.com/user-attachments/assets/391b06ef-becc-4415-ad99-be2fc771ef7c)
 
-**How to Fix**: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "Verses in Book" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
+**How to Fix**: Please make sure that the total number of "Lifetime Verses to Translate" corresponds with the number of verses specified in the “Verses in Book” column. After making the necessary corrections, update and save your document, and then re-upload it to the Planning Spreadsheet card in Cord.
 
 ## Step Header Label is Non Standard  
 <img width="317" alt="Step headers are non standard" src="https://github.com/user-attachments/assets/b5b1dedf-1495-4285-8c1b-d74059b57683">
 
 
-**Description:** Changes to the step headers may lead to failures in data extraction for goals and their progress. If these changes are not addressed, Cord Field may not show your goals when you upload them to the Planning Spreadsheet card, and it may also fail to record the progress of those goals when you upload your PnP to the Quarterly Reports card.
+**Description:** Changes to the step headers may lead to failures in data extraction for goals and their progress. If these changes are not addressed, Cord Field may not extract your goals when you upload them to the Planning Spreadsheet card, and it may also fail to record the progress of those goals when you upload your PnP to the Quarterly Reports card.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
@@ -43,7 +43,7 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 <br> <br> 
 
-**How to Fix:** Please review and correct the step headers in the planning tab to align with the approved labels for the desired approach below. After making the necessary corrections, save the document and re-upload the PnP to the Planning Spreadsheet and Quarterly Reports cards. 
+**How to Fix:** Please review and correct the step headers in the planning tab to align with the approved labels for the desired approach below. After making the necessary corrections, save the document and re-upload it to the Planning Spreadsheet and Quarterly Reports cards. 
 
 **Methodology Steps for Written and Visual Approaches:** 
 
@@ -69,14 +69,14 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ![Verses to Translate Exceed](https://github.com/user-attachments/assets/464238a5-6ef2-41c5-ba25-a176a64a8dab)
 
-**Description:** The total verse count in the verses to translate column exceeds the total verse count found in the Books column. Cordfield is unable to process and upload goals with mismatching verse counts.
+**Description:** The total verse count in the "verses to translate" column exceeds the total verse count found in the "Books" column. AS a result, Cord Field will not process and upload the goals with mismatching verse counts.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 ![Screenshot 2024-10-31 at 5 30 55 PM](https://github.com/user-attachments/assets/3988e07f-aa03-407d-99b2-b0ee601746b9)
 
 
-**How to Fix**: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses in the scripture range listed in the "Verses in Book" column. Once corrected, please update and save the planning sheet and then re-upload the planning sheet to the planning card.
+**How to Fix**: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses listed in the "Verses in Book" column. After making the necessary corrections, update and save your document, then re-upload it to the Planning Spreadsheet card.
 
 
 ## Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
