@@ -116,7 +116,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 ![Screenshot 2024-11-01 at 10 45 05](https://github.com/user-attachments/assets/d64271a2-8baa-41f4-a381-3c788e1772db)
 
 
-**How to Fix:** In Cord Field, manually delete any existing unspecified goals (for example, Genesis 25/1533) from the user interface. After that, update the Planning tab by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
+**How to Fix:** In Cord Field, manually delete any existing unspecified goals (e.g., Genesis 25/1533) from the user interface. After that, update the Planning tab of your PnP by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
 
 ## Missing Summary Percents
 
