@@ -90,7 +90,7 @@ Where: Planning tab (PnP) | Planning Spreadsheet card (Cord)
 <img width="753" alt="Plan to complete after FY" src="https://github.com/user-attachments/assets/e3ce498c-da3b-4080-94ea-76ee8038901d">
 
 ![Screenshot 2024-11-01 at 09 20 20](https://github.com/user-attachments/assets/01a8b3cd-d51b-4c62-a521-3beabff507c3)
-Notice that the "Justin Stanford Check" step was not extracted because it is not a standard step header.
+*Notice that the "Justin Stanford Check" step was not extracted because it is not a standard step header.
 
 **How to Fix:** In the Planning tab of your PnP, please review the goals and ensure they are scheduled for completion within the project's fiscal years. After making any necessary updates, be sure to save the changes. In Cord Field, manually delete any affected goals. Once you have completed these steps, re-upload the revised PnP to the Planning Spreadsheet card.
 
