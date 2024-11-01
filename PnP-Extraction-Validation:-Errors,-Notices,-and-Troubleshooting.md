@@ -80,6 +80,11 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 
 ## Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
+
+![After Fiscal Year](https://github.com/user-attachments/assets/50b89c83-fcf8-45b8-b04a-959e5db8e463)
+
+Where: Planning tab (PnP)
+
 Remedy: Please update the planning sheet to ensure that the goals are scheduled for completion within the project's fiscal years. Once updated, save and re-upload the planning sheet to the planning card.
 
 ## Step(s) of goal(s) are marked complete **after** this project's date range
