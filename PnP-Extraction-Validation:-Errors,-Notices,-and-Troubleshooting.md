@@ -57,7 +57,6 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 **Methodology Steps for Oral Stories Approach:**
 
 <img width="351" alt="Oral Stories Steps" src="https://github.com/user-attachments/assets/07926478-57bc-4413-bdc1-03ab13aee868">
- 
 <br><br> 
 
 For more information on Approaches and Methodologies, visit the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page.
