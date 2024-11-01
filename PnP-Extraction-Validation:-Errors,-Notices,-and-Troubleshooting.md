@@ -83,9 +83,9 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ![After Fiscal Year](https://github.com/user-attachments/assets/be834183-8f33-4c9d-88cf-712905a2d35f)
 
-Description: If one or more of your goals are scheduled to be completed after the project's fiscal year, Cord will flag this with an error message. If a goal is incorrectly planned for completion after the fiscal year, Cord will not extract the "Completed" step. This will, in turn, affect the extraction of progress data.
+**Description:** If one or more of your goals are scheduled to be completed after the project's fiscal year, Cord will flag this with an error message. If a goal is incorrectly planned for completion after the fiscal year, Cord will not extract the "Completed" step. This will, in turn, affect the extraction of progress data.
 
-Where: Planning tab (PnP) | Planning Spreadsheet card (Cord)
+**Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 <img width="753" alt="Plan to complete after FY" src="https://github.com/user-attachments/assets/e3ce498c-da3b-4080-94ea-76ee8038901d">
 
