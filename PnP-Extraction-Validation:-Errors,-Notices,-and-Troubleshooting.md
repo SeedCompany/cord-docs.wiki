@@ -122,13 +122,13 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ![Missing Summary Percents](https://github.com/user-attachments/assets/2eab5777-0b35-4ddf-a228-486890e0df67)
 
-Description: If your PnP is missing progress summary percentages, Cord Field will flag it. Missing summary percentages lead to inaccurate progress data reporting for Seed Company projects.
+**Description:** If your PnP is missing progress summary percentages, Cord Field will flag it. Missing summary percentages lead to inaccurate progress data reporting for Seed Company projects.
 
-Where: Progress tab (PnP) | Quarterly Reports card (Cord)
+**Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
 ![Planning Tab Missing Percents](https://github.com/user-attachments/assets/a68ff486-dc2d-48ae-a32d-df7fc45c78c3)
 
-How to Fix: In the Progress tab, please review and ensure that your PnP shows percentages for the quarter in the “Cumulative” section and that the correct progress information is recorded in the Progress Table section for each goal. If you notice summary percentages and progress data in your file, it may indicate that your PnP file is corrupted. In this case, download the latest file from the [Field Operations Library](https://seedcompany.sharepoint.com/sites/FieldLibrary/SitePages/Field-Operations-Library.aspx). Transfer all the information from the corrupted document to the new file, and then re-upload the updated PnP to the appropriate cards.
+**How to Fix: **In the Progress tab, please review and ensure that your PnP shows percentages for the quarter in the “Cumulative” section and that the correct progress information is recorded in the Progress Table section for each goal. If you notice summary percentages and progress data in your file, it may indicate that your PnP file is corrupted. In this case, download the latest file from the [Field Operations Library](https://seedcompany.sharepoint.com/sites/FieldLibrary/SitePages/Field-Operations-Library.aspx). Transfer all the information from the corrupted document to the new file, and then re-upload the updated PnP to the appropriate cards.
 # ![Notice](https://github.com/user-attachments/assets/7176b5d4-3558-4865-8230-cf2f4db851c8) Notices
 
 ## Unspecified scripture reference
