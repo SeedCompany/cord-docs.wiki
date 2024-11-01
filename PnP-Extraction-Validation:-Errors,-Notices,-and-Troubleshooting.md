@@ -40,8 +40,7 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 <img width="787" alt="Step Header example" src="https://github.com/user-attachments/assets/cb37c852-3392-4ac1-b21e-b99ef6fd914c">
-
-<br> <br> 
+<br><br> 
 
 **How to Fix:** Please review and correct the step headers in the planning tab to align with the approved labels for the desired approach below. After making the necessary corrections, save the document and re-upload it to the Planning Spreadsheet and Quarterly Reports cards. 
 
