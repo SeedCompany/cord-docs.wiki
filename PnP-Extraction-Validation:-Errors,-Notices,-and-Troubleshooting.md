@@ -94,7 +94,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 **How to Fix:** In the Planning tab of your PnP, please review the goals and ensure they are scheduled for completion within the project's fiscal years. After making any necessary updates, be sure to save the changes. In Cord Field, manually delete any affected goals. Once you have completed these steps, re-upload the revised PnP to the Planning Spreadsheet card.
 
-## **Step(s) of goal(s) are marked complete **after** this project's date range**
+## Step(s) of goal(s) are marked complete **after** this project's date range
 ![After date range](https://github.com/user-attachments/assets/89546cc4-c4ab-4c1a-ae60-7c8a1b928bd9)
 
 **Description:** If any of your goals are incorrectly marked in the Progress tab to be completed after the specified date range of the project, Cord will display an error message. As a result, Cord will not extract progress for the goals that are labeled as "Completed" beyond the designated date range.
@@ -111,16 +111,16 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 ![Unable to distinguish Goal row](https://github.com/user-attachments/assets/00d1f63b-b721-461a-9c02-13704fe0d036)
 
 
-Description: This issue can occur in the rare situation where you have multiple goals on the planning tab that refer to the same book and have the same number of lifetime verses to translate, yet no scripture references are provided to distinguish them. While Cord Field may be able to extract the goals, the real challenge arises when the system attempts to match the progress information to the correct goal. Without scripture references, the progress may not be recorded accurately.
+**Description:** This issue can occur in the rare situation where you have multiple goals on the planning tab that refer to the same book and have the same number of lifetime verses to translate, yet no scripture references are provided to distinguish them. While Cord Field may be able to extract the goals, the real challenge arises when the system attempts to match the progress information to the correct goal. Without scripture references, the progress may not be recorded accurately.
 
-Where: Planning tab (PnP) | Planning Spreadsheet card (Cord)
+**Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 <img width="1070" alt="Screenshot 2024-11-01 at 10 46 31" src="https://github.com/user-attachments/assets/37f6fd0a-a8ec-48d7-9bb5-4fc2824add24">
 
 ![Screenshot 2024-11-01 at 10 45 05](https://github.com/user-attachments/assets/d64271a2-8baa-41f4-a381-3c788e1772db)
 
 
-How to Fix: In Cord Field, manually delete any existing unspecified goals (for example, Genesis 25/1533) from the user interface. After that, update the Planning tab by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
+**How to Fix:** In Cord Field, manually delete any existing unspecified goals (for example, Genesis 25/1533) from the user interface. After that, update the Planning tab by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
 
 ## Missing Summary Percents
 
