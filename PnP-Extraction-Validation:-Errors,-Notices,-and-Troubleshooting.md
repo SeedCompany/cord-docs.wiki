@@ -88,6 +88,7 @@ Description: If one or more of your goals are scheduled to be completed after th
 Where: Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 <img width="753" alt="Plan to complete after FY" src="https://github.com/user-attachments/assets/e3ce498c-da3b-4080-94ea-76ee8038901d">
+
 ![Screenshot 2024-11-01 at 09 20 20](https://github.com/user-attachments/assets/01a8b3cd-d51b-4c62-a521-3beabff507c3)
 
 **How to Fix:** In the Planning tab of your PnP, please review and ensure that the goals are scheduled for completion within the project's fiscal years. Once updated, save the changes and re-upload the document to the Planning Spreadsheet card.
