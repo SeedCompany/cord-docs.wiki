@@ -22,6 +22,7 @@ This page serves as a guide to the new PnP extraction validation feature in Cord
 
 
 ## Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
+![Mismatch Verses to Translate](https://github.com/user-attachments/assets/0ce914de-bf4b-48e7-a0a0-879d7383aa06)
 
 **Description:** The total number of verses in the scripture range listed in the "Books" or "Scripture Reference" column does not match the total verse count shown in the "Number of Verses to Translate" column. Cord Field is unable to process and upload goals when there are discrepancies in the verse counts.
 
