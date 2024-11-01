@@ -83,6 +83,9 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 Remedy: Please update the planning sheet to ensure that the goals are scheduled for completion within the project's fiscal years. Once updated, save and re-upload the planning sheet to the planning card.
 
 ## Step(s) of goal(s) are marked complete **after** this project's date range
+
+![Completion after date range](https://github.com/user-attachments/assets/ecc80dbb-dd54-4175-94d0-f32cc37bd5de)
+
 Remedy: Please review the progress sheet to ensure that the goals are set to be completed within the project's date range. Once reviewed, save and re-upload the progress sheet in the Quarterly Report card.
 
 ## Unable to distinguish goal row to goal in CORD
