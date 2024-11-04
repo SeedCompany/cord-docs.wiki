@@ -81,12 +81,10 @@
 * I Timothy 3 & 4
 * Jeremiah 33:1-13
 * Isaiah 1:10-20
+* Isaiah 60:1-7,8-22
 * Gen 2:8-25
 * 2 Samuel 7:18-29
 
 ## Examples of references that do NOT work
-
-* Psalms 67:1-7,68:2-3. (across non-contiguous verses)
-* Isaiah 60:1-7,8-22 (Does not get recognized as part of the same chapter, resulting in "Isaiah (22/1292)")
 * Jeremiah 33:1 (team will also work on audio versions for the book of Jeremiah) (scripture references with additional comments/notes)
 
