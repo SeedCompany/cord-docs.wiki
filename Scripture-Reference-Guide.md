@@ -3,6 +3,7 @@
 * '1', 'I', 'First'
 * '2', 'II', 'Second'
 * '3', 'III', 'Third'
+* '1st', '2nd', '3rd'
 
 ## Book Name Formats:
 
