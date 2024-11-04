@@ -87,5 +87,5 @@
 * 2 Samuel 7:18-29
 
 ## Examples of references that do NOT work
-* Jeremiah 33:1 (team will also work on audio versions for the book of Jeremiah) (scripture references with additional comments/notes)
+* Jeremiah 33:1, team will also work on audio versions for the book of Jeremiah (scripture references with additional comments/notes)
 
