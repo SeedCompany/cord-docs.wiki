@@ -7,7 +7,7 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 # <img width="33" alt="Error" src="https://github.com/user-attachments/assets/d519920d-1ec5-4702-af1e-f17b7a815421"> Errors
 
 
-## Mismatch between the planned scripture in "My Notes" column and the number of verses to translate
+## 1. Mismatch between the planned scripture in "My Notes" column and the number of verses to translate
 
 <img width="766" alt="Mismatch MyNotes" src="https://github.com/user-attachments/assets/55a81fdc-9744-47f1-8804-2b30fd2382a4">
 
@@ -21,7 +21,7 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 **How to Fix:** Please verify that the number of "Lifetime Verses to Translate" corresponds with the total number of verses in the scripture range noted in the "My Notes" column. After making any necessary corrections, update and save your document, then re-upload it to the Planning Spreadsheet card in Cord.
 
 
-## Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
+## 2. Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
 <img width="666" alt="Mismatch Verses to translate" src="https://github.com/user-attachments/assets/4d72975e-6340-4bcc-9e77-05c67bd8d3fc">
 
 **Description:** The total number of verses in the scripture range listed in the "Books" or "Scripture Reference" column does not match the total verse count shown in the "Number of Verses to Translate" column. Cord Field is unable to process and upload goals when there are discrepancies in the verse counts.
@@ -32,7 +32,7 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 
 **How to Fix**: Please make sure that the total number of "Lifetime Verses to Translate" corresponds with the number of verses specified in the “Verses in Book” column. After making the necessary corrections, update and save your document, and then re-upload it to the Planning Spreadsheet card in Cord.
 
-## Step Header Label is Non Standard  
+## 3. Step Header Label is Non Standard  
 <img width="317" alt="Step headers are non standard" src="https://github.com/user-attachments/assets/b5b1dedf-1495-4285-8c1b-d74059b57683">
 
 
@@ -62,7 +62,7 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 
 For more information on Approaches and Methodologies, visit the [Approaches & Methodologies](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) page.
 
-## The verses to translate exceeds total verses in book
+## 4. The verses to translate exceeds total verses in book
 
 ![Verses to Translate Exceed](https://github.com/user-attachments/assets/464238a5-6ef2-41c5-ba25-a176a64a8dab)
 
@@ -76,7 +76,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 **How to Fix**: Please ensure that the number of "Lifetime Verses to Translate" is less than or equal to the number of verses listed in the "Verses in Book" column. After making the necessary corrections, update and save your document, then re-upload it to the Planning Spreadsheet card.
 
 
-## Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
+## 5. Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
 
 ![After Fiscal Year](https://github.com/user-attachments/assets/be834183-8f33-4c9d-88cf-712905a2d35f)
 
@@ -91,7 +91,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 **How to Fix:** In the Planning tab of your PnP, please review the goals and ensure they are scheduled for completion within the project's fiscal years. After making any necessary updates, be sure to save the changes. In Cord Field, manually delete any affected goals. Once you have completed these steps, re-upload the revised PnP to the Planning Spreadsheet card.
 
-## Step(s) of goal(s) are marked complete **after** this project's date range
+## 6. Step(s) of goal(s) are marked complete **after** this project's date range
 ![After date range](https://github.com/user-attachments/assets/89546cc4-c4ab-4c1a-ae60-7c8a1b928bd9)
 
 **Description:** If any of your goals are incorrectly marked in the Progress tab to be completed after the specified date range of the project, Cord will display an error message. As a result, Cord will not extract progress for the goals that are labeled as "Completed" beyond the designated date range.
@@ -104,7 +104,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 **How to Fix:** In the Progress tab of your PnP, please review the goals and ensure they are marked to be completed within the project's date range. After making any necessary updates, save your document and re-upload it to the Quarterly Reports card in Cord.
 
-## Unable to distinguish goal row to goal in CORD
+## 7. Unable to distinguish goal row to goal in CORD
 ![Unable to distinguish Goal row](https://github.com/user-attachments/assets/00d1f63b-b721-461a-9c02-13704fe0d036)
 
 
@@ -119,7 +119,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 **How to Fix:** In Cord Field, manually delete any existing unspecified goals (e.g., Genesis 25/1533) from the user interface. After that, update the Planning tab of your PnP by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
 
-## Missing Summary Percents
+## 8. Missing Summary Percents
 
 ![Missing Summary Percents](https://github.com/user-attachments/assets/2eab5777-0b35-4ddf-a228-486890e0df67)
 
