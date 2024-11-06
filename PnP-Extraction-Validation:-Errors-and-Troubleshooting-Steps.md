@@ -73,7 +73,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 ![Screenshot 2024-10-31 at 5 30 55 PM](https://github.com/user-attachments/assets/3988e07f-aa03-407d-99b2-b0ee601746b9)
 
 
-**How to Fix**: Please ensure that the number of "Lifetime Verses to Translate" matches the number of verses listed in the "Verses in Book" column. After making the necessary corrections, update and save your document, then re-upload it to the Planning Spreadsheet card.
+**How to Fix**: Please ensure that the number of "Lifetime Verses to Translate" is less than or equal to the number of verses listed in the "Verses in Book" column. After making the necessary corrections, update and save your document, then re-upload it to the Planning Spreadsheet card.
 
 
 ## Step(s) of goal(s) are planned to be complete **after** this project's fiscal years
