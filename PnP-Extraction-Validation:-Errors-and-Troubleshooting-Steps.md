@@ -123,11 +123,15 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 <img width="245" alt="Mismatched Reporting Quarter" src="https://github.com/user-attachments/assets/2a338586-0b1d-4880-ac80-6f260b93e142">
 
-**Description:** If  PnP is missing progress summary percentages, Cord Field will flag it. Missing summary percentages lead to inaccurate progress data reporting for Seed Company projects.
+
+**Description:** If you upload a PnP to Cord Field for a specific quarter but select a previous quarter in the Reporting Quarter selector on your PnP, Cord will flag this as an error. Failing to select the correct Reporting Quarter on your PnP may result in inaccurate cumulative progress data in Cord.
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
-![Planning Tab Missing Percents](https://github.com/user-attachments/assets/a68ff486-dc2d-48ae-a32d-df7fc45c78c3)
+<img width="397" alt="Screenshot 2024-11-11 at 13 53 12" src="https://github.com/user-attachments/assets/72a040c3-195b-4b79-88c9-0dfa6798a0f7">
+<img width="1005" alt="Screenshot 2024-11-11 at 13 47 05" src="https://github.com/user-attachments/assets/d0d82b9a-c7d3-4c9e-90db-d71dee220f21">
+<img width="1231" alt="Screenshot 2024-11-11 at 12 21 46" src="https://github.com/user-attachments/assets/e54adf8d-0fc5-4160-b492-46a0ee817746">
+
 
 **How to Fix:** In the Progress tab, make sure you select the correct reporting quarter. Verify that the appropriate progress information is recorded in the Progress Table section for each goal. Additionally, confirm that your PnP displays the percentages for the quarter in the “Cumulative” section. If you have selected the correct reporting quarter and your file contains progress data, missing summary percentages may suggest that your PnP file is corrupted. In this case, download the latest file from the [Field Operations Library](https://seedcompany.sharepoint.com/sites/FieldLibrary/SitePages/Field-Operations-Library.aspx). Transfer all the information from the corrupted document to the new file, and then re-upload the updated PnP to the appropriate cards.
 
