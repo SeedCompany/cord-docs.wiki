@@ -128,8 +128,8 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
-<img width="397" alt="Screenshot 2024-11-11 at 13 53 12" src="https://github.com/user-attachments/assets/72a040c3-195b-4b79-88c9-0dfa6798a0f7">
-<img width="709" alt="Screenshot 2024-11-11 at 15 24 51" src="https://github.com/user-attachments/assets/62078e4a-e69f-48c6-9c05-c75208883926">
+<img width="397" alt="Screenshot 2024-11-11 at 13 53 12" src="https://github.com/user-attachments/assets/72a040c3-195b-4b79-88c9-0dfa6798a0f7"> <img width="709" alt="Screenshot 2024-11-11 at 15 24 51" src="https://github.com/user-attachments/assets/62078e4a-e69f-48c6-9c05-c75208883926">
+
 <br><br>
 <img width="807" alt="Screenshot 2024-11-11 at 15 25 20" src="https://github.com/user-attachments/assets/97c1dddf-7713-4a55-b95c-06ba984d73ea">
 <img width="1005" alt="Screenshot 2024-11-11 at 13 47 05" src="https://github.com/user-attachments/assets/d0d82b9a-c7d3-4c9e-90db-d71dee220f21">
