@@ -119,11 +119,11 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 **How to Fix:** In Cord Field, manually delete any existing unspecified goals (e.g., Genesis 25/1533) from the user interface. After that, update the Planning tab of your PnP by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
 
-## 8. Mismatch Reporting Quarter
+## 8. Mismatched Reporting Quarter
 
-![Missing Summary Percents](https://github.com/user-attachments/assets/2eab5777-0b35-4ddf-a228-486890e0df67)
+<img width="245" alt="Mismatched Reporting Quarter" src="https://github.com/user-attachments/assets/2a338586-0b1d-4880-ac80-6f260b93e142">
 
-**Description:** If your PnP is missing progress summary percentages, Cord Field will flag it. Missing summary percentages lead to inaccurate progress data reporting for Seed Company projects.
+**Description:** If  PnP is missing progress summary percentages, Cord Field will flag it. Missing summary percentages lead to inaccurate progress data reporting for Seed Company projects.
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
