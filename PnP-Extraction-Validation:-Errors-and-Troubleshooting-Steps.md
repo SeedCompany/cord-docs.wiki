@@ -124,7 +124,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="245" alt="Mismatched Reporting Quarter" src="https://github.com/user-attachments/assets/2a338586-0b1d-4880-ac80-6f260b93e142">
 
 
-**Description:** If you upload a PnP to Cord Field for a specific quarter but select a previous quarter in the Reporting Quarter selector on the PnP's progress tab, Cord will flag this as an error. This will result in the incorrect extraction of cumulative progress in Cord.
+**Description:** The quarter being reported in Cord Field (1st and 2nd screenshots) does not match the Reporting Period selected on the PnP (3rd screenshot). As a result, the summary percentages for the period will not upload to Cord.
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
