@@ -124,7 +124,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="245" alt="Mismatched Reporting Quarter" src="https://github.com/user-attachments/assets/2a338586-0b1d-4880-ac80-6f260b93e142">
 
 
-**Description:** If you upload a PnP to Cord Field for a specific quarter but select a previous quarter in the Reporting Quarter selector on your PnP, Cord will flag this as an error. Failing to select the correct Reporting Quarter on your PnP may result in inaccurate cumulative progress data in Cord.
+**Description:** If you upload a PnP to Cord Field for a particular quarter but select a previous quarter in the Reporting Quarter selector on your PnP, Cord will flag this as an error. Failing to select the correct Reporting Quarter on your PnP may result in inaccurate cumulative progress data in Cord.
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
@@ -133,8 +133,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="1231" alt="Screenshot 2024-11-11 at 12 21 46" src="https://github.com/user-attachments/assets/e54adf8d-0fc5-4160-b492-46a0ee817746">
 
 
-**How to Fix:** In the Progress tab, make sure you select the correct reporting quarter. Verify that the appropriate progress information is recorded in the Progress Table section for each goal. Additionally, confirm that your PnP displays the percentages for the quarter in the “Cumulative” section. If you have selected the correct reporting quarter and your file contains progress data, missing summary percentages may suggest that your PnP file is corrupted. In this case, download the latest file from the [Field Operations Library](https://seedcompany.sharepoint.com/sites/FieldLibrary/SitePages/Field-Operations-Library.aspx). Transfer all the information from the corrupted document to the new file, and then re-upload the updated PnP to the appropriate cards.
-
+**How to Fix:** In the Progress tab of your PnP, make sure to select the correct reporting quarter. In Cord Field, ensure that you are uploading your Progress Report to the appropriate quarter. The Reporting Quarter in your PnP must be the same as or later than the quarter you are reporting on. For example, if you are uploading a Progress Report for Q2 of 2024 in Cord, you should select the Reporting Quarter for Q2 of 2024 or a later quarter in your PnP.
 
 
 
