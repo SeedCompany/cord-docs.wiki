@@ -124,16 +124,16 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="245" alt="Mismatched Reporting Quarter" src="https://github.com/user-attachments/assets/2a338586-0b1d-4880-ac80-6f260b93e142">
 
 
-**Description:** The quarter being reported in Cord Field (1st and 2nd screenshots) does not match the Reporting Quarter selected on the PnP (3rd screenshot). As a result, the summary percentages for the period will not upload to Cord.
+**Description:** The quarter being reported in Cord Field (1st and 2nd screenshots) does not match the Reporting Quarter selected on the PnP (3rd screenshot). As a result, the summary percentages (Quarterly, Yearly, and Cummulative) will not be uploaded to Cord.
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
 <img width="397" alt="Screenshot 2024-11-11 at 13 53 12" src="https://github.com/user-attachments/assets/72a040c3-195b-4b79-88c9-0dfa6798a0f7">
 <img width="1005" alt="Screenshot 2024-11-11 at 13 47 05" src="https://github.com/user-attachments/assets/d0d82b9a-c7d3-4c9e-90db-d71dee220f21">
-<img width="1231" alt="Screenshot 2024-11-11 at 12 21 46" src="https://github.com/user-attachments/assets/e54adf8d-0fc5-4160-b492-46a0ee817746">
+<img width="1231" alt="Screenshot 2024-11-11 at 12 21 46" src="https://github.com/user-attachments/assets/bc825ae5-ef50-44bf-a089-ace308a86297">
 
 
-**How to Fix:** In the Progress tab of your PnP, make sure to select the correct Reporting Quarter. In Cord Field, ensure that you are uploading your Progress Report to the appropriate quarter. The Reporting Quarter in your PnP must be the same as or later than the quarter you are reporting on. For example, if you are uploading a Progress Report for Q2 of 2024 in Cord, you should select the Reporting Quarter for Q2 of 2024 or a later quarter in your PnP.
+**How to Fix:** In the Progress tab of your PnP, make sure to select the correct Reporting Quarter (see 3rd screenshot above). In Cord Field, ensure that you are uploading your Progress Report to the appropriate quarter. The Reporting Quarter in your PnP must be the same as or later than the quarter you are reporting on. For example, if you are uploading a Progress Report for Q2 of 2024 in Cord, you should select the Reporting Quarter for Q2 of 2024 or a later quarter in your PnP.
 
 
 
