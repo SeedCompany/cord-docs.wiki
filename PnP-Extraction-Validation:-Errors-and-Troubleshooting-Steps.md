@@ -133,7 +133,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="1231" alt="Screenshot 2024-11-11 at 12 21 46" src="https://github.com/user-attachments/assets/bc825ae5-ef50-44bf-a089-ace308a86297">
 
 
-**How to Fix:** In the Progress tab of your PnP, make sure to select the correct Reporting Quarter (see 3rd screenshot above). In Cord Field, ensure that you are uploading your Progress Report to the appropriate quarter. The Reporting Quarter in your PnP must be the same as or later than the quarter you are reporting on. For example, if you are uploading a Progress Report for Q2 of 2024 in Cord, you should select the Reporting Quarter for Q2 of 2024 or a later quarter in your PnP.
+**How to Fix:** In the Progress tab of your PnP, make sure to select the correct Reporting Quarter and Year (see 3rd screenshot above). In Cord Field, ensure that you are uploading your Progress Report to the appropriate quarter (see 1st screenshot above). The Reporting Quarter and Year in your PnP must be the same as or later than the quarter you are reporting on. For example, if you are uploading a Progress Report for Q2 of 2024 in Cord, you should select the Reporting Quarter for Q2 of 2024 or a later quarter in your PnP.
 
 
 
