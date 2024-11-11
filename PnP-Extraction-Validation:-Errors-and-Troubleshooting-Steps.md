@@ -124,7 +124,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="245" alt="Mismatched Reporting Quarter" src="https://github.com/user-attachments/assets/2a338586-0b1d-4880-ac80-6f260b93e142">
 
 
-**Description:** The quarter being reported in Cord Field (1st and 2nd screenshots) does not match the Reporting Period selected on the PnP (3rd screenshot). As a result, the summary percentages for the period will not upload to Cord.
+**Description:** The quarter being reported in Cord Field (1st and 2nd screenshots) does not match the Reporting Quarter selected on the PnP (3rd screenshot). As a result, the summary percentages for the period will not upload to Cord.
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
