@@ -71,12 +71,13 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ![Verses to Translate Exceed](https://github.com/user-attachments/assets/464238a5-6ef2-41c5-ba25-a176a64a8dab)
 
-**Description:** The total verse count in the "verses to translate" column exceeds the total verse count found in the "Books" column. AS a result, Cord Field will not process and upload the goals with mismatching verse counts.
+**Description:** The total verse count in the "verses to translate" column exceeds the total verse count found in the "Books" column. 
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 ![Screenshot 2024-10-31 at 5 30 55 PM](https://github.com/user-attachments/assets/3988e07f-aa03-407d-99b2-b0ee601746b9)
 
+**Why fix It:** Cord Field will not process or upload goals that have mismatched verse counts. Consequently, accurate progress data for the language will not be reflected in Cord Field or in downstream reports, including investor reports, velocity tracking reports, and other DOMO cards.
 
 **How to Fix**: Please ensure that the number of "Lifetime Verses to Translate" is less than or equal to the number of verses listed in the "Verses in Book" column. After making the necessary corrections, update and save your document, then re-upload it to the Planning Spreadsheet card.
 
@@ -85,7 +86,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ![After Fiscal Year](https://github.com/user-attachments/assets/be834183-8f33-4c9d-88cf-712905a2d35f)
 
-**Description:** If one or more of your goals are scheduled to be completed after the project's fiscal year, Cord will flag this with an error message. If a goal is incorrectly planned for completion after the fiscal year, Cord will not extract the "Completed" step. This will, in turn, affect the extraction of progress data.
+**Description:** One or more of your goals are scheduled to be completed after the project's fiscal year. 
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
@@ -94,18 +95,21 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 ![Screenshot 2024-11-01 at 09 20 20](https://github.com/user-attachments/assets/01a8b3cd-d51b-4c62-a521-3beabff507c3)
 *Notice that the "Justin Stanford Check" step was not extracted because it is not a standard step header.
 
+**Why fix It:** If a goal is incorrectly scheduled for completion after the fiscal year, Cord will not extract the "Completed" step. This will impact the extraction of progress data for the language, which in turn will affect all related downstream reports.
+
 **How to Fix:** In the Planning tab of your PnP, please review the goals and ensure they are scheduled for completion within the project's fiscal years. After making any necessary updates, be sure to save the changes. In Cord Field, manually delete any affected goals. Once you have completed these steps, re-upload the revised PnP to the Planning Spreadsheet card.
 
 ## 6. Step(s) of goal(s) are marked complete **after** this project's date range
 ![After date range](https://github.com/user-attachments/assets/89546cc4-c4ab-4c1a-ae60-7c8a1b928bd9)
 
-**Description:** If any of your goals are incorrectly marked in the Progress tab to be completed after the specified date range of the project, Cord will display an error message. As a result, Cord will not extract progress for the goals that are labeled as "Completed" beyond the designated date range.
+**Description:** One or more goals are incorrectly marked in the Progress tab to be completed after the specified date range of the project. 
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
 <img width="594" alt="Date Range 1" src="https://github.com/user-attachments/assets/46ce45ee-433b-45ba-abe6-5f04500b8296">
 <img width="753" alt="Date Range 2" src="https://github.com/user-attachments/assets/b6eaf436-5fbd-4c05-a0b1-13cf94df543e">
 
+**Why fix It:** As a result, Cord will not extract progress for the goals that are labeled as "Completed" beyond the designated date range. This will impact the extraction of progress data for the language, which in turn will affect all related downstream reports.
 
 **How to Fix:** In the Progress tab of your PnP, please review the goals and ensure they are marked to be completed within the project's date range. After making any necessary updates, save your document and re-upload it to the Quarterly Reports card in Cord.
 
@@ -113,7 +117,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 ![Unable to distinguish Goal row](https://github.com/user-attachments/assets/00d1f63b-b721-461a-9c02-13704fe0d036)
 
 
-**Description:** This issue can occur in the rare situation where you have multiple goals on the planning tab that refer to the same book and have the same number of lifetime verses to translate, yet no scripture references are provided to distinguish them. While CordField may be able to extract the goals initially, the real challenge arises when the system attempts to match additional goals that have the same book and verse count if a Change to Plan occurs. Because the system is not able to match these additional "unspecified" scripture references, the system may drop a goal inadvertently thinking its a duplicate. Without correction the goal may not be uploaded and progress information will not be captured. 
+**Description:** Two or more goals on the planning tab refer to the same book and have the same number of lifetime verses to translate, but no scripture references are provided to distinguish them. 
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
@@ -121,6 +125,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 ![Screenshot 2024-11-01 at 10 45 05](https://github.com/user-attachments/assets/d64271a2-8baa-41f4-a381-3c788e1772db)
 
+**Why fix It:** While Cord Field may extract initial goals, it faces challenges when trying to match additional goals with the same book and verse count after a Change to Plan, for example. If it cannot match these "unspecified" scripture references, it may incorrectly drop a goal as a duplicate, leading to unuploaded goals and missing progress information. Consequently, translation progress for this language will not appear in CordField or downstream reports, like investor, velocity tracking reports, or other DOMO cards.
 
 **How to Fix:** In Cord Field, manually delete any existing unspecified goals (e.g., Genesis 25/1533) from the user interface. After that, update the Planning tab of your PnP by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
 
@@ -129,16 +134,18 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="245" alt="Mismatched Reporting Quarter" src="https://github.com/user-attachments/assets/2a338586-0b1d-4880-ac80-6f260b93e142">
 
 
-**Description:** The quarter reported in Cord Field (1st screenshot) does not match the Reporting Quarter selected on the PnP (2nd screenshot). As a result, the summary percentages for Quarterly, Yearly, and Cumulative progress will not be shown on your PnP (3rd screenshot), which then results in the percentages not being uploaded to Cord (4th screenshot).
+**Description:** The quarter reported in Cord Field (1st screenshot) does not match the Reporting Quarter selected on the PnP (2nd screenshot). 
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
 <img width="397" alt="Screenshot 2024-11-11 at 13 53 12" src="https://github.com/user-attachments/assets/72a040c3-195b-4b79-88c9-0dfa6798a0f7"> 
 <img width="709" alt="Screenshot 2024-11-11 at 15 24 51" src="https://github.com/user-attachments/assets/62078e4a-e69f-48c6-9c05-c75208883926">
 <br><br>
-<img width="807" alt="Screenshot 2024-11-11 at 15 25 20" src="https://github.com/user-attachments/assets/97c1dddf-7713-4a55-b95c-06ba984d73ea">
 <img width="1005" alt="Screenshot 2024-11-11 at 13 47 05" src="https://github.com/user-attachments/assets/d0d82b9a-c7d3-4c9e-90db-d71dee220f21">
+<img width="807" alt="Screenshot 2024-11-11 at 15 25 20" src="https://github.com/user-attachments/assets/97c1dddf-7713-4a55-b95c-06ba984d73ea">
 <br><br>
+
+**Why fix It:** If the Reporting Quarter selected on your PNP does not match the quarter reported in Cord, the summary percentages will not upload to Cord (3rd screenshot) as they will not show on your PnP for Quarterly, Yearly, and Cumulative progress (4th screenshot).
 
 **How to Fix:** In the Progress tab of your PnP, make sure to select the correct Reporting Quarter and Year. In Cord Field, ensure that you are uploading your Progress Report to the appropriate quarter. The Reporting Quarter and Year in your PnP must be the same as or later than the quarter you are reporting on. For example, if you are uploading a Progress Report for Q2 of 2024 in Cord, you should select the Reporting Quarter for Q2 of 2024 or a later quarter in your PnP.
 
