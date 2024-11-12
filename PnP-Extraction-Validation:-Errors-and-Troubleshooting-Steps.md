@@ -25,11 +25,13 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 ## 2. Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
 <img width="666" alt="Mismatch Verses to translate" src="https://github.com/user-attachments/assets/4d72975e-6340-4bcc-9e77-05c67bd8d3fc">
 
-**Description:** The total number of verses in the scripture range listed in the "Books" or "Scripture Reference" column does not match the total verse count shown in the "Number of Verses to Translate" column. Cord Field is unable to process and upload goals when there are discrepancies in the verse counts.
+**Description:** The total number of verses in the scripture range listed in the "Books" or "Scripture Reference" column does not match the total verse count shown in the "Number of Verses to Translate" column. 
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 ![Screenshot 2024-10-31 at 4 12 16 PM](https://github.com/user-attachments/assets/391b06ef-becc-4415-ad99-be2fc771ef7c)
+
+**Why fix It:** Cord Field cannot process and upload goals when there are discrepancies in verse counts. As a result, accurate progress data for the language will not be reflected in Cord Field or in downstream reports, such as investor reports, velocity tracking reports, or other DOMO cards.
 
 **How to Fix**: Please make sure that the total number of "Lifetime Verses to Translate" corresponds with the number of verses specified in the “Verses in Book” column. After making the necessary corrections, update and save your document, and then re-upload it to the Planning Spreadsheet card in Cord.
 
@@ -37,12 +39,14 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 <img width="317" alt="Step headers are non standard" src="https://github.com/user-attachments/assets/b5b1dedf-1495-4285-8c1b-d74059b57683">
 
 
-**Description:** Changes to the step headers may lead to failures in data extraction for goals and their progress. If these changes are not addressed, Cord Field may not extract your goals when you upload them to the Planning Spreadsheet card, and it may also fail to record the progress of those goals when you upload your PnP to the Quarterly Reports card.
+**Description:** The step headers of the PnP were changed to labels that are not accepted by Cord Field. 
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 <img width="787" alt="Step Header example" src="https://github.com/user-attachments/assets/cb37c852-3392-4ac1-b21e-b99ef6fd914c">
 <br><br> 
+
+**Why fix It:** Changing the step headers can prevent your goals from being properly extracted when you upload them to the Planning Spreadsheet card. Additionally, it may hinder the tracking of progress for these goals when you upload your PnP to the Quarterly Reports card. Consequently, this can impact downstream reports, such as those for investors, tracking velocity, or other DOMO cards.
 
 **How to Fix:** Please review and correct the step headers in the planning tab to align with the approved labels for the desired approach below. After making the necessary corrections, save the document and re-upload it to the Planning Spreadsheet and Quarterly Reports cards. 
 
