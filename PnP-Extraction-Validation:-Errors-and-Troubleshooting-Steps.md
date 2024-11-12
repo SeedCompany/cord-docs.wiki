@@ -134,7 +134,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="245" alt="Mismatched Reporting Quarter" src="https://github.com/user-attachments/assets/2a338586-0b1d-4880-ac80-6f260b93e142">
 
 
-**Description:** The quarter reported in Cord Field (1st screenshot) does not match the Reporting Quarter selected on the PnP (2nd screenshot). 
+**Description:** The quarter reported in Cord Field (1st screenshot below) does not match the Reporting Quarter selected on the PnP (2nd screenshot below). 
 
 **Where:** Progress tab (PnP) | Quarterly Reports card (Cord)
 
@@ -145,7 +145,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 <img width="807" alt="Screenshot 2024-11-11 at 15 25 20" src="https://github.com/user-attachments/assets/97c1dddf-7713-4a55-b95c-06ba984d73ea">
 <br><br>
 
-**Why fix It:** If the Reporting Quarter selected on your PNP does not match the quarter reported in Cord, the summary percentages will not upload to Cord (3rd screenshot) as they will not show on your PnP for Quarterly, Yearly, and Cumulative progress (4th screenshot).
+**Why fix It:** If the Reporting Quarter selected on your PNP does not match the quarter reported in Cord, the summary percentages will not upload to Cord (3rd screenshot above) as they will not show on your PnP for Quarterly, Yearly, and Cumulative progress (4th screenshot above).
 
 **How to Fix:** In the Progress tab of your PnP, make sure to select the correct Reporting Quarter and Year. In Cord Field, ensure that you are uploading your Progress Report to the appropriate quarter. The Reporting Quarter and Year in your PnP must be the same as or later than the quarter you are reporting on. For example, if you are uploading a Progress Report for Q2 of 2024 in Cord, you should select the Reporting Quarter for Q2 of 2024 or a later quarter in your PnP.
 
