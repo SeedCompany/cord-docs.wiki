@@ -11,12 +11,13 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 
 <img width="766" alt="Mismatch MyNotes" src="https://github.com/user-attachments/assets/55a81fdc-9744-47f1-8804-2b30fd2382a4">
 
-**Description:** The total verse count in the scripture range listed in the "My Notes" column does not match the total verse count in the "Lifetime Verses to Translate" column. As a result, Cord Field cannot process and upload goals when there is a discrepancy in the verse counts.
+**Description:** The total verse count in the scripture range listed in the "My Notes" column does not match the total verse count in the "Lifetime Verses to Translate" column. 
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 ![Matthew 1 verse count (1)](https://github.com/user-attachments/assets/a2960cb4-6261-4eeb-970e-f3b5c8f443ab)
 
+**Why fix It:** Cord Field is unable to process and upload goals if there is a discrepancy in verse counts. Consequently, accurate progress data for language engagement will not be reflected in Cord Field or in downstream reports, such as investor reports, velocity tracking reports, or other DOMO cards.
 
 **How to Fix:** Please verify that the number of "Lifetime Verses to Translate" corresponds with the total number of verses in the scripture range noted in the "My Notes" column. After making any necessary corrections, update and save your document, then re-upload it to the Planning Spreadsheet card in Cord.
 
