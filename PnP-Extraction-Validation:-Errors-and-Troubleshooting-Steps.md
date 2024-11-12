@@ -17,7 +17,7 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 
 ![Matthew 1 verse count (1)](https://github.com/user-attachments/assets/a2960cb4-6261-4eeb-970e-f3b5c8f443ab)
 
-**Why fix It:** Cord Field is unable to process and upload goals if there is a discrepancy in verse counts. Consequently, accurate progress data for language engagement will not be reflected in Cord Field or in downstream reports, such as investor reports, velocity tracking reports, or other DOMO cards.
+**Why fix It:** Cord Field is unable to process and upload goals if there is a discrepancy in verse counts. Consequently, accurate progress data for the language will not be reflected in Cord Field or in downstream reports, such as investor reports, velocity tracking reports, or other DOMO cards.
 
 **How to Fix:** Please verify that the number of "Lifetime Verses to Translate" corresponds with the total number of verses in the scripture range noted in the "My Notes" column. After making any necessary corrections, update and save your document, then re-upload it to the Planning Spreadsheet card in Cord.
 
