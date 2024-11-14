@@ -3,7 +3,7 @@ This page is a guide to different types of production support issues. It is orga
 # 1. System
 ## 1.1 DOMO Issues
 ## 1.2 Authorization | Permission Issues
-* User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
+### User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
   * First, verify that the user's role(s) should have the requested permission. For Permissions at the Project and Engagement levels, the agent can check the workflow UI in Cord Field (https://cordfield.com/projects/workflow).
     * For global permissions, ask a developer for an updated version of the permissions file from the API policies.
   * Consider the difference between project-specific and global permissions.
@@ -15,9 +15,8 @@ This page is a guide to different types of production support issues. It is orga
   * In the past, it was acceptable to have percentages that exceeded 100%, but Field has since revised this policy.
   * The Project Manager needs to update the Planning tab to match/reflect completed stories, then re-upload the Planning PnP and the Progress PnP.
 ## 1.5 UI Issues
-
 ## 1.6 Other
-1.6.1 Posts section:
+* **Posts section:**
   * The Cord Field UI features a posts section for team members to share project-related updates. Currently, users can choose from the following categories of posts in Cord:
     * Note
     * Prayer
