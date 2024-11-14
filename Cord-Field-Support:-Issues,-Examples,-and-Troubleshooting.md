@@ -138,9 +138,9 @@ This page is a guide to different types of production support issues. It is orga
 ### Language Names in Cord:
   * The strict Seed Company rule is that any language with a sensitivity level of medium or high must have and use a SC name (pseudonym) that is different from the actual/official language name. 
 ### Removing a language:
-    * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
-      * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
-    * If the Project is "Active", "Suspended", etc. (not In Development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
+  * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
+    * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
+  * If the Project is "Active", "Suspended", etc. (not In Development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
       * We want to keep the history that they were included in the project originally.
 ### User unable to change/update the status of a Language Engagement (e.g., from "In Development" to "Discussing Change to Plan"):
   * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active."
