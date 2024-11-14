@@ -21,6 +21,7 @@ This page is a guide to different types of production support issues. It is orga
     * Note
     * Prayer
     * Story
+
 ![Posts 1](https://github.com/user-attachments/assets/f393e36f-2733-48b5-a300-06615ef8f97b)
 
   * Users must also choose the "shareability" level of the post from the dropdown menu, which includes the following options:
@@ -28,6 +29,7 @@ This page is a guide to different types of production support issues. It is orga
     * External
     * Internal
     * Team Members
+
 ![Posts 2](https://github.com/user-attachments/assets/590db225-7dc4-4acb-bf5c-61ed3ccb5401)
 
 * Upload Files button:
