@@ -4,7 +4,7 @@ This page is a guide to different types of production support issues. It is orga
 ## 1.1 DOMO Issues
 ## 1.2 Authorization | Permission Issues
 ### User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
-  * First, verify that the user's role(s) should have the requested permission. For Permissions at the Project and Engagement levels, the agent can check the workflow UI in Cord Field (https://cordfield.com/projects/workflow).
+  * First, verify that the user's role(s) should have the requested permission. For Permissions at the Project and Engagement levels, the agent can check the [Workflow UI](https://cordfield.com/projects/workflow) in Cord Field.
     * For global permissions, ask a developer for an updated version of the permissions file from the API policies.
   * Consider the difference between project-specific and global permissions.
   * If there is still uncertainty, contact the Product Manager for further clarification.
