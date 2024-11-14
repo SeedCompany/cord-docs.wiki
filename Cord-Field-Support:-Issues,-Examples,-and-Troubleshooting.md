@@ -67,14 +67,14 @@ This page is a guide to different types of production support issues. It is orga
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
     * If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should contact Harold Good, the spreadsheet owner.
     * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
-### Progress detail is not updating when I upload the PnP progress report for the quarter:
+### Progress detail is not updating when the user uploads the progress report for the quarter:
   * Check to ensure step headers are correct in planning and progress sheets.
   * Make sure the PnP project date range in the Excel file matches the actual project beginning and end dates.
   * Make sure the Reporting Quarter selected in the PnP progress sheet matches the Quarter you are uploading the file for.
     * The "Percent Finished & Cumulative sections" will only update if the reporting quarter is correct, as CF reads them to obtain progress updates.
   * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
-### Scripture Goal showing up as unidentifiable (e.g., Isa 34/1292 vs Isa 10:1-34):
-  * Check the PnP planning sheet to verify that a valid scripture reference was entered in the notes column.
+### Scripture Goal showing up as unspecified (e.g., Isa 34/1292 vs Isa 10:1-34):
+  * Check the PnP planning sheet to verify that a valid scripture reference was entered in the "My notes" column.
   * If not, the user must delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet.
 ### Empty Goals and/or Progress or Step(s) not planned for a particular Goal/Book:
   * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
