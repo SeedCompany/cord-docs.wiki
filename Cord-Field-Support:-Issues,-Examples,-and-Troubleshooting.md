@@ -16,6 +16,20 @@ This page is a guide to different types of production support issues. It is orga
   * The Project Manager needs to update the Planning tab to match/reflect completed stories, then re-upload the Planning PnP and the Progress PnP.
 ## 1.5 UI Issues
 ## 1.6 Other
+* Posts section:
+  * The Cord Field UI features a posts section for team members to share project-related updates. Currently, users can choose from the following categories of posts in Cord:
+    * Note
+    * Prayer
+    * Story
+![Posts 1](https://github.com/user-attachments/assets/f393e36f-2733-48b5-a300-06615ef8f97b)
+
+  * Users must also choose the "shareability" level of the post from the dropdown menu, which includes the following options:
+    * Ask to Share Externally
+    * External
+    * Internal
+    * Team Members
+![Posts 2](https://github.com/user-attachments/assets/590db225-7dc4-4acb-bf5c-61ed3ccb5401)
+
 * Upload Files button:
   * The "Upload Files" button on the project's main page allows users to upload files to the Files card. From there, they can drag and drop the files to any folder within the card.
 * "Please check engagement statuses" error message: 
