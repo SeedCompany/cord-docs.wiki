@@ -33,6 +33,9 @@ This page is a guide to different types of production support issues. It is orga
 ![Posts 2](https://github.com/user-attachments/assets/590db225-7dc4-4acb-bf5c-61ed3ccb5401)
 
 * Upload Files button:
+
+<img width="173" alt="Upload Files" src="https://github.com/user-attachments/assets/843a77e0-cd06-44b7-851c-31c73a85ac47">
+
   * The "Upload Files" button on the project's main page allows users to upload files to the Files card. From there, they can drag and drop the files to any folder within the card.
 * "Please check engagement statuses" error message: 
 
