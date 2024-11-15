@@ -36,7 +36,7 @@ This page is a guide to different types of production support issues. It is orga
     
 <img width="568" alt="Prayer Posts" src="https://github.com/user-attachments/assets/97b2ffec-c1f7-407f-9a5c-8ec11c404868">
 
-  * Although Cord Field does not send posts directly to other systems, there is a DOMO card that collects "External" and "Ask to Share Externally" prayer items from Cord. From that DOMO card, the prayer requests are sent to Zapier and Slack.
+  * Cord Field does not send posts directly to other systems; however, there is a DOMO card that gathers prayer items categorized as "External" and "Ask to Share Externally" from Cord. These prayer requests collected on the DOMO card are then sent to Zapier and Slack. 
     * For questions regarding these prayer requests, please contact jim_schmidt@tsco.org.
 
 ### Upload Files button:
