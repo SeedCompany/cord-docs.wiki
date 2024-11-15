@@ -31,6 +31,9 @@ This page is a guide to different types of production support issues. It is orga
     * Team Members
 
 ![Posts 2](https://github.com/user-attachments/assets/590db225-7dc4-4acb-bf5c-61ed3ccb5401)
+    
+    * Although Cord does not send posts directly to other systems, there is a DOMO card that collects "External" and "Ask to Share Externally" prayer items. From that DOMO card, Jim Schmidt sends the prayer requests to Zapier and Slack.
+      * For questions regarding these prayer requests, please contact jim_schmidt@tsco.org.
 
 ### Upload Files button:
 
