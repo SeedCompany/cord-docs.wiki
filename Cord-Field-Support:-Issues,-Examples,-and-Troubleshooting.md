@@ -1,7 +1,6 @@
 This page is a guide to different types of production support issues. It is organized by ticket category and subcategory and includes examples of relevant scenarios, along with troubleshooting steps if applicable. The goal is to regularly update this page with new issues as they arise so that knowledge for troubleshooting production support issues can be shared across groups. If the agent cannot find a satisfactory answer on this page, they may contact Cord Field's Product Manager [Sheri Jennings](https://seedcompany.slack.com/team/U041WQ7UWTS).
 
-<img width="1504" alt="Cord Projects Home" src="https://github.com/user-attachments/assets/6f4b41da-7919-4337-81de-f2d8d9d86172">
-
+![Cord Projects Home 2](https://github.com/user-attachments/assets/506815f7-11ec-4f79-90e3-7ea616dc2028)
 
 # 1. System
 ## 1.1 DOMO Issues
