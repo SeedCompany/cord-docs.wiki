@@ -147,6 +147,8 @@ This page is a guide to different types of production support issues. It is orga
 
   * Roger has created a page in DOMO called [Language Profile](https://seedcompany.domo.com/page/242157049) under the Field Operations page. On this page, users of Cord Field can use a Google form to request changes to existing languages in Cord or to suggest additions for languages that are not yet in the system. The [Language Profile](https://seedcompany.domo.com/page/242157049) page also includes a [Video Tutorial](https://seedcompany.sharepoint.com/:v:/s/FieldOpsServices/EfUA6ftqTO1Ankp96LCGOiwBt0HFAhf2OQqifH0M68teTg?e=7pV4Cg) for users who need help or more information on how to submit a request.
     * The process begins by selecting the desired language in the language profile. Next, click the “Change Cord Field Language” link in the top right corner of the page. This will open a Google Form for you to complete. In the form, select the option to “Change Information about an Existing Cord Field Language.” Once submitted, Roger will be notified of the language request, and you will receive automatic updates about the progress of your request. Additionally, this information will be archived for future reference if needed. 
+![Cord Language Request Form](https://github.com/user-attachments/assets/b5a07a56-a3e7-4b50-8d90-5655b8163c38)
+
 ### Language Names in Cord:
   * The strict Seed Company rule is that any language with a sensitivity level of medium or high must have and use a SC name (pseudonym) that is different from the actual/official language name. 
 ### Removing a language:
