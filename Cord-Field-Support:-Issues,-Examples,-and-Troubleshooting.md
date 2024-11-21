@@ -2,6 +2,8 @@ This page is a guide to different types of production support issues. It is orga
 
 <img width="1504" alt="Cord Projects Home" src="https://github.com/user-attachments/assets/6f4b41da-7919-4337-81de-f2d8d9d86172">
 
+<img width="1504" alt="Cord MyDashboard Home" src="https://github.com/user-attachments/assets/80414ef8-2bd3-4b36-bdd8-a0208417b3f1">
+
 # 1. System
 ## 1.1 DOMO Issues
 ## 1.2 Authorization | Permission Issues
