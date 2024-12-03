@@ -25,13 +25,16 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 ## 2. Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
 <img width="666" alt="Mismatch Verses to translate" src="https://github.com/user-attachments/assets/4d72975e-6340-4bcc-9e77-05c67bd8d3fc">
 
-**Description:** The total number of verses in the scripture range listed in the "Books" or "Scripture Reference" column does not match the total verse count shown in the "Number of Verses to Translate" column. 
+**Description:** The total number of verses in the scripture range listed in the "Books" (written projects) or "Scripture Reference" (OBS projects) column does not match the total verse count shown in the "Number of Verses to Translate" column. For OBS projects, the PnP automatically calculates the number of verses displayed in the "# of Verses" column. However, if the FPM overrides that number incorrectly, Cord will generate an error. For written projects involving the Luke and Genesis selections, the "Books" column must exactly match the verses listed in the "Lifetime Verses to Translate" column. Otherwise, Cord will generate the error.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
 ![Screenshot 2024-10-31 at 4 12 16 PM](https://github.com/user-attachments/assets/391b06ef-becc-4415-ad99-be2fc771ef7c)
 
-**Why fix It:** Cord Field cannot process and upload goals when there are discrepancies in verse counts. As a result, accurate progress data for the language will not be reflected in Cord Field or in downstream reports, such as investor reports, velocity tracking reports, or other DOMO cards.
+<img width="776" alt="Screenshot 2024-12-03 at 16 46 21" src="https://github.com/user-attachments/assets/7d8d2426-9a26-400f-9c3c-eb3f405fcaa9">
+
+
+**Why fix It:** Cord Field cannot process and upload goals when there are discrepancies in verse counts. As a result, Cord will not extract the goals and accurate progress data for the language will not be reflected in Cord Field or in downstream reports, such as investor reports, velocity tracking reports, or other DOMO cards.
 
 **How to Fix**: Please make sure that the total number of "Lifetime Verses to Translate" corresponds with the number of verses specified in the “Verses in Book” column. After making the necessary corrections, update and save your document, and then re-upload it to the Planning Spreadsheet card in Cord.
 
