@@ -25,7 +25,7 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 ## 2. Mismatch between the planned scripture in Books or Scripture Reference column and the number of verses to translate
 <img width="666" alt="Mismatch Verses to translate" src="https://github.com/user-attachments/assets/4d72975e-6340-4bcc-9e77-05c67bd8d3fc">
 
-**Description:** The total number of verses in the scripture range listed in the "Books" (written projects) or "Scripture Reference" (OBS projects) column does not match the total verse count shown in the "Number of Verses to Translate" column. For OBS projects, the PnP automatically calculates the number of verses displayed in the "# of Verses" column. However, if the FPM overrides that number incorrectly, Cord will generate an error. For written projects involving the Luke and Genesis selections, the "Books" column must exactly match the verses listed in the "Lifetime Verses to Translate" column. Otherwise, Cord will generate the error.
+**Description:** The total number of verses in the scripture range listed in the "Books" (written projects) or "Scripture Reference" (OBS projects) column does not match the total verse count shown in the "Number of Verses to Translate" column. For OBS projects, the PnP automatically calculates the number of verses displayed in the "# of Verses" column. However, if the FPM overrides that number incorrectly, Cord will generate an error. For written projects involving the Luke and Genesis selections, the number of verses in the "Lifetime Verses to Translate" column must exactly match the number of verses in the book listed in the "Books" column. Otherwise, Cord will generate the error.
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
