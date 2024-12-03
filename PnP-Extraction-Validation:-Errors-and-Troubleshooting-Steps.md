@@ -36,7 +36,7 @@ This page provides a guide to the new PnP extraction validation feature in Cord 
 
 **Why fix It:** Cord Field cannot process and upload goals when there are discrepancies in verse counts. As a result, Cord will not extract the goals and accurate progress data for the language will not be reflected in Cord Field or in downstream reports, such as investor reports, velocity tracking reports, or other DOMO cards.
 
-**How to Fix**: Please make sure that the total number of "Lifetime Verses to Translate" corresponds with the number of verses specified in the “Verses in Book” column. After making the necessary corrections, update and save your document, and then re-upload it to the Planning Spreadsheet card in Cord.
+**How to Fix**: For projects that break out the individual chapters of Luke on separate lines, or for projects that break out Genesis into ten-chapter chunks on separate lines, please make sure that the total number of "Lifetime Verses to Translate" corresponds with the number of verses specified in the “Verses in Book” column. After making the necessary corrections, update and save your document, and then re-upload it to the Planning Spreadsheet card in Cord.
 
 ## 3. Step Header Label is Non Standard  
 <img width="317" alt="Step headers are non standard" src="https://github.com/user-attachments/assets/b5b1dedf-1495-4285-8c1b-d74059b57683">
@@ -130,7 +130,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 **Why fix It:** While Cord Field may extract initial goals, it faces challenges when trying to match additional goals with the same book and verse count after a Change to Plan, for example. If it cannot match these "unspecified" scripture references, it may incorrectly drop a goal as a duplicate, leading to unuploaded goals and missing progress information. Consequently, translation progress for this language will not appear in CordField or downstream reports, like investor, velocity tracking reports, or other DOMO cards.
 
-**How to Fix:** In Cord Field, manually delete any existing unspecified goals (e.g., Genesis 25/1533) from the user interface. After that, update the Planning tab of your PnP by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
+**How to Fix:** In Cord Field, manually delete all previously uploaded unspecified goals (e.g., Genesis 25/1533) on the language engagement card. Simply uploading a new version of the PnP and attempting to re-extract goals will not delete the previous ones -- the existing goals must be individually deleted. After that, update the Planning tab of your PnP by adding specific scripture references to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25). Once you have made these updates and saved the document, re-upload it to the Planning Spreadsheet card in Cord.
 
 For examples of the approved formatting for scripture references, please visit this page.
 
