@@ -136,10 +136,10 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 *For examples of approved Scripture references, please visit the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide) page.
 
-**It is acknowledged that My Notes is normally used to record both Scripture references and other management info. For the moment, in 
-  resolving this particular error, Cord Field is not able to process both a Scripture reference and other management notes in the My Notes 
-  column. To resolve this specific issue, please leave only a Scripture reference in My Notes, being sure to maintain your management notes 
-  in another way (i.e. in a blank column out to the right, using the Comment feature in Excel, or by taking a note outside the PnP).
+**It is acknowledged that "My Notes" is normally used to record both Scripture references and other management info. For the moment, in 
+  resolving this particular error, Cord Field is not able to process both a Scripture reference and other management notes in the "My Notes" 
+  column. To resolve this specific issue, please leave only a Scripture reference in "My Notes", being sure to maintain your management 
+  notes in another way (i.e. in a blank column out to the right, using the Comment feature in Excel, or by taking a note outside the PnP).
 
 ***
 
