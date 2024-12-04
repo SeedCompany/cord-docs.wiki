@@ -132,6 +132,8 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 
 **How to Fix:** Update the Planning tab of your PnP by adding specific scripture references<sup>*</sup> to the "My Notes" column for each goal in the set. Please ensure that only "Scripture" is added to the "My Notes" column, without any additional notes (e.g., Genesis 1:1-25)<sup>**</sup>. Save your document. In Cord Field, manually delete all previously uploaded unspecified goals (e.g., Genesis 25/1533) from the language engagement card. Simply uploading a new version of the PnP and trying to re-extract goals will not remove the old ones; each existing goal must be deleted individually. After you have made these updates, re-upload the PnP to the Planning Spreadsheet card. Additionally, make sure to go back into each goal to add the distribution methods, identify the partners responsible for those distribution methods, and verify that the completion descriptions are accurate.
 
+***
+
 *For examples of approved Scripture references, please visit the [Scripture Reference Guide](https://github.com/SeedCompany/cord-docs/wiki/Scripture-Reference-Guide) page.
 
 **It is acknowledged that My Notes is normally used to record both Scripture references and other management info. For the moment, in 
