@@ -141,6 +141,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
   column. To resolve this specific issue, please leave only a Scripture reference in My Notes, being sure to maintain your management notes 
   in another way (i.e. in a blank column out to the right, using the Comment feature in Excel, or by taking a note outside the PnP).
 
+***
 
 ## 8. Mismatched Reporting Quarter
 
