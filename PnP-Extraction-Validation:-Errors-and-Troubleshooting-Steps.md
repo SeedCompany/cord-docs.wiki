@@ -120,7 +120,7 @@ For more information on Approaches and Methodologies, visit the [Approaches & Me
 ![Unable to distinguish Goal row](https://github.com/user-attachments/assets/00d1f63b-b721-461a-9c02-13704fe0d036)
 
 
-**Description:** Two or more goals on the planning tab refer to the same book and have the same number of lifetime verses to translate, but no scripture references are provided to distinguish them. 
+**Description:** The goals that are in Cord for this language do not exactly match the goals that are in the PnP. Things that could be causing this: Cord has a goal that the PnP does not have; the PnP has broken up a single book across multiple lines, but Cord has not;  two or more goals on the planning tab refer to the same book and have the same number of lifetime verses to translate, but no Scripture references are provided to distinguish them; or any other way in which Cord's goals do not exactly match the PnP's. 
 
 **Where:** Planning tab (PnP) | Planning Spreadsheet card (Cord)
 
