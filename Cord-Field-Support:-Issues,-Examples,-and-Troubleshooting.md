@@ -76,6 +76,11 @@ This page is a guide to different types of production support issues. It is orga
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
     * If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should contact Harold Good, the spreadsheet owner.
     * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
+### User is unable to select the correct reporting quarter:
+  * There is a time. frame limitation of 5 years for Seed Company projects, which is reflected in the PnP. If a user sets the project MOU dates beyond this limit, they may not be able to select the last reporting quarter. Instead, they will see options like "On track" or "Completed." Additionally, there is a possibility that the MOU dates are incorrect and do not match the dates in Cord Field, which also needs to be corrected. Once the dates in the PnP and Cord are aligned, the issue with reporting quarter selection should be resolved.
+<img width="222" alt="Screenshot 2024-12-10 at 08 09 54" src="https://github.com/user-attachments/assets/99127ed5-dd3f-44b1-ab7b-2a1af0056874"> <img width="399" alt="Screenshot 2024-12-10 at 08 07 43" src="https://github.com/user-attachments/assets/b11e9984-f755-4b11-a1b9-4d68a48f7825">
+
+
 ### Progress detail is not updating when the user uploads the progress report for the quarter:
   * Check to ensure step headers are correct in planning and progress sheets.
   * Make sure the PnP project date range in the Excel file matches the actual project beginning and end dates.
