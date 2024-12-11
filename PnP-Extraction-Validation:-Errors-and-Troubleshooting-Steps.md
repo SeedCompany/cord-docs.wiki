@@ -172,6 +172,8 @@ notes in another way (i.e. in a blank column out to the right, using the Comment
 
 ## 9. Step is not planned
 
+<img width="196" alt="Step is not planned" src="https://github.com/user-attachments/assets/932a9d8d-78da-45d5-b73e-76ec54d50387" />
+
 **Description:** The quarterly report contains goals or steps of goals that lack corresponding plans recorded in Cord Field for this project. 
 
 **Where:** Planning or Progress tab (PnP) | Planning Spreadsheet or Quarterly Reports card (Cord)
