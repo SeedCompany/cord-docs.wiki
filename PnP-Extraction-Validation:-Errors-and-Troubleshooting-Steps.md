@@ -182,7 +182,7 @@ notes in another way (i.e. in a blank column out to the right, using the Comment
 
 **How to Fix:** 
 
-**Scenario 1:** If this is simply "bonus work" beyond the approved goals and you do not intend to officially modify the goals through a Change to Plan at this time, you can temporarily disregard this warning. The error message will continue to appear, but it is not a concern in this situation. Remember, the goal is not to eliminate all system errors but to maintain accurate data!
+**Scenario 1:** If this is simply "bonus work" beyond the approved goals and you do not intend to officially modify the goals through a Change to Plan at this time, you can disregard this warning. The error message will continue to appear, but it is not a concern in this situation. Remember, the goal is not to eliminate all system errors but to maintain accurate data!
 
 **Scenario 2:** If a step was mistakenly omitted from the Planning tab and should have been included (for example, after a Change to Plan), please update the Planning tab of your PnP and adjust the goals in Cord Field accordingly. Additionally, you may want to re-extract the goals to the Planning Spreadsheet card. If Cord did not properly extract the steps for all goals, please correct this manually. Afterwards, re-upload your report to the Quarterly Reports card. 
 
