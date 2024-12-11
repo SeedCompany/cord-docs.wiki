@@ -170,7 +170,17 @@ notes in another way (i.e. in a blank column out to the right, using the Comment
 **How to Fix:** In the Progress tab of your PnP, make sure to select the correct Reporting Quarter and Year. In Cord Field, ensure that you are uploading your Progress Report to the appropriate quarter. The Reporting Quarter and Year in your PnP must be the same as or later than the quarter you are reporting on. For example, if you are uploading a Progress Report for Q2 of 2024 in Cord, you should select the Reporting Quarter for Q2 of 2024 or a later quarter in your PnP.
 
 
+## 9. Step is not planned
 
+**Description:** The quarterly report contains goals or steps of goals that lack corresponding plans recorded in Cord Field for this project. 
+
+**Where:** Planning or Progress tab (PnP) | Planning Spreadsheet or Quarterly Reports card (Cord)
+
+**Why Fix It:** If a step was mistakenly omitted from the Planning tab or progress was incorrectly recorded on the Progress tab, the cumulative progress may display inaccurate data, and all downstream reports will reflect that inaccuracy.
+
+**How to Fix:** 
+
+Scenario 1: 
 
 
 
