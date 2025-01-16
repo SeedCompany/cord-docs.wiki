@@ -6,16 +6,19 @@ This page is a guide to different types of production support issues. It is orga
 ## 1.1 DOMO Issues
 ## 1.2 Authorization | Permission Issues
 ### User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
-  * First, verify that the user's role(s) should have the requested permission. For Permissions at the Project and Engagement levels, the agent can check the [Workflow UI](https://cordfield.com/projects/workflow) in Cord Field.
-    * For global permissions, ask a developer for an updated version of the permissions file from the API policies.
+  * First, confirm that the user's roles have the requested permission. Using the "impersonation" feature can be an effective way to test this. For Permissions at the Project and Engagement levels, the agent can check the [Workflow UI](https://cordfield.com/projects/workflow) in Cord Field.
+
+![WorkflowUI](https://github.com/user-attachments/assets/db072d3a-c78b-4b43-9a56-0eb76289b361)
+
   * Consider the difference between project-specific and global permissions.
-  * If there is still uncertainty, contact the Product Manager for further clarification.
+    * For global permissions, ask a developer for an updated version of the permissions file from the API policies.  
+  * If there is still uncertainty, contact the Product Owner for further clarification.
 ## 1.3 Data Issues
 ## 1.4 PnP Issues
 ### Cord Field does not display/extract Actual Progress exceeding 100% from OBS or Storytelling PnPs.
   * Cord is actually extracting the cumulative progress but converting percentages over 100% into different numbers.
-  * In the past, it was acceptable to have percentages that exceeded 100%, but Field has since revised this policy.
-  * The Project Manager needs to update the Planning tab to match/reflect completed stories, then re-upload the Planning PnP and the Progress PnP.
+  * In the past, it was acceptable to have percentages that exceeded 100%, but FOLT (Field Operations Leadership Team) has since revised this policy.
+  * The Project Manager needs to update the Planning tab to match/reflect completed stories, then re-upload the Planning PnP and the Progress PnP to their respective cards.
 ## 1.5 UI Issues
 ## 1.6 Other
 ### **Posts section:**
