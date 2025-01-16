@@ -48,14 +48,16 @@ This page is a guide to different types of production support issues. It is orga
 
 <img width="173" alt="Upload Files" src="https://github.com/user-attachments/assets/843a77e0-cd06-44b7-851c-31c73a85ac47">
 
-  * The "Upload Files" button on the project's main page allows users to upload files to the Files card. From there, they can drag and drop the files to any folder within the card.
+  * The "Upload Files" button on the main project page allows users to upload files to the Files card. Once a file is in the Files card, users can drag and drop it into any folder within the card.
+
 ### "Please check engagement statuses" error message: 
 
 ![Screenshot 2024-08-20 at 09 36 49](https://github.com/user-attachments/assets/dbfffd2b-0851-425f-8923-774ee9acba4d)
 
-  * The user encounters an error message when trying to update the project status, despite having the correct permissions. The error typically occurs when the engagement is already at the status the user is attempting to update the project to.
-    * Tell the user to verify and update the engagement(s) status, typically by reverting the status one or a few steps back, before updating the project status.
-    * If the user is still confused and does not know how to fix the issue, the agent may either guide them to the Workflow UI or rectify the problem on the user's behalf.
+  * The user receives an error message while trying to update the project status, even though they have the correct permissions. This error usually occurs if the engagement is already set to the status the user is attempting to update it to or if one of the engagements in a cluster is already in a final state, such as "Terminated."
+    * The user must verify and update the engagement statuses, typically by reverting them one or a few steps back, before updating the project status. 
+      * If the user is still confused and does not know how to fix the issue, the agent may either guide them to the Workflow UI or rectify the problem on the user's behalf.
+    * For engagements in final states, the agent may perform the status update on behalf of the user, ensuring that the engagement status is returned to the appropriate level.
 
 # 2. Process
 ## 2.1 Project Team Management
