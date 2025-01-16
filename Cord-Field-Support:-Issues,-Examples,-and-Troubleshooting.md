@@ -57,7 +57,8 @@ This page is a guide to different types of production support issues. It is orga
   * The user receives an error message while trying to update the project status, even though they have the correct permissions. This error usually occurs if the engagement is already set to the status the user is attempting to update it to or if one of the engagements in a cluster is already in a final state, such as "Terminated."
     * The user must verify and update the engagement statuses, typically by reverting them one or a few steps back, before updating the project status. 
       * If the user is still confused and does not know how to fix the issue, the agent may either guide them to the Workflow UI or rectify the problem on the user's behalf.
-    * For engagements in final states, the agent may perform the status update on behalf of the user, ensuring that the engagement status is returned to the appropriate level.
+    * For engagements in final states, the agent may update the status on behalf of the user, ensuring that the engagement status that triggered the issue is returned to the appropriate level.
+      * Once Cord Field is migrated to EdgeDB, this issue may no longer occur, or implementing a fix could be easier. Until then, this workaround remains in effect.
 
 # 2. Process
 ## 2.1 Project Team Management
