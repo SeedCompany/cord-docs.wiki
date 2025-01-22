@@ -3,8 +3,11 @@ This page is a guide to different types of production support issues. It is orga
 <img width="1510" alt="Cord Projects Home 2" src="https://github.com/user-attachments/assets/624a0ee6-0816-46d4-9900-5cc80c627c28">
 
 # 1. System
+
 ## 1.1 DOMO Issues
+
 ## 1.2 Authorization | Permission Issues
+
 ### User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
   * First, confirm that the user's roles have the requested permission. Using the "impersonation" feature can be an effective way to test this. For Permissions at the Project and Engagement levels, the agent can check the [Workflow UI](https://cordfield.com/projects/workflow) in Cord Field.
 
@@ -13,14 +16,20 @@ This page is a guide to different types of production support issues. It is orga
   * Consider the difference between project-specific and global permissions.
     * For global permissions, ask a developer for an updated version of the permissions file from the API policies.  
   * If there is still uncertainty, contact the Product Owner for further clarification.
+
 ## 1.3 Data Issues
+
 ## 1.4 PnP Issues
+
 ### Cord Field does not display/extract Actual Progress exceeding 100% from OBS or Storytelling PnPs.
   * Cord is actually extracting the cumulative progress but converting percentages over 100% into different numbers.
   * In the past, it was acceptable to have percentages that exceeded 100%, but FOLT (Field Operations Leadership Team) has since revised this policy.
   * The Project Manager needs to update the Planning tab to match/reflect completed stories, then re-upload the Planning PnP and the Progress PnP to their respective cards.
+
 ## 1.5 UI Issues
+
 ## 1.6 Other
+
 ### **Posts section:**
   * The Cord Field UI features a posts section for team members to share project-related updates. Currently, users can choose from the following categories of posts in Cord:
     * Note
@@ -61,11 +70,15 @@ This page is a guide to different types of production support issues. It is orga
       * Once Cord Field is migrated to EdgeDB, this issue may no longer occur, or implementing a fix could be easier. Until then, this workaround remains in effect.
 
 # 2. Process
+
 ## 2.1 Project Team Management
+
 ### Requests to temporarily add Consultant roles to people's profiles:
   * It is common practice to have other Seed Company Staff assigned for a limited period of time to review and endorse projects when the project's Consultant is unavailable.
     * The agent can add the requested role, but it is advised to keep track of the change to remove the role when no longer needed.
+
 ## 2.2 PnP Issues
+
   * After the implementation of the PnP extraction validation feature, Cord Field will now indicate any data issues with the PnP, addressing most common user problems. For a list of validation errors and their respective troubleshooting steps, please visit the [PnP Extraction Validation page](https://github.com/SeedCompany/cord-docs/wiki/PnP-Extraction-Validation:-Errors-and-Troubleshooting-Steps).
 ### Requests to use alternate PnP Step Headers:
   * This is currently not approved, which may result in data extraction failures for both the Planning and Progress PnPs. However, FOLT is discussing potential solutions for this issue.
@@ -73,14 +86,17 @@ This page is a guide to different types of production support issues. It is orga
 ### Questions about the percentages under the PnP step headers:
   * Although the headers should correspond to the step names in Cord Field, percentages may be updated to reflect different processes by field partners.
     * The percentages are not directly imported into Cord Field, but they are taken into account with the PnP's cumulative summary percentages. 
+
 ### PnP is not being uploaded/figures are not being imported:
   * Ensure the uploaded file is the correct PnP for the project and quarter.
   * Check if the file is not a spreadsheet type other than a PnP.
+
 ### Cumulative progress is not updating correctly:
   * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells:  
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
     * If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should try a new version of the PnP downloaded from the Field Operations Library or contact Harold Good, the spreadsheet owner.
     * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
+
 ### User is unable to select the correct reporting quarter:
   * There is a five-year time limit on the MOU dates in the PnP. This limitation may be in place to align with business requirements. If a user sets the project MOU dates beyond this five-year limit, they might be unable to select the last reporting quarter in the Progress tab. Instead, they will only see options such as "On track" or "Completed." Additionally, there may be discrepancies between the MOU dates in the Planning tab and those in Cord Field, and these should be corrected. Once the dates in the PnP and Cord are aligned, the issue with selecting the reporting quarter should be resolved.
 
@@ -92,17 +108,22 @@ This page is a guide to different types of production support issues. It is orga
   * Make sure the Reporting Quarter selected in the PnP progress sheet matches the Quarter you are uploading the file for.
     * The "Percent Finished & Cumulative sections" will only update if the reporting quarter is correct, as CF reads them to obtain progress updates.
   * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
+
 ### Scripture Goal showing up as unspecified (e.g., Isa 34/1292 vs Isa 10:1-34):
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the "My notes" column.
   * If not, the user must delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet.
+
 ### Empty Goals and/or Progress or Step(s) not planned for a particular Goal/Book:
   * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
     * Check the version of the spreadsheet (found on the right of the header that contains the project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches.
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or they will not parse correctly
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
+
 ### If users still encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, via the official channel at pnp_info@tsco.org.
+
 ## 2.3 Project | Engagement Management
+
 ### Requests to verify photos that were included in previous Quarterly Reports:
   1. Go to the respective Quarterly Reports card.
   2. Click on "All Reports".
@@ -110,18 +131,24 @@ This page is a guide to different types of production support issues. It is orga
   4. On the cumulative progress card, click on "View Details".
   5. Once you're there, click on the "Media" step in the sidebar on the right.
   6. To access the images, click on the drop-down arrow located on the right side of each variant box (Investor Communications, Field Operations, etc.).
+
 ### Requests to upload more photos to reports:
   * At this time, users can only upload one photo in the quarterly report section. Additional photos can be uploaded to a photos folder in the files card.
+
 ### Multiplication Projects:
   * Multiplication projects at Seed Company refer to initiatives where partners take primary responsibility for designing, monitoring, and funding the projects. These projects are either not funded by Seed Company or are minority funded, with the majority being minority funded. Seed Company may provide resources such as consulting to the organization without providing direct funding to the projects.
+
 ### Requests to change Project sensitivity: 
   * It is not possible to adjust a project's sensitivity, as it is determined by the highest sensitivity level of all the languages involved. 
     * If the Project Manager wants to change the project's sensitivity, they need to request a change in the sensitivity level of the individual languages (refer to 2.4 Language Management).
+
 ### Project Sensitivity defaulted to "High" upon creation: 
   * When creating a project in Cord, the sensitivity level is set to "High" by default. However, once an engagement is added, the project's sensitivity level will be updated to match the engagement's level.
+
 ### Requests to change or update the project's start and end dates:
   * For projects _In Development_: Project managers should be able to update the start and end dates. If they are unable to do so, please contact the development team for debugging. In the meantime, Agents can use their admin privileges to update the dates.
   * For _Active_ projects: any changes to active projects must be processed through a Change to Plan, so the Agent must contact the Financial Analyst for approval. The Financial Analyst may change the dates, or the Agent may make the change after receiving approval from the FA.
+
 ### "Submit _incomplete_ report" message:
 
 ![Screenshot 2024-10-24 at 08 25 50](https://github.com/user-attachments/assets/468ac1f3-1ce3-43e5-a1cd-da3bbe78d1a2)
@@ -133,68 +160,94 @@ This page is a guide to different types of production support issues. It is orga
     * Since Cord requires a project name to be unique, the FPM will have to change the name (many people add "Did Not Develop" or similar to the name); the FPM should check with his/her Regional Director to see what they would recommend.
   * If a recent change was made by mistake, the agent can make the necessary correction. It is advisable to confirm the mistake by checking with the Project Manager and/or Regional Director, reviewing activity logs, and noting the date of the status update, if possible.
     * When changing the status from an end state, the agent must update the project and engagement statuses individually, as the engagement will not automatically follow the project status update.
+
 ### Requests to upload a PnP into a previous/already closed Quarter:
   * The user must go to the Language in question, click All Reports on Quarterly Reports, then click on the desired Quarter (e.g., Q2, Q3 report). On Cumulative Progress, click View Details. If no PnP, just add it. If it is revised, then + New Version.
+
 ## 2.3.1 Internship | Engagement Management
+
 ### Requests to add Consultant, Mentor, or other roles to Interns:
   * This is a standard procedure as interns advance in their training. The request can be approved after confirming with Tonia Berthiaume, the Field Operations Program Manager, or Abby Roberts, the Field Operations Services Director.
     * In case of security concerns, please note that interns in Cord have already undergone vetting and have access to their project data. If they gain access to CORD, they will only be able to access authorized information.
+
 ### Requests to add an Intern Engagement to Internships that have been moved to "Active":
   * A feature has been implemented that prevents the project from progressing from "early conversations" without an engagement. Thus, we should no longer receive requests like this from users.
     * In the case of Cohorts, the team may need to add an Intern Engagement to an Active project. The agent can add the Intern Engagement by clicking the "plus" icon on the internship's page.
       * Please ensure to consult with the Financial team on the project before making the requested addition.
+
 ### Budget Card dates not matching the Memorandum of Understanding (MOU) dates:
   * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
   * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
+
 ### Requests for changes to the intern's information in the engagement section:
   * For interns in the Internship Program (external), the Interns do not need to sign the prudence protocol, as they will not access Cord Field.
     * The FPM/RD manages the internship, and the Regional Team manages the project.
+
 ### Requests to update or change the intern's surname:
   * If the FPM/RD wants to update the intern's surname, they are authorized to do so. It is recommended to document the change with a brief note (1-3 sentences) on a Notes card for future reference/management.
+
 ### Requests to update project's sensitivity: see Language Management section
+
 ## 2.4 Language Management
+
 ### Requests for any change to a language (population, name, sensitivity, etc.)
   * All requests should be directed to the Language Resource Coordinator, [Roger Hanggi](https://seedcompany.slack.com/team/U03EN4ZRFRV); the Field Operations Program Manager, [Tonia Berthiaume](https://seedcompany.slack.com/team/UMFMV4YUQ), may be contacted if the LRC is unavailable.
+
 ### Language Profile Page
+
 ![Language Profile Home](https://github.com/user-attachments/assets/e9d2e80c-c65b-4acf-adc9-a647b816bcf9)
 
   * Roger has created a page in DOMO called [Language Profile](https://seedcompany.domo.com/page/242157049) under the Field Operations page. On this page, users of Cord Field can use a Google form to request changes to existing languages in Cord or to suggest additions for languages that are not yet in the system. The [Language Profile](https://seedcompany.domo.com/page/242157049) page also includes a [Video Tutorial](https://seedcompany.sharepoint.com/:v:/s/FieldOpsServices/EfUA6ftqTO1Ankp96LCGOiwBt0HFAhf2OQqifH0M68teTg?e=7pV4Cg) for users who need help or more information on how to submit a request.
     * The process begins by selecting the desired language in the language profile. Next, click the “Change Cord Field Language” link in the top right corner of the page. This will open a Google Form for you to complete. In the form, select the option to “Change Information about an Existing Cord Field Language.” Once submitted, Roger will be notified of the language request, and you will receive automatic updates about the progress of your request. Additionally, this information will be archived for future reference if needed. 
+
 ![Cord Language Request Form](https://github.com/user-attachments/assets/84064a4f-65d4-4366-acc0-70a24589b16a)
 
 ### Language Names in Cord:
   * The strict Seed Company rule is that any language with a sensitivity level of medium or high must have and use a SC name (pseudonym) that is different from the actual/official language name. 
-### Removing a language:
+
+### Removing a language from projects:
   * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
     * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
   * If the Project is "Active", "Suspended", etc. (not In Development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
       * We want to keep the history that they were included in the project originally.
+
 ### User unable to change/update the status of a Language Engagement (e.g., from "In Development" to "Discussing Change to Plan"):
   * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active."
   * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a seamless workflow path.
+
 ## 2.5 Partner Management
+
 ### Request for a new Partner to be added to Cord Field:
   * Must go through the Director of Financial Services ([Bety Garcia](https://seedcompany.slack.com/archives/D0686UFPC3T)) or other Controller in Cord.
     * In the event that none of the Controllers are available, the agent may contact a Lead Financial Analyst.
-### Financial Reports card does not display monthly or quarterly records | users cannot upload financial reports. 
+
+### The Financial Reports card does not display monthly or quarterly records | users cannot upload financial reports. 
   * User must check the managing partnerships under the Partnerships card and ensure that the "Financial Reporting Frequency" prompt has been selected for Monthly or Quarterly.
+
 ### Requests for changes to reporting type/frequency:
-  * Needs to go through the Financial Analyst or Lead Financial Analyst on the project
+  * Needs to go through the Financial Analyst or Lead Financial Analyst on the project.
+
 ## 2.6 Other
+
 ### Requests to update the Field Budget amounts:
    * The Field Project Manager works alongside the Financial Analyst to develop a budget during project development. Once the project and budget have been approved and the project is Active, the budget must go through a Change Request to be updated. To maintain financial oversite, the Financial Analyst is the only person who can update the budget.
+
 ### Universal Budget Template (UBT) Issues:
    * For issues with the UBT not related to Cord Field, users must contact Financial Services, which manages the UBT spreadsheet. 
      * Project Managers can obtain the most recent UBT by contacting their Financial Analysts, reaching out to Financial Services, or downloading the UBT directly from the [Field Library](https://seedcompany.sharepoint.com/:x:/r/sites/FinancialServices/Shared%20Documents/FSG%20Forms%20%26%20SOPs/Proposal%20Forms%20%26%20MOUs/Budget/UBT/Universal%20Budget%20Template%20-%20v3.5.4_7Aug2023.xlsb?d=w7f2b0759c98443c69f81517a4d85bc34&csf=1&web=1&e=e4mgaL).
+
 ## 2.7 Domo Issues
+
 ### Issues unrelated to Cord: 
   * Users who encounter DOMO issues unrelated to Cord Field should contact the Data Strategy Manager, [Joe Reynolds](https://seedcompany.slack.com/team/UJN6Z0ZDE), or the Data Architect and Analyst, [Ken Jones](https://seedcompany.slack.com/team/U2999UYGG).
   * We can also redirect tickets to the DOMO queue.
- The project is appearing in the outdated list in Domo/After uploading Progress Report, DOMO continues to flag the project as "Outdated":
+
+### The project is appearing in the outdated list in Domo/After uploading the Progress Report, DOMO continues to flag the project as "Outdated":
   * It's possible that the date difference between the PnP Year & Quarter and Fiscal Year & Quarter of the current date is greater than 45 days.
   * When the uploaded PnP Year & Quarter date is 45 days older than the Fiscal Year & quarter of the current date, DOMO should label the project as "Outdated."
   * Once the quarterly PnP progress report for the current quarter is uploaded, it should automatically update downstream, and DOMO will remove the 'outdated' status.
     * After uploading the PnP to Cord, it may take 4-8 hours for the changes to be reflected in DOMO.
+
 ### Domo Alert triggered: Invalid project status and engagement status combination.
   * We must inform the FPM about the alert and request changes to the engagement status. If necessary, we may use our Admin to override the status after consulting the Product Manager.
 
