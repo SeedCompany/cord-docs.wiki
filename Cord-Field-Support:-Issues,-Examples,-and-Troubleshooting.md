@@ -83,6 +83,7 @@ This page is a guide to different types of production support issues. It is orga
 ### Requests to use alternate PnP Step Headers:
   * This is currently not approved, which may result in data extraction failures for both the Planning and Progress PnPs. However, FOLT is discussing potential solutions for this issue.
     * Some teams have found it helpful to use separate PnP files during the translation process. One version of the PnP includes the different step names used by and discussed with the partner who requested alternate steps and is kept for reference to document the translation process they are following. The other version, prepared by the Project Manager, includes standard step headers and is uploaded to Cord Field. The two versions are identical except for the different headers.
+
 ### Questions about the percentages under the PnP step headers:
   * Although the headers should correspond to the step names in Cord Field, percentages may be updated to reflect different processes by field partners.
     * The percentages are not directly imported into Cord Field, but they are taken into account with the PnP's cumulative summary percentages. 
@@ -93,7 +94,9 @@ This page is a guide to different types of production support issues. It is orga
 
 ### Cumulative progress is not updating correctly:
   * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells:  
+
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
+
     * If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should try a new version of the PnP downloaded from the Field Operations Library or contact Harold Good, the spreadsheet owner.
     * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
 
@@ -252,25 +255,35 @@ This page is a guide to different types of production support issues. It is orga
   * We must inform the FPM about the alert and request changes to the engagement status. If necessary, we may use our Admin to override the status after consulting the Product Manager.
 
 # 3. Admin
+
 ## 3.1 New User | Role Change
+
 ### Requests for adding a new user to the system or assigning a new role to an existing user:
-  * First, we need to confirm with the User's HR Business Partner and Manager/Supervisor that the appropriate paperwork is signed and that the User is approved for the role in Cord; 
-  * In the meantime, the new user must register for a Cord Field account. This will allow them to log in, but they cannot view or edit anything until the appropriate role(s) are assigned.
+  * The agent must confirm with the user's HR Business Partner and Manager/Supervisor that the Prudence Protocol has been acknowledged in ADP and that the user is approved for the role in Cord.
+  * In the meantime, the new user should register for a Cord Field account. This will allow them to log in, but they will not be able to view or edit any information until the appropriate role(s) have been assigned.
+  * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
+
 ### General permissions: 
-  * Certain users need general access to projects but do not necessarily need to become team members; on those occasions, the "Leadership" role might be granted; check with Product Owners for individual cases. 
+  * Certain users need general access to projects but do not necessarily need to become team members; in those situations, the "Leadership" role might be granted. 
     * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
+    * Check with Product Owners for individual cases. 
+
 ### Project-related requests: 
-  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Project Manager, Regional Director, or Field Operations Director.
+  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Project Manager or Regional Director.
+
 ### Contractors Access to Cord:
   * Contractors are granted access to Cord Field only after they have an active contract with Seed Company, which includes signing an NDA.
-  * Currently, we do not require contractors to sign the Prudence Protocol.
+    * Currently, we do not require contractors to sign the Prudence Protocol.
 
 # 4. Other
+
 ### Training site requests (Cord Field Training):
   * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact the Field Training Manager, Mike McCord, or the Field Operations Services Director, Abby Roberts.
-  * For systems issues, we may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).  
+  * For systems issues, we may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
+  
 ### Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
-  * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to adjust the Partner's update. 
+  * Eventually, our Field Partners will have direct access to update the project's progress into Cord Field; the Field Partner and the Field Operations tabs will allow the Partners to input data into Cord Field and the Project Managers to adjust the Partner's update.
+ 
 ### Questions about missing folders or standard folders in the Files card:
   * Some users may inquire about missing folders in the Files card, such as whether we have standardized folders or what happened to the folders that used to be there.
     * When a project is created, Cord generates the following folders in the Files card:
@@ -280,6 +293,7 @@ This page is a guide to different types of production support issues. It is orga
       * Photos
     * Folders can be added to the Files card by clicking the "Create Folder" icon located on the top right corner of the card;
     * Project Managers may rename folders to better align with the needs of their projects.
+
 ### Questions about the workflow and sequence of status changes:
   * We can direct users to the workflow and the workflow diagram on our wiki page ([link](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)) or the resources in SharePoint ([link](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98D4144D-0C23-4738-9FEC-AE83558D2DA8%7D&amp=&file=FLD%20Cord%20Field%203%20Checklist%20for%20FPMs%202023-04.docx&action=default&mobileredirect=true)).
     
