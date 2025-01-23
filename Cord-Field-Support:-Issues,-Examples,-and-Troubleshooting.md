@@ -11,7 +11,7 @@ This page is a guide to different types of production support issues. It is orga
 ### User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
   * First, confirm that the user's roles have the requested permission. Using the "impersonation" feature can be an effective way to test this. For Permissions at the Project and Engagement levels, the agent can check the [Workflow UI](https://cordfield.com/projects/workflow) in Cord Field.
 
-![WorkflowUI](https://github.com/user-attachments/assets/db072d3a-c78b-4b43-9a56-0eb76289b361)
+<img width="1283" alt="WorkflowUI_Permissions" src="https://github.com/user-attachments/assets/19ab4f4f-a4b6-4178-a92c-b62628e6751c" />
 
   * Consider the difference between project-specific and global permissions.
     * For global permissions, ask a developer for an updated version of the permissions file from the API policies.  
