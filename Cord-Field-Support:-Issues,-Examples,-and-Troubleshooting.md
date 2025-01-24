@@ -296,6 +296,8 @@ This page is a guide to different types of production support issues. It is orga
       * Consultant Reports 
       * Field Correspondence 
       * Photos
+    * If folders (or files) are missing, first check to see if they were accidentally moved to a different folder by looking through each one individually. If you find that they have been moved, you can easily drag and drop the folders or files within the "Files" card. Additionally, you can use the folder path at the top of the page to drag and drop folders and files as needed.
+      * If you determine that the folder or file is truly missing, consult with a developer to see if it can be restored.
     * Users can add additional folders to the Files card by clicking the "Create Folder" icon located in the top right corner of the card. 
     * Project Managers have the flexibility to rename folders to better meet the needs of their specific projects.
 
