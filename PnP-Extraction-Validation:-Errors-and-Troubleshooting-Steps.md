@@ -211,9 +211,9 @@ notes in another way (i.e. in a blank column out to the right, using the Comment
 
 <img width="1235" alt="Engagement Dates Update" src="https://github.com/user-attachments/assets/ec2696d4-42e4-486e-9c37-d26be0793576" />
 
-**Scenario 3:** Scenario 3: If the project has undergone a Change to Plan (CtP) and the PnPs that precede the CtP are triggering the error message*, you may disregard this message if you would like to retain the PnP’s original dates. 
+**Scenario 3:** If the project has undergone a Change to Plan (CtP) and the PnPs that precede the CtP are triggering the error message*, you may disregard this message if you would like to retain the PnP’s original dates. 
 
-*Under normal circumstances, FPMs should not encounter this error after a CtP. However, if the development team performs a system-wide re-extraction of PnPs as part of a major system update, or if an FPM actively re-extracts the PnPs, the error will appear in CF. In these cases, the only solutions are to either update the MOU dates or disregard the error message, as previously mentioned.
+*Under normal circumstances, FPMs should not encounter this error after a CtP. However, if the development team performs a system-wide re-extraction of PnPs as part of a major system update, or if a Team Member actively re-extracts the PnPs, the error will appear in CF. In these cases, the only solutions are to either update the MOU dates or disregard the error message, as previously mentioned.
 
 
 
