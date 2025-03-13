@@ -189,6 +189,32 @@ notes in another way (i.e. in a blank column out to the right, using the Comment
 **Scenario 3:** If progress was recorded in error (due to a data entry mistake), be sure to delete the incorrect progress entry from your PnP and then re-upload the report to the Quarterly Reports card.
 
 
+## 10. Project dates are different from what is declared in CORD
+
+<img width="1235" alt="Engagement Dates Update" src="https://github.com/user-attachments/assets/58bcf8bb-39bd-4cc2-8655-62fb40c4f4f8" />
+
+**Description:** The project dates in the PnP do not match those listed for the Project or Engagement in CORD. 
+
+**Where:** Planning tab (PnP) | Planning Spreadsheet Card and Quarterly Reports card (Cord)
+
+**Why Fix It:** If the PnP dates do not align with the dates in Cord Field, Cord will prevent the extraction of goals when the PnP is uploaded to the Planning Spreadsheet card. This may also affect the extraction of progress during the Quarterly Reports upload, which could impact all downstream reports that rely on that data.
+
+**How to Fix:** 
+
+**Scenario 1:** If the dates in the PnP are incorrect, please update them in the Planning tab by double-clicking on the cells and adjusting the dates. If the error is in Cord Field, the FPM can change the MOU dates by clicking on the "Start - End" dates field for projects that are “In Development.” For projects that are “Active,” the Financial Analyst is the designated team member who can modify dates in Cord, so please contact them for assistance.
+
+<img width="266" alt="PnP MOU dates update" src="https://github.com/user-attachments/assets/768ed10e-7591-41ab-afde-8b895e1b0a25" />
+
+<img width="745" alt="Project Dates Update" src="https://github.com/user-attachments/assets/4212516d-a283-43ef-98d6-5342db55142c" />
+
+**Scenario 2:** If this is a cluster project and one or more engagements have MOU date ranges that differ from the project’s, please ensure that you specify the engagement dates on the engagement page. If the engagement date fields are left blank, Cord will automatically use the project’s MOU dates.
+
+<img width="1235" alt="Engagement Dates Update" src="https://github.com/user-attachments/assets/ec2696d4-42e4-486e-9c37-d26be0793576" />
+
+**Scenario 3:** Scenario 3: If the project has undergone a Change to Plan (CtP) and the PnPs that precede the CtP are triggering the error message*, you may disregard this message if you would like to retain the PnP’s original dates. 
+
+*Under normal circumstances, FPMs should not encounter this error after a CtP. However, if the development team performs a system-wide re-extraction of PnPs as part of a major system update, or if an FPM actively re-extracts the PnPs, the error will appear in CF. In these cases, the only solutions are to either update the MOU dates or disregard the error message, as previously mentioned.
+
 
 
 
