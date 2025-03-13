@@ -191,7 +191,7 @@ notes in another way (i.e. in a blank column out to the right, using the Comment
 
 ## 10. Project dates are different from what is declared in CORD
 
-<img width="1235" alt="Engagement Dates Update" src="https://github.com/user-attachments/assets/58bcf8bb-39bd-4cc2-8655-62fb40c4f4f8" />
+<img width="798" alt="MOU dates Mismatch" src="https://github.com/user-attachments/assets/4d70b9ac-e643-4e7e-b6d9-2f1ae13e18f1" />
 
 **Description:** The project dates in the PnP do not match those listed for the Project or Engagement in CORD. 
 
