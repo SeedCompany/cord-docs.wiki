@@ -91,7 +91,7 @@ This page is a guide to different types of production support issues. It is orga
 
     * Column N is derived from Column M, calculated by dividing it by 8,000, which serves as a round number representing a complete New Testament (NT). For instance, if Column M is 2,000, then Column N will be 4, indicating that at that rate, it would take the team 4 years to complete one NT.
 
-    * Column R is similar to Column S. However, while Column S reflects the actual number of verses in that row, Column R represents the VE equivalent of Column S. Column R (VE) is the foundation for the entire PnP (Project and Planning). In previous versions, this VE in Column R was not displayed, which led to some confusion for FPMs (Field Project Managers). With the introduction of the new Column R, FPMs can now better understand the distinction between actual verses and verse equivalents (VE).
+    * Column R is similar to Column S. However, while Column S reflects the actual number of verses in that row, Column R represents the VE equivalent of Column S. Column R (VE) is the foundation for the entire PnP. In previous versions, this VE in Column R was not displayed, which led to some confusion for FPMs. With the introduction of the new Column R, FPMs can now better understand the distinction between actual verses and verse equivalents (VE).
 
 ### Requests to use alternate PnP Step Headers:
   * This is currently not approved, which may result in data extraction failures for both the Planning and Progress PnPs. However, FOLT is discussing potential solutions for this issue.
