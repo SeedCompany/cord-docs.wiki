@@ -79,6 +79,8 @@ This page is a guide to different types of production support issues. It is orga
 
 ## 2.2 PnP Issues
 
+ * After the implementation of the PnP extraction validation feature, Cord Field will now indicate any data issues with the PnP, addressing most common user problems. For a list of validation errors and their respective troubleshooting steps, please visit the [PnP Extraction Validation page](https://github.com/SeedCompany/cord-docs/wiki/PnP-Extraction-Validation:-Errors-and-Troubleshooting-Steps).
+
 ### New Columns M, N, and R
 
 ![New M, N, R Columns](https://github.com/user-attachments/assets/51cde473-0ae5-425c-abe1-316df5f48d6c)
@@ -87,7 +89,7 @@ This page is a guide to different types of production support issues. It is orga
 Col M will help admins to have a standard with which to compare projects within a given region. It is basically the VE (verse equivalents) planned in a given year, but only for Stages 1-5, not including 6. This number will likely be somewhere between 1,000 and 2,000 VE per year.
 Col N is Col M divided into 8,000. 8,000 is a round number representing a full NT. So if Col M is 2,000, Col N will be 4.  In other words at that rate it will take the team 4 years to complete an NT.
 Col R is similar to Col S, but Col S is the actual # of verses in that row, Col R is the VE verse equivalent of Col S.  It is actually Col R, VE, on which the entire PnP is based.  In previous versions this VE col R wasn't shown, thus leading to a bit of confusion for FPMs. Now, with this new Col R FPMs can understand better the difference between Actual verses and VE, Verse Equivalent.
-  * After the implementation of the PnP extraction validation feature, Cord Field will now indicate any data issues with the PnP, addressing most common user problems. For a list of validation errors and their respective troubleshooting steps, please visit the [PnP Extraction Validation page](https://github.com/SeedCompany/cord-docs/wiki/PnP-Extraction-Validation:-Errors-and-Troubleshooting-Steps).
+
 ### Requests to use alternate PnP Step Headers:
   * This is currently not approved, which may result in data extraction failures for both the Planning and Progress PnPs. However, FOLT is discussing potential solutions for this issue.
     * Some teams have found it helpful to use separate PnP files during the translation process. One version of the PnP includes the different step names used by and discussed with the partner who requested alternate steps and is kept for reference to document the translation process they are following. The other version, prepared by the Project Manager, includes standard step headers and is uploaded to Cord Field. The two versions are identical except for the different headers.
