@@ -85,10 +85,13 @@ This page is a guide to different types of production support issues. It is orga
 
 ![New M, N, R Columns](https://github.com/user-attachments/assets/51cde473-0ae5-425c-abe1-316df5f48d6c)
 
-  * This is all about gearing up for Admin's new focus on Velocity and acceleration. 
-Col M will help admins to have a standard with which to compare projects within a given region. It is basically the VE (verse equivalents) planned in a given year, but only for Stages 1-5, not including 6. This number will likely be somewhere between 1,000 and 2,000 VE per year.
-Col N is Col M divided into 8,000. 8,000 is a round number representing a full NT. So if Col M is 2,000, Col N will be 4.  In other words at that rate it will take the team 4 years to complete an NT.
-Col R is similar to Col S, but Col S is the actual # of verses in that row, Col R is the VE verse equivalent of Col S.  It is actually Col R, VE, on which the entire PnP is based.  In previous versions this VE col R wasn't shown, thus leading to a bit of confusion for FPMs. Now, with this new Col R FPMs can understand better the difference between Actual verses and VE, Verse Equivalent.
+  * This outlines the preparation for the Admin's renewed focus on velocity and acceleration.
+
+    * Column M will assist administrators in establishing a standard for comparing projects within a specific region. It represents the planned verse equivalents (VE) for a given year, specifically for Stages 1 through 5, excluding Stage 6. This number is expected to fall between 1,000 and 2,000 VE per year.
+
+    * Column N is derived from Column M, calculated by dividing it by 8,000, which serves as a round number representing a complete New Testament (NT). For instance, if Column M is 2,000, then Column N will be 4, indicating that at that rate, it would take the team 4 years to complete one NT.
+
+    * Column R is similar to Column S. However, while Column S reflects the actual number of verses in that row, Column R represents the VE equivalent of Column S. Column R (VE) is the foundation for the entire PnP (Project and Planning). In previous versions, this VE in Column R was not displayed, which led to some confusion for FPMs (Field Project Managers). With the introduction of the new Column R, FPMs can now better understand the distinction between actual verses and verse equivalents (VE).
 
 ### Requests to use alternate PnP Step Headers:
   * This is currently not approved, which may result in data extraction failures for both the Planning and Progress PnPs. However, FOLT is discussing potential solutions for this issue.
