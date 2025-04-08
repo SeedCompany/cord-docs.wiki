@@ -140,6 +140,12 @@ This page is a guide to different types of production support issues. It is orga
 
 ## 2.3 Project | Engagement Management
 
+### New Change to Plan Workflow:
+
+  * Project Mangers can now submit directly for Finance approval, when it is deemed appropriate based on the pre-established guidelines. This skips the double action of having to “Submit for (RD) Approval” and then immediately “Approve (RD) Change to Plan” in order to get to Finance.
+  * Because of the above, Project Managers are no longer allowed to approve/reject a change to plan on behalf of an RD. There is no need for this workaround anymore with the new transition addition above.
+  * Finally, Project Managers can “retract” their approval request, either from an RD or Finance, in order to make more changes. This prevents them from getting “stuck” and needing the agent's help to retract/revert the approval step.
+
 ### Requests to verify photos that were included in previous Quarterly Reports:
   1. Go to the respective Quarterly Reports card.
   2. Click on "All Reports".
