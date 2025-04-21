@@ -301,7 +301,7 @@ This page is a guide to different types of production support issues. It is orga
 
 # 4. Other
 
-### Questions about the workflow and sequence of status changes:
+### Questions about project workflow and status changes:
   * We can direct users to the workflow and the workflow diagram on our wiki page ([link](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)) or the resources in SharePoint ([link](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98D4144D-0C23-4738-9FEC-AE83558D2DA8%7D&amp=&file=FLD%20Cord%20Field%203%20Checklist%20for%20FPMs%202023-04.docx&action=default&mobileredirect=true)).
 
 <img width="1496" alt="WorkflowUI" src="https://github.com/user-attachments/assets/f12e164f-5b2c-4f7b-90db-d6ba7c7da91d" />
