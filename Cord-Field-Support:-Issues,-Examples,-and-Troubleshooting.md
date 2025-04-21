@@ -175,7 +175,7 @@ This page is a guide to different types of production support issues. It is orga
 
 ![Screenshot 2024-10-24 at 08 25 50](https://github.com/user-attachments/assets/468ac1f3-1ce3-43e5-a1cd-da3bbe78d1a2)
 
-  * The "submit incomplete report" message is a new feature recently added to Cord Field. In the progress report's Team News and Stories sections, each variant box (Investor Communication, Field Operations, Translation, Partner) has a responsible role (Project Manager, Marketing, Partner, etc.). If the person logged in does not complete one of those sections, a notification pop-up dialog box will appear to remind them to fill it in before submitting. It's not an error, just a reminder. They can ignore it and submit the report with an empty response if they wish to do so.
+  * The "submit incomplete report" message is a new feature recently added to Cord Field. In the progress report's Team News and Story sections, each variant box (Investor Communication, Field Operations, Translation, Partner) has a responsible role (Project Manager, Marketing, Partner, etc.). If the person logged in does not complete one of those sections, a notification pop-up dialog box will appear to remind them to fill it in before submitting. It's not an error, just a reminder. They can ignore it and submit the report with an empty response if they wish to do so.
 
 <img width="1485" alt="Story Variants" src="https://github.com/user-attachments/assets/5066346c-e344-4849-ac20-840db875d0c2" />
 
