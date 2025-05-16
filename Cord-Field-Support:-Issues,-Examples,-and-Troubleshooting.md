@@ -244,8 +244,11 @@ This page is a guide to different types of production support issues. It is orga
 
 ## 2.5 Partner Management
 
-### User is unable to remove the Primary Partner:
+### FPM is unable to remove the Primary Partner:
   * Users must add a new primary partner before removing the existing one.
+
+### FPM cannot deselect managing partnership option:
+  * If a project has only one Managing Partner, removing the managing partnership affects the Financial Reporting Frequency, which is not allowed for FPMs. In this situation, the user is unable to proceed with this action and must add an additional managing partner first.
 
 ### Request for a new Partner to be added to Cord Field:
   * Must go through the Director of Financial Services ([Bety Garcia](https://seedcompany.slack.com/archives/D0686UFPC3T)) or other Controller in Cord.
