@@ -244,6 +244,9 @@ This page is a guide to different types of production support issues. It is orga
 
 ## 2.5 Partner Management
 
+### User is unable to remove the Primary Partner:
+  * Users must add a new primary partner before removing the existing one.
+
 ### Request for a new Partner to be added to Cord Field:
   * Must go through the Director of Financial Services ([Bety Garcia](https://seedcompany.slack.com/archives/D0686UFPC3T)) or other Controller in Cord.
     * In the event that none of the Controllers are available, the agent may contact a Lead Financial Analyst.
