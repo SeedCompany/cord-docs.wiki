@@ -229,6 +229,11 @@ This page is a guide to different types of production support issues. It is orga
 
 ![Cord Language Request Form](https://github.com/user-attachments/assets/84064a4f-65d4-4366-acc0-70a24589b16a)
 
+### Language data flow from Cord Field to Progress Bible to Rev79:
+  * On a monthly basis, ProgressBible queries Seed Company (SC) APIs and updates ProgressBible data about projects and engagements. In turn, ProgressBible shares the data it has received from SC to update Rev79. 
+    * Jeff Webster's understanding is that neither Seed Company nor Seed Company staff are able to directly update Rev79 data. This means that we first need to ensure that the correct data, based on Cord Field, is made available to ProgressBible through our APIs.
+    * Language engagement data in Rev79 comes from both direct entry in Rev79 and from Progress Bible. Seed Company data goes from Cord Field to Progress Bible and then to Rev79.  If something is incorrect regarding an SC engagement in Rev79, that needs to be corrected in Cord. Seed Company does not edit engagement info directly in Rev79 but in Cord Field.
+
 ### Language Names in Cord:
   * The strict Seed Company rule is that any language with a sensitivity level of medium or high must have and use a SC name (pseudonym) that is different from the actual/official language name. 
 
