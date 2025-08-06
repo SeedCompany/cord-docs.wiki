@@ -140,9 +140,14 @@ This page is a guide to different types of production support issues. It is orga
 
 ## 2.3 Project | Engagement Management
 
+### Error when confirming Change to Plan if one or more engagements are in Discussing Suspension or Discussing Termination status:
+
+  * In a cluster project, if one or more engagements are in Discussing Suspension or Discussing Termination and the project is undergoing a Change to Plan, the Project Manager must first move the engagements to Suspended (Approve Suspension) or Terminated (Approve Termination). Otherwise, the Financial Approver will receive an error and will not be able to confirm the CtP. 
+  * Alternatively, if the engagement statuses are incorrect, the Project Manager must move them back to Discussing Change to Plan.
+
 ### New Change to Plan Workflow:
 
-  * Project Mangers can now submit directly for Finance approval, when it is deemed appropriate based on the pre-established guidelines. This skips the double action of having to “Submit for (RD) Approval” and then immediately “Approve (RD) Change to Plan” in order to get to Finance.
+  * Project Managers can now submit directly for Finance approval when it is deemed appropriate based on the pre-established guidelines. This skips the double action of having to “Submit for (RD) Approval” and then immediately “Approve (RD) Change to Plan” in order to get to Finance.
   * Because of the above, Project Managers are no longer allowed to approve/reject a change to plan on behalf of an RD. There is no need for this workaround anymore with the new transition addition above.
   * Finally, Project Managers can “retract” their approval request, either from an RD or Finance, in order to make more changes. This prevents them from getting “stuck” and needing the agent's help to retract/revert the approval step.
 
