@@ -140,6 +140,20 @@ This page is a guide to different types of production support issues. It is orga
 
 ## 2.3 Project | Engagement Management
 
+### Milestones and AI Assistance
+
+  * "AI-Assisted" refers to the use of Artificial Intelligence or Machine Learning tools and processes. Please refer to the following definition of terms.
+    * "Draft" (AI-Assisted Drafting) – Though others may be used, this includes three major tools at this time: Scripture Forge, Avodah, and AI BT (used by TWFTW).
+    * "Check" (AI-Assisted Consultant Checking) – This primarily refers to AQuA, the only known tool at this time, though others may emerge.
+    * "Draft & Check" - Meets both "Draft" and "Check" criteria (see above).
+    * "None" – Confirmed that no AI-assisted tools are being used.
+    * "Other" – Any AI-assisted tool that does not fall under "Draft" or "Check." This may include using these tools on other steps, for steps that don't clearly match "Draft" or "check" definitions, or any other known use of AI or Machine Learning not already defined.
+    * "Unknown" – Usage is unclear or has not been determined.
+
+Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assisted Consultant Checking is active now, just click "Draft." If you find out later that the AI-Assisted Consultant Checking is being used, update it in Cord Field.
+
+Note: The "Milestone achieved" chip refers specifically to that phase of the project, and we also set it at the start of a project as something planned for the next three years.
+
 ### Error when confirming Change to Plan if one or more engagements are in Discussing Suspension or Discussing Termination status:
 
   * In a cluster project, if one or more engagements are in Discussing Suspension or Discussing Termination and the project is undergoing a Change to Plan, the Project Manager must first move the engagements to Suspended (Approve Suspension) or Terminated (Approve Termination). Otherwise, the Financial Approver will receive an error and will not be able to confirm the CtP. 
