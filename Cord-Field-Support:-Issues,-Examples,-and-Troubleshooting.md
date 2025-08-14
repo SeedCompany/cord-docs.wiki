@@ -142,7 +142,7 @@ This page is a guide to different types of production support issues. It is orga
 
 ### Milestones and AI Assistance
 
-  * The "Milestone achieved" chip refers specifically to that phase of the project, and we also set it at the start of a project as something planned for the next three years.
+  * The "Milestone Planned" chip specifically refers to that phase of the project in case the project’s completion results in a full New Testament, a full Old Testament, or a complete Bible. We should set it at the start of a project as something planned for the next three years.
 
   * "AI-Assisted" refers to the use of Artificial Intelligence or Machine Learning tools and processes. Please refer to the following definition of terms.
     * "Draft" (AI-Assisted Drafting) – Though others may be used, this includes three major tools at this time: Scripture Forge, Avodah, and AI BT (used by TWFTW).
