@@ -142,6 +142,8 @@ This page is a guide to different types of production support issues. It is orga
 
 ### Milestones and AI Assistance
 
+  * The "Milestone achieved" chip refers specifically to that phase of the project, and we also set it at the start of a project as something planned for the next three years.
+
   * "AI-Assisted" refers to the use of Artificial Intelligence or Machine Learning tools and processes. Please refer to the following definition of terms.
     * "Draft" (AI-Assisted Drafting) – Though others may be used, this includes three major tools at this time: Scripture Forge, Avodah, and AI BT (used by TWFTW).
     * "Check" (AI-Assisted Consultant Checking) – This primarily refers to AQuA, the only known tool at this time, though others may emerge.
@@ -151,8 +153,6 @@ This page is a guide to different types of production support issues. It is orga
     * "Unknown" – Usage is unclear or has not been determined.
 
 Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assisted Consultant Checking is active now, just click "Draft." If you find out later that the AI-Assisted Consultant Checking is being used, update it in Cord Field.
-
-Note: The "Milestone achieved" chip refers specifically to that phase of the project, and we also set it at the start of a project as something planned for the next three years.
 
 ### Error when confirming Change to Plan if one or more engagements are in Discussing Suspension or Discussing Termination status:
 
