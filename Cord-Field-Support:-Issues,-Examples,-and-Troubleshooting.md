@@ -237,16 +237,18 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
 ## 2.4 Language Management
 
 ### Requests for any change to a language (population, name, sensitivity, etc.)
-  * All requests should be directed to the Language Resource Coordinator, [Roger Hanggi](https://seedcompany.slack.com/team/U03EN4ZRFRV); the Field Operations Program Manager, [Tonia Berthiaume](https://seedcompany.slack.com/team/UMFMV4YUQ), may be contacted if the LRC is unavailable.
+  * Language modifications or additions should be submitted using the DOMO [CF Language Request Form](https://seedcompany.domo.com/kpis/details/1803570710). Users may also be directed to the [Language Profile](https://seedcompany.domo.com/page/242157049) Dashboard, also available in DOMO, for research before submitting their request. 
+  * [Justin Stanford](https://seedcompany.slack.com/archives/D063NHBED62), the current language specialist, may be contacted for complex language questions or issues.
 
 ### Language Profile Page
 
 ![Language Profile Home](https://github.com/user-attachments/assets/e9d2e80c-c65b-4acf-adc9-a647b816bcf9)
 
-  * Roger has created a page in DOMO called [Language Profile](https://seedcompany.domo.com/page/242157049) under the Field Operations page. On this page, users of Cord Field can use a Google form to request changes to existing languages in Cord or to suggest additions for languages that are not yet in the system. The [Language Profile](https://seedcompany.domo.com/page/242157049) page also includes a [Video Tutorial](https://seedcompany.sharepoint.com/:v:/s/FieldOpsServices/EfUA6ftqTO1Ankp96LCGOiwBt0HFAhf2OQqifH0M68teTg?e=7pV4Cg) for users who need help or more information on how to submit a request.
-    * The process begins by selecting the desired language in the language profile. Next, click the “Change Cord Field Language” link in the top right corner of the page. This will open a Google Form for you to complete. In the form, select the option to “Change Information about an Existing Cord Field Language.” Once submitted, Roger will be notified of the language request, and you will receive automatic updates about the progress of your request. Additionally, this information will be archived for future reference if needed. 
+  * Roger has created a page in DOMO called [Language Profile](https://seedcompany.domo.com/page/242157049) under the Field Operations page. On this page, users of Cord Field can use a DOMO form to request changes to existing languages in Cord or to suggest additions for languages that are not yet in the system. The [Language Profile](https://seedcompany.domo.com/page/242157049) page also includes a [Video Tutorial](https://vimeo.com/1097558271/8a27ff49b6) for users who need help or more information on how to submit a request.
+    * The process begins by selecting either 'Modify' or 'Add' from the "Requested Action" drop-down menu on the form. Then, the user must search for the existing language, ensuring the language code matches the one to be modified or added. Next, the user should complete all required fields for additions or the optional fields for modifications. It is also advisable to include a brief explanation of the requested change. After submitting, a Zendesk ticket will be generated and added to the Cord Field queue.
 
-![Cord Language Request Form](https://github.com/user-attachments/assets/84064a4f-65d4-4366-acc0-70a24589b16a)
+<img width="583" height="571" alt="CF Language Request Form" src="https://github.com/user-attachments/assets/98a2cafd-5d42-4a59-bf11-0a2a47e8eca6" />
+
 
 ### Language data flow from Cord Field to Progress Bible to Rev79:
   * On a monthly basis, ProgressBible queries Seed Company (SC) APIs and updates ProgressBible data about projects and engagements. In turn, ProgressBible shares the data it has received from SC to update Rev79. 
