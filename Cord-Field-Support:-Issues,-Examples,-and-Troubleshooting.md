@@ -330,9 +330,12 @@ Interns in the external Internship Program do not need to sign the prudence prot
 ## 3.1 New User | Role Change
 
 ### Requests for adding a new user to the system or assigning a new role to an existing user:
-  * The agent must confirm with the user's HR Business Partner and Manager/Supervisor that the Prudence Protocol has been acknowledged in ADP and that the user is approved for the role in Cord.
-  * In the meantime, the new user should register for a Cord Field account. This will allow them to log in, but they will not be able to view or edit any information until the appropriate role(s) have been assigned.
-  * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
+
+* This is the process for adding a new user to Cord Field:
+  * First, the Agent must ask the user to register for an account at cordfield.com.
+  * In the meantime, the Agent must confirm with the user's specific HR Business Partner that the Prudence Protocol has been acknowledged in ADP and that the user is approved for the role in Cord. It is a good practice to involve the user's supervisor to confirm the role required in Cord.
+    * Alternatively, if clarification is needed, the Agent can review other similar users and their permissions or, as a last resort, consult with managers, the C-suite, and the Software Development Director for guidance.
+    * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
 
 ### General permissions: 
   * Certain users need general access to projects but do not necessarily need to become team members; in those situations, the "Leadership" role might be granted. 
