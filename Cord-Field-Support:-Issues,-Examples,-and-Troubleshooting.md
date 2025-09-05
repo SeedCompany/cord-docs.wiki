@@ -15,7 +15,7 @@ This page functions as a guide to various production support issues. It is organ
 
   * Consider the difference between project-specific and global permissions.
     * For global permissions, ask a developer for an updated version of the permissions file from the API policies.  
-  * If there is still uncertainty, contact the Product Owner for further clarification.
+  * If there is still uncertainty, contact the Software Development Director for further clarification.
 
 ## 1.3 Data Issues
 
