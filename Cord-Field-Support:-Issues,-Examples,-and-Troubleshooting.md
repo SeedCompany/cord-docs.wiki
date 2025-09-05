@@ -74,12 +74,12 @@ This page functions as a guide to various production support issues. It is organ
 ## 2.1 Project Team Management
 
 ### Requests to temporarily add Consultant roles to people's profiles:
-  * It is common practice to have other Seed Company Staff assigned for a limited period of time to review and endorse projects when the project's Consultant is unavailable.
+  * Within the Field teams, it is not unusual for other Seed Company Staff to be temporarily assigned to review and endorse projects when the project's Consultant is unavailable.
     * The agent can add the requested role, but it is advised to keep track of the change to remove the role when no longer needed.
 
 ## 2.2 PnP Issues
 
- * After the implementation of the PnP extraction validation feature, Cord Field will now indicate any data issues with the PnP, addressing most common user problems. For a list of validation errors and their respective troubleshooting steps, please visit the [PnP Extraction Validation page](https://github.com/SeedCompany/cord-docs/wiki/PnP-Extraction-Validation:-Errors-and-Troubleshooting-Steps).
+ * After the implementation of the PnP extraction validation feature, Cord Field will now indicate any data issues with the PnP, addressing the most common user problems. For a list of validation errors and their respective troubleshooting steps, please visit the [PnP Extraction Validation page](https://github.com/SeedCompany/cord-docs/wiki/PnP-Extraction-Validation:-Errors-and-Troubleshooting-Steps).
 
 ### New Columns M, N, and R
 
@@ -94,8 +94,10 @@ This page functions as a guide to various production support issues. It is organ
     * Column R is similar to Column S. However, while Column S reflects the actual number of verses in that row, Column R represents the VE equivalent of Column S. Column R (VE) is the foundation for the entire PnP. In previous versions, this VE in Column R was not displayed, which led to some confusion for FPMs. With the introduction of the new Column R, FPMs can now better understand the distinction between actual verses and verse equivalents (VE).
 
 ### Requests to use alternate PnP Step Headers:
-  * This is currently not approved, which may result in data extraction failures for both the Planning and Progress PnPs. However, FOLT is discussing potential solutions for this issue.
+  * This is currently approved with limitations, as some alternate step names have been mapped and integrated into the accepted names in Cord Field. However, the system will still only display the approved names, matching any alternate names to their corresponding approved versions. 
+    * Using non-approved names can still lead to data extraction failures for both the Planning and Progress PnPs.
     * Some teams have found it helpful to use separate PnP files during the translation process. One version of the PnP includes the different step names used by and discussed with the partner who requested alternate steps and is kept for reference to document the translation process they are following. The other version, prepared by the Project Manager, includes standard step headers and is uploaded to Cord Field. The two versions are identical except for the different headers.
+      * Although the new accepted step names in Cord are in place, this practive may still be advisable, when possible, to completeluy avoid errors.
 
 ### Questions about the percentages under the PnP step headers:
   * Although the headers should correspond to the step names in Cord Field, percentages may be updated to reflect different processes by field partners.
