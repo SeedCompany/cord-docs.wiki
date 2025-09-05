@@ -96,16 +96,15 @@ This page functions as a guide to various production support issues. It is organ
 ### Requests to use alternate PnP Step Headers:
   * This is currently approved with limitations, as some alternate step names have been mapped and integrated into the accepted names in Cord Field. However, the system will still only display the approved names, matching any alternate names to their corresponding approved versions. 
     * Using non-approved names can still lead to data extraction failures for both the Planning and Progress PnPs.
-    * Some teams have found it helpful to use separate PnP files during the translation process. One version of the PnP includes the different step names used by and discussed with the partner who requested alternate steps and is kept for reference to document the translation process they are following. The other version, prepared by the Project Manager, includes standard step headers and is uploaded to Cord Field. The two versions are identical except for the different headers.
-      * Although the new accepted step names in Cord are in place, this practive may still be advisable, when possible, to completeluy avoid errors.
+    * Some teams find it useful to employ separate PnP files during translation. One version contains the step names discussed with the partner who requested different steps, serving as a reference to document their translation process. The other version, created by the Project Manager, features standard step headers and is uploaded to Cord Field. These two versions are identical except for the differing headers.
+      * Although the new accepted step names in Cord are established, it might still be helpful to adopt this practice whenever possible to entirely prevent errors.
 
 ### Questions about the percentages under the PnP step headers:
-  * Although the headers should correspond to the step names in Cord Field, percentages may be updated to reflect different processes by field partners.
-    * The percentages are not directly imported into Cord Field, but they are taken into account with the PnP's cumulative summary percentages. 
+  * Although the headers should match the step names in Cord Field, the percentages might be revised to reflect different processes used by field partners. The percentages are not directly imported into Cord Field; instead, they are incorporated into the PnP's cumulative summary percentages. 
 
 ### PnP is not being uploaded/figures are not being imported:
   * Ensure the uploaded file is the correct PnP for the project and quarter.
-  * Check if the file is not a spreadsheet type other than a PnP.
+  * Confirm that the file is not a different type of spreadsheet other than a PnP.
 
 ### Cumulative progress is not updating correctly:
   * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells:  
