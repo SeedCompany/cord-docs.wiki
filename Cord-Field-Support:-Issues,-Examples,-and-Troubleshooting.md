@@ -201,9 +201,12 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
 
 <img width="1485" alt="Story Variants" src="https://github.com/user-attachments/assets/5066346c-e344-4849-ac20-840db875d0c2" />
 
-    * For Project Managers, notifications are linked to the Field Operations section. If the Story and Team News sections for the Field Operations box are completed, they should not receive any notifications. 
-    * FPMs can edit other sections, including the Partner section. However, they will only receive notifications for the Field Operations section if no data has been entered.
-    * Translation variant: the translation variant box is used when a partner shares a story in their local language, allowing the FPM to translate it into English.
+
+* For Project Managers, notifications are linked to the Field Operations section. If the Story and Team News sections for the Field Operations box are completed, they should not receive any notifications. 
+
+* FPMs can edit other sections, including the Partner section. However, they will only receive notifications for the Field Operations section if no data has been entered.
+
+* Translation variant: the translation variant box is used when a partner shares a story in their local language, allowing the FPM to translate it into English.
 
 ### Requests to revive projects from the "Did Not Develop" status to an active state (In Development, Active):
   * If a project naturally reaches a "Did Not Develop" stage, no modifications should be made for historical accuracy. Projects labeled as "Did Not Develop" should stay that way. 
