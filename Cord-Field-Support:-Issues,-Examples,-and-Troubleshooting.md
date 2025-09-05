@@ -223,6 +223,8 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
 
 ## 2.3.1 Internship | Engagement Management
 
+Interns in the external Internship Program do not need to sign the prudence protocol, as they will not access Cord Field. 
+
 ### Requests to add Consultant, Mentor, or other roles to Interns:
   * This is a standard procedure as interns advance in their training. The request can be approved after confirming with Tonia Berthiaume, the Field Operations Program Manager, or Abby Roberts, the Field Operations Services Director.
     * In case of security concerns, please note that interns in Cord have already undergone vetting and have access to their project data. If they gain access to CORD, they will only be able to access authorized information.
@@ -237,11 +239,11 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
   * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
 
 ### Requests for changes to the intern's information in the engagement section:
-  * For interns in the Internship Program (external), the Interns do not need to sign the prudence protocol, as they will not access Cord Field, so the Agent may proceed with the change.
-    * For reference, the FPM/RD manages the internship, and the Regional Team manages the project.
+  * Internships are managed by the FPM or RD, and the Regional Team oversees the project, so these members can proceed with the changes.
+    * If the team cannot make the updates, the agent may contact the developers for debugging.
 
 ### Requests to update or change the intern's surname:
-  * If the FPM/RD wants to update the intern's surname, they are authorized to do so. It is recommended to document the change with a brief note (1-3 sentences) on a Notes card for future reference/management.
+  * If the FPM/RD needs to update the intern's surname, they are permitted to do so. It is advisable to record the change with a brief note (1-3 sentences) on a Notes card for future reference or management.
 
 ### Requests to update project's sensitivity: see Language Management section
 
@@ -255,7 +257,8 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
 
 ![Language Profile Home](https://github.com/user-attachments/assets/e9d2e80c-c65b-4acf-adc9-a647b816bcf9)
 
-  * Roger has created a page in DOMO called [Language Profile](https://seedcompany.domo.com/page/242157049) under the Field Operations page. On this page, users of Cord Field can use a [DOMO form](https://seedcompany.domo.com/kpis/details/1803570710) to request changes to existing languages in Cord or to suggest additions for languages that are not yet in the system. The [Language Profile](https://seedcompany.domo.com/page/242157049) page also includes a [Video Tutorial](https://vimeo.com/1097558271/8a27ff49b6) for users who need help or more information on how to submit a request.
+  * The [Language Profile](https://seedcompany.domo.com/page/242157049) is a dashboard in DOMO, created by Roger Hanggi, and found under the Field Operations page. 
+  * On this page, Cord Field users can utilize a [DOMO form](https://seedcompany.domo.com/kpis/details/1803570710) to request modifications to existing languages in Cord or the addition of languages that are not yet in the system. The [Language Profile](https://seedcompany.domo.com/page/242157049) page also includes a [Video Tutorial](https://vimeo.com/1097558271/8a27ff49b6) for users who need help or more information on how to use the page or submit a request.
     * The process begins by selecting either 'Modify' or 'Add' from the "Requested Action" drop-down menu on the form. Then, the user must search for the existing language, ensuring the language code matches the one to be modified or added. Next, the user should complete all required fields for additions or the optional fields for modifications. It is also advisable to include a brief explanation of the requested change. After submitting, a Zendesk ticket will be generated and added to the Cord Field queue.
 
 <img width="583" height="571" alt="CF Language Request Form" src="https://github.com/user-attachments/assets/98a2cafd-5d42-4a59-bf11-0a2a47e8eca6" />
@@ -274,10 +277,11 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
     * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
   * If the Project is "Active", "Suspended", etc. (not In Development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
       * We want to keep the history that they were included in the project originally.
+  * We plan to introduce a "transfer" feature in the future to move a language between projects. This addition could impact this troubleshooting step, requiring a revision once the feature is implemented.
 
 ### User unable to change/update the status of a Language Engagement (e.g., from "In Development" to "Discussing Change to Plan"):
-  * It is possible that the engagement was added after the Project started but did not have the status overridden to "Active."
-  * We can override the Engagement status after checking the User's permissions and confirming the impossibility of a seamless workflow path.
+  * The engagement might have been added after the project began but without updating its status to "Active."
+    * The Agent can change the Engagement status only after verifying the User's permissions and ensuring a smooth workflow is not possible.
 
 ## 2.5 Partner Management
 
