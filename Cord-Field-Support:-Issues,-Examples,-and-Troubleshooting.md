@@ -175,6 +175,10 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
   5. Once you're there, click on the "Media" step in the sidebar on the right.
   6. To access the images, click on the drop-down arrow located on the right side of each variant box (Investor Communications, Field Operations, etc.).
 
+### Budget Card dates not matching the Memorandum of Understanding (MOU) dates:
+  * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
+  * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
+
 ### Requests to upload more photos to reports:
   * At this time, users can only upload one photo in the quarterly report section. Additional photos can be uploaded to a photos folder in the files card.
 
@@ -209,7 +213,8 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
 
 * Translation variant: the translation variant box is used when a partner shares a story in their local language, allowing the FPM to translate it into English.
 
-### Requests to revive projects from the "Did Not Develop" status to an active state (In Development, Active):
+### Requests to move projects from Did Not Develop to In Development (Early Conversations, Pending Concept Approval, etc.):
+
   * If a project naturally reaches a "Did Not Develop" stage, no modifications should be made for historical accuracy. Projects labeled as "Did Not Develop" should stay that way. 
     * If a project that was not initially developed with that language (or languages) later develops using it, the project manager should create a new project.
       * Since Cord requires each project name to be unique, the FPM will need to modify the name—many people add labels like "Did Not Develop", "DND", or similar. The FPM may consult their Regional Director for the recommended approach.
@@ -223,7 +228,7 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
 
 ## 2.3.1 Internship | Engagement Management
 
-Interns in the external Internship Program do not need to sign the prudence protocol, as they will not access Cord Field. 
+Interns in the external internship program do not need to sign the prudence protocol, as they will not access Cord Field. 
 
 ### Requests to add Consultant, Mentor, or other roles to Interns:
   * This is a standard procedure as interns advance in their training. The request can be approved after confirming with Tonia Berthiaume, the Field Operations Program Manager, or Abby Roberts, the Field Operations Services Director.
@@ -233,10 +238,6 @@ Interns in the external Internship Program do not need to sign the prudence prot
   * A feature has been added to prevent the project from moving forward from "early conversations" without an engagement. Therefore, we should no longer get requests like this from users.
     * For Cohorts, the team might need to include an Intern Engagement in an Active project. The agent can do this by clicking the "plus" icon on the internship's page.
       * Please consult with the Financial team on the project before making the requested addition.
-
-### Budget Card dates not matching the Memorandum of Understanding (MOU) dates:
-  * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
-  * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
 
 ### Requests for changes to the intern's information in the engagement section:
   * Internships are managed by the FPM or RD, and the Regional Team oversees the project, so these members can proceed with the changes.
@@ -265,45 +266,52 @@ Interns in the external Internship Program do not need to sign the prudence prot
 
 
 ### Language data flow from Cord Field to Progress Bible to Rev79:
+
   * On a monthly basis, ProgressBible queries Seed Company (SC) APIs and updates ProgressBible data about projects and engagements. In turn, ProgressBible shares the data it has received from SC to update Rev79. 
     * Jeff Webster's understanding is that neither Seed Company nor Seed Company staff are able to directly update Rev79 data. This means that we first need to ensure that the correct data, based on Cord Field, is made available to ProgressBible through our APIs.
     * Language engagement data in Rev79 comes from both direct entry in Rev79 and from Progress Bible. Seed Company data goes from Cord Field to Progress Bible and then to Rev79.  If something is incorrect regarding an SC engagement in Rev79, that needs to be corrected in Cord. Seed Company does not edit engagement info directly in Rev79 but in Cord Field.
 
 ### Language Names in Cord:
+
   * The strict Seed Company rule is that any language with a sensitivity level of medium or high must have and use a SC name (pseudonym) that is different from the actual/official language name. 
 
 ### Removing a language from projects:
+
   * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
-    * We change the project back to "In Development" and have the Project Manager remove the Language Engagement.
-  * If the Project is "Active", "Suspended", etc. (not In Development), we do not Delete/Remote Engagements; the Engagement can be "Completed" or "Terminated" if it is no longer part of the project; 
+    * We may remove the language from the project after consulting with the language specialist and notifying the relevant stakeholders.
+  * If the Project is "Active", "Suspended", etc. (not In Development), we do not Delete/Remote Engagements; the Engagement can be "Terminated" if it is no longer part of the project; 
       * We want to keep the history that they were included in the project originally.
   * We plan to introduce a "transfer" feature in the future to move a language between projects. This addition could impact this troubleshooting step, requiring a revision once the feature is implemented.
 
-### User unable to change/update the status of a Language Engagement (e.g., from "In Development" to "Discussing Change to Plan"):
+### User unable to change/update the status of a Language Engagement from In Development to Active (such as "Active, "Discussing Change to Plan", etc):
+
   * The engagement might have been added after the project began but without updating its status to "Active."
     * The Agent can change the Engagement status only after verifying the User's permissions and ensuring a smooth workflow is not possible.
 
 ## 2.5 Partner Management
 
-### FPM is unable to remove the Primary Partner:
-  * Users must add a new primary partner before removing the existing one.
+### FPM is unable to remove the Primary Partner or deselect managing partnership option:
 
-### FPM cannot deselect managing partnership option:
-  * If a project has only one Managing Partner, removing the managing partnership affects the Financial Reporting Frequency, which is not allowed for FPMs. In this situation, the user is unable to proceed with this action and must add an additional managing partner first.
+  * If a project has only one Managing Partner, users must add a new primary partner before removing the existing one or deselecting the managing partnership option.
+    * Removing a managing partnership impacts the Financial Reporting Frequency, which is not permitted for FPMs. That's why the FPM must first add an additional managing partner.
 
 ### Request for a new Partner to be added to Cord Field:
+
   * Must go through the Director of Financial Services ([Bety Garcia](https://seedcompany.slack.com/archives/D0686UFPC3T)) or other Controller in Cord.
     * In the event that none of the Controllers are available, the agent may contact a Lead Financial Analyst.
 
-### The Financial Reports card does not display monthly or quarterly records | users cannot upload financial reports. 
+### The Financial Reports card does not display monthly or quarterly records | users cannot upload financial reports:
+ 
   * User must check the managing partnerships under the Partnerships card and ensure that the "Financial Reporting Frequency" prompt has been selected for Monthly or Quarterly.
 
 ### Requests for changes to reporting type/frequency:
+
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project.
 
 ## 2.6 Other
 
 ### Requests to update the Field Budget amounts:
+
    * The Field Project Manager works alongside the Financial Analyst to develop a budget during project development. Once the project and budget have been approved and the project is Active, the budget must go through a Change Request to be updated. To maintain financial oversite, the Financial Analyst is the only person who can update the budget.
 
 ### Universal Budget Template (UBT) Issues:
