@@ -330,17 +330,19 @@ Interns in the external internship program do not need to sign the prudence prot
 ## 2.7 Domo Issues
 
 ### Issues unrelated to Cord: 
-  * Users who encounter DOMO issues unrelated to Cord Field should contact the Data Strategy Manager, [Joe Reynolds](https://seedcompany.slack.com/team/UJN6Z0ZDE), or the Data Architect and Analyst, [Ken Jones](https://seedcompany.slack.com/team/U2999UYGG).
+
+  * Users who encounter DOMO issues unrelated to Cord Field should contact the Data Analytics Manager, [Lori Gross](https://seedcompany.slack.com/archives/D06C5F431FV), or the Data Architect and Analyst, [Ken Jones](https://seedcompany.slack.com/team/U2999UYGG).
   * We can also redirect tickets to the DOMO queue.
 
 ### The project is appearing in the outdated list in Domo/After uploading the Progress Report, DOMO continues to flag the project as "Outdated":
+
   * It's possible that the date difference between the PnP Year & Quarter and Fiscal Year & Quarter of the current date is greater than 45 days.
   * When the uploaded PnP Year & Quarter date is 45 days older than the Fiscal Year & quarter of the current date, DOMO should label the project as "Outdated."
   * Once the quarterly PnP progress report for the current quarter is uploaded, it should automatically update downstream, and DOMO will remove the 'outdated' status.
     * After uploading the PnP to Cord, it may take 4-8 hours for the changes to be reflected in DOMO.
 
-### Domo Alert triggered: Invalid project status and engagement status combination.
-  * We must inform the FPM about the alert and request changes to the engagement status. If necessary, we may use our Admin to override the status after consulting the Product Manager.
+### Domo Alert triggered: Invalid project status and engagement status combination:
+  * We need to notify the FPM about the alert and ask for a change in the engagement status. If needed, the Agent can override the status after consulting with the Project Manager.
 
 # 3. Admin
 
@@ -355,29 +357,35 @@ Interns in the external internship program do not need to sign the prudence prot
     * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
 
 ### General permissions: 
+
   * Certain users need general access to projects but do not necessarily need to become team members; in those situations, the "Leadership" role might be granted. 
     * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
     * Check with Product Owners for individual cases. 
 
 ### Project-related requests: 
+
   * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Project Manager or Regional Director.
 
-### Contractors Access to Cord:
-  * Contractors are granted access to Cord Field only after they have an active contract with Seed Company, which includes signing an NDA.
+### Contractors' Access to Cord:
+
+  * Contractors are granted access to Cord Field only after they have an active contract with Seed Company, which includes signing a non-disclosure agreement (NDA).
     * Currently, we do not require contractors to sign the Prudence Protocol.
 
 # 4. Other
 
 ### Questions about project workflow and status changes:
-  * We can direct users to the workflow and the workflow diagram on our wiki page ([link](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)) or the resources in SharePoint ([link](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98D4144D-0C23-4738-9FEC-AE83558D2DA8%7D&amp=&file=FLD%20Cord%20Field%203%20Checklist%20for%20FPMs%202023-04.docx&action=default&mobileredirect=true)).
+
+  * We can direct users to the workflow diagram in Cord Field ([link](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)) or the resources in SharePoint ([link](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98D4144D-0C23-4738-9FEC-AE83558D2DA8%7D&amp=&file=FLD%20Cord%20Field%203%20Checklist%20for%20FPMs%202023-04.docx&action=default&mobileredirect=true)).
 
 <img width="1496" alt="WorkflowUI" src="https://github.com/user-attachments/assets/f12e164f-5b2c-4f7b-90db-d6ba7c7da91d" />
 
 ### Training site requests (Cord Field Training):
+
   * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact the Field Training Manager, Mike McCord, or the Field Operations Services Director, Abby Roberts.
   * For system issues, the agent may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
   
 ### Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
+
   * Field Partners will eventually gain direct access to Cord Field, allowing them to update the status of their projects in the system. The "Field Partner" tab will enable them to enter data into Cord Field, while the "Field Operations" tab will provide Project Managers the opportunity to review and correct the updates made by the Partners.
  
 ### Questions about missing folders or standard folders in the Files card:
