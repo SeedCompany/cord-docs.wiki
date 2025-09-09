@@ -94,19 +94,23 @@ This page functions as a guide to various production support issues. It is organ
     * Column R is similar to Column S. However, while Column S reflects the actual number of verses in that row, Column R represents the VE equivalent of Column S. Column R (VE) is the foundation for the entire PnP. In previous versions, this VE in Column R was not displayed, which led to some confusion for FPMs. With the introduction of the new Column R, FPMs can now better understand the distinction between actual verses and verse equivalents (VE).
 
 ### Requests to use alternate PnP Step Headers:
+
   * This is currently approved with limitations, as some alternate step names have been mapped and integrated into the accepted names in Cord Field. However, the system will still only display the approved names, matching any alternate names to their corresponding approved versions. 
     * Using non-approved names can still lead to data extraction failures for both the Planning and Progress PnPs.
     * Some teams find it useful to employ separate PnP files during translation. One version contains the step names discussed with the partner who requested different steps, serving as a reference to document their translation process. The other version, created by the Project Manager, features standard step headers and is uploaded to Cord Field. These two versions are identical except for the differing headers.
       * Although the new accepted step names in Cord are established, it might still be helpful to adopt this practice whenever possible to entirely prevent errors.
 
 ### Questions about the percentages under the PnP step headers:
+
   * Although the headers should match the step names in Cord Field, the percentages might be revised to reflect different processes used by field partners. The percentages are not directly imported into Cord Field; instead, they are incorporated into the PnP's cumulative summary percentages. 
 
 ### PnP is not being uploaded/figures are not being imported:
+
   * Ensure the uploaded file is the correct PnP for the project and quarter.
   * Confirm that the file is not a different type of spreadsheet other than a PnP.
 
 ### Cumulative progress is not updating correctly:
+
   * Check columns AN/AO/AP for the quarter and year to verify if data has been calculated and entered into the cumulative progress Excel cells:  
 
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
@@ -116,11 +120,13 @@ This page functions as a guide to various production support issues. It is organ
 * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
 
 ### User is unable to select the correct reporting quarter:
+
   * There is a five-year time limit on the MOU dates in the PnP. This limitation may be in place to align with business requirements. If a user sets the project MOU dates beyond this five-year limit, they might be unable to select the last reporting quarter in the Progress tab. Instead, they will only see options such as "On track" or "Completed." Additionally, there may be discrepancies between the MOU dates in the Planning tab and those in Cord Field, and these should be corrected. Once the dates in the PnP and Cord are aligned, the issue with selecting the reporting quarter should be resolved.
 
 <img width="222" alt="Screenshot 2024-12-10 at 08 09 54" src="https://github.com/user-attachments/assets/99127ed5-dd3f-44b1-ab7b-2a1af0056874"> <img width="399" alt="Screenshot 2024-12-10 at 08 07 43" src="https://github.com/user-attachments/assets/b11e9984-f755-4b11-a1b9-4d68a48f7825">
 
 ### Progress detail is not updating when the user uploads the progress report for the quarter:
+
   * Check to ensure step headers are correct in planning and progress sheets.
   * Make sure the PnP project date range in the Excel file matches the actual project beginning and end dates.
   * Make sure the Reporting Quarter selected in the PnP progress sheet matches the Quarter you are uploading the file for.
@@ -128,10 +134,12 @@ This page functions as a guide to various production support issues. It is organ
   * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
 
 ### Scripture Goal showing up as unspecified (e.g., Isa 34/1292 vs Isa 10:1-34):
+
   * Check the PnP planning sheet to verify that a valid scripture reference was entered in the "My notes" column.
   * If not, the user must delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet.
 
 ### Empty Goals and/or Progress or Step(s) not planned for a particular Goal/Book:
+
   * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
     * Verify the spreadsheet version listed on the right side of the header with the project name. It is recommended to use the most recent version available in the [Field Operations Library](https://seedcompany.sharepoint.com/sites/FieldLibrary/SitePages/Field-Operations-Library.aspx) to avoid parsing errors caused by row or column mismatches.
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or the latest approved alternative name, to ensure proper parsing.
@@ -178,6 +186,10 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
 ### Budget Card dates not matching the Memorandum of Understanding (MOU) dates:
   * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
   * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
+
+### Requests to update the Field Budget amounts:
+
+   * The Field Project Manager works alongside the Financial Analyst to develop a budget during project development. Once the project and budget have been approved and the project is Active, the budget must go through a Change Request to be updated. To maintain financial oversite, the Financial Analyst is the only person who can update the budget.
 
 ### Requests to upload more photos to reports:
   * At this time, users can only upload one photo in the quarterly report section. Additional photos can be uploaded to a photos folder in the files card.
@@ -310,11 +322,8 @@ Interns in the external internship program do not need to sign the prudence prot
 
 ## 2.6 Other
 
-### Requests to update the Field Budget amounts:
-
-   * The Field Project Manager works alongside the Financial Analyst to develop a budget during project development. Once the project and budget have been approved and the project is Active, the budget must go through a Change Request to be updated. To maintain financial oversite, the Financial Analyst is the only person who can update the budget.
-
 ### Universal Budget Template (UBT) Issues:
+
    * For issues with the UBT not related to Cord Field, users must contact Financial Services, which manages the UBT spreadsheet. 
      * Project Managers can obtain the most recent UBT by contacting their Financial Analysts, reaching out to Financial Services, or downloading the UBT directly from the [Field Library](https://seedcompany.sharepoint.com/:x:/r/sites/FinancialServices/Shared%20Documents/FSG%20Forms%20%26%20SOPs/Proposal%20Forms%20%26%20MOUs/Budget/UBT/Universal%20Budget%20Template%20-%20v3.5.4_7Aug2023.xlsb?d=w7f2b0759c98443c69f81517a4d85bc34&csf=1&web=1&e=e4mgaL).
 
