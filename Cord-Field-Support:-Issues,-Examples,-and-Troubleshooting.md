@@ -375,20 +375,21 @@ Interns in the external internship program do not need to sign the prudence prot
 
 ### Questions about project workflow and status changes:
 
-  * We can direct users to the workflow diagram in Cord Field ([link](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)) or the resources in SharePoint ([link](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98D4144D-0C23-4738-9FEC-AE83558D2DA8%7D&amp=&file=FLD%20Cord%20Field%203%20Checklist%20for%20FPMs%202023-04.docx&action=default&mobileredirect=true)).
+  * We can direct users to the workflow diagram in Cord Field ([[link](https://github.com/SeedCompany/cord-docs/wiki/Workflow-%7C-Project)](https://cordfield.com/projects/workflow)) or the resources in SharePoint ([link](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98D4144D-0C23-4738-9FEC-AE83558D2DA8%7D&amp=&file=FLD%20Cord%20Field%203%20Checklist%20for%20FPMs%202023-04.docx&action=default&mobileredirect=true)).
 
 <img width="1496" alt="WorkflowUI" src="https://github.com/user-attachments/assets/f12e164f-5b2c-4f7b-90db-d6ba7c7da91d" />
 
 ### Training site requests (Cord Field Training):
 
-  * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact the Field Training Manager, Mike McCord, or the Field Operations Services Director, Abby Roberts.
+  * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact the Field Operations Services Director, [Abby Robert](https://seedcompany.slack.com/archives/D05TSNKA35F)s.
   * For system issues, the agent may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
   
 ### Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
 
-  * Field Partners will eventually gain direct access to Cord Field, allowing them to update the status of their projects in the system. The "Field Partner" tab will enable them to enter data into Cord Field, while the "Field Operations" tab will provide Project Managers the opportunity to review and correct the updates made by the Partners.
+  * Field Partners may in the future gain direct access to Cord Field, enabling them to update the status of their projects in the system. The "Field Partner" tab will allow them to input data into Cord Field, while the "Field Operations" tab will give Project Managers the chance to review and correct the updates made by the Partners.
  
 ### Questions about missing folders or standard folders in the Files card:
+
   * Some users may wonder about missing folders in the Files card, specifically whether we have standardized folders or what happened to the folders that were previously available.
     * When a project is created, Cord automatically generates the following folders in the Files card:
       * Approval Documents 
