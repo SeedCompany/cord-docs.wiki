@@ -133,7 +133,7 @@ This page functions as a guide to various production support issues. It is organ
 
 ### Empty Goals and/or Progress or Step(s) not planned for a particular Goal/Book:
   * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
-    * Check the version of the spreadsheet (found on the right of the header that contains the project name); it must be from 2020 or later or it will likely not parse correctly due to row/column mismatches.
+    * Verify the spreadsheet version listed on the right side of the header with the project name. It is recommended to use the most recent version available in the [Field Operations Library](https://seedcompany.sharepoint.com/sites/FieldLibrary/SitePages/Field-Operations-Library.aspx) to avoid parsing errors caused by row or column mismatches.
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or the latest approved alternative name, to ensure proper parsing.
     * Download the original PnP Planning spreadsheet and then re-upload it
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
