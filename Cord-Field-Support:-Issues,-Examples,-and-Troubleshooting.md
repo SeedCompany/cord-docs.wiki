@@ -386,7 +386,7 @@ Interns in the external internship program do not need to sign the prudence prot
 
 ### Training site requests (Cord Field Training):
 
-  * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact the Field Operations Services Director, [Abby Robert](https://seedcompany.slack.com/archives/D05TSNKA35F)s.
+  * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact the Field Operations Services Director, [Abby Roberts](https://seedcompany.slack.com/archives/D05TSNKA35F).
   * For system issues, the agent may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
   
 ### Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
