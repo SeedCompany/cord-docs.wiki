@@ -309,7 +309,7 @@ Interns in the external internship program do not need to sign the prudence prot
 
 ### Request for a new Partner to be added to Cord Field:
 
-  * Must go through the Director of Financial Services ([Bety Garcia](https://seedcompany.slack.com/archives/D0686UFPC3T)) or other Controller in Cord.
+  * Must go through the Director of Financial Services, [Bety Garcia](https://seedcompany.slack.com/archives/D0686UFPC3T), or other Controller in Cord.
     * In the event that none of the Controllers are available, the agent may contact a Lead Financial Analyst.
 
 ### The Financial Reports card does not display monthly or quarterly records | users cannot upload financial reports:
