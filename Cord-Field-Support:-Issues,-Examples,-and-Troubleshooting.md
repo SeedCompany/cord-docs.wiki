@@ -355,11 +355,11 @@ Interns in the external internship program do not need to sign the prudence prot
   * In the meantime, the Agent must confirm with the user's specific HR Business Partner (see list below) that the Prudence Protocol has been acknowledged in ADP and that the user is approved for the role in Cord. It is a good practice to involve the user's supervisor to confirm the role required in Cord.
     * Alternatively, if clarification is needed, the Agent can review other similar users and their permissions or, as a last resort, consult with managers, the C-suite, and the Software Development Director for guidance.
     * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
-* List of SC Groups along with their respective HR Business Partners:
-  * Development, Marketing & Communications, and Technology: **Kasan Boyd**
-  * Field Growth and Field Operations: **Sky Dsane**
-  * Finance & Translation Quality: **Cari Sury**
-  * Office of the President and People: **Kayla Spann**
+  * List of SC Groups along with their respective HR Business Partners:
+    * Development, Marketing & Communications, and Technology: **Kasan Boyd**
+    * Field Growth and Field Operations: **Sky Dsane**
+    * Finance & Translation Quality: **Cari Sury**
+    * Office of the President and People: **Kayla Spann**
 
 ### General permissions: 
 
