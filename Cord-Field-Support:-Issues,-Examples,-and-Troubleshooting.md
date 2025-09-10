@@ -287,6 +287,18 @@ Interns in the external internship program do not need to sign the prudence prot
 
   * The strict Seed Company rule is that any language with a sensitivity level of medium or high must have and use a SC name (pseudonym) that is different from the actual/official language name. 
 
+### Communication Regarding Name and Sensitivity Changes
+
+  * Any changes to the language name or sensitivity levels must be communicated to relevant See Company stakeholders, especially when a language is associated with an investor.
+    * Initially, the agent needs to inform Justin Stanford, the Language Specialist, about the change request for review and to verify the link between the language and an investor.
+    * The Language Specialist handles all communication.
+    * If the Language Specialist cannot communicate, the following individuals must be informed of the changes:
+      * Jason Cox
+      * David Thomas
+      * Lauren Kidd
+      * Bethan Mingle
+      * Jon Stariha
+
 ### Removing a language from projects:
 
   * If the language is "In Development", the Project Manager should be able to remove the Language Engagements; the Project Manager might not see the delete option (trash can icon) if the engagements are marked as "Did Not Develop"; 
