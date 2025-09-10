@@ -289,10 +289,9 @@ Interns in the external internship program do not need to sign the prudence prot
 
 ### Communication Regarding Name and Sensitivity Changes
 
-  * Any changes to the language name or sensitivity levels must be communicated to relevant See Company stakeholders, especially when a language is associated with an investor.
-    * Initially, the agent needs to inform Justin Stanford, the Language Specialist, about the change request for review and to verify the link between the language and an investor.
-    * The Language Specialist handles all communication.
-    * If the Language Specialist cannot communicate, the following individuals must be informed of the changes:
+  * Any changes to the language name or sensitivity levels must be communicated to relevant Seed Company stakeholders, especially when a language is associated with an investor.
+    * Initially, the agent must notify Justin Stanford, the Language Specialist, about the change request for review and to verify the connection between the language and an investor. The Language Specialist will then manage all further communication.
+    * If the Language Specialist is unable to communicate, the following individuals must be notified of the changes:
       * Jason Cox
       * David Thomas
       * Lauren Kidd
