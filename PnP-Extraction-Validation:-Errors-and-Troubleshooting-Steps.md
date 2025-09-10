@@ -1,4 +1,4 @@
-This page provides a guide to the new PnP extraction validation feature in Cord Field. After a quarterly progress report is uploaded to the Quarterly Reports card, Cord Field will log any errors identified during the extraction process. A red error icon will appear, showing a badge that indicates the number of errors found during the upload. Separate tabs will display the issues related to the "Planning" and "Progress" sections of your PnP.
+This page offers a guide to the new PnP extraction validation feature in Cord Field. After uploading the initial planning spreadsheet or a quarterly progress report to the Planning Spreadsheet card or the Quarterly Reports card, Cord Field will log any errors detected during the extraction process. A red error icon will appear, displaying a badge that shows the number of errors found during the upload. Separate tabs will present issues related to the "Planning" and "Progress" sections of your PnP.
 
 
 <img width="578" alt="PnP Validation 1" src="https://github.com/user-attachments/assets/623041ee-2ef8-447e-90d7-1cf679542b97">
