@@ -26,7 +26,7 @@ This page functions as a guide to various production support issues. It is organ
     * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
     * Check with Product Owners for individual cases. 
 
-## 1.2 Project-related questions and requests.
+## 1.2 Project-related questions and requests
 
 ### Adding users to specific projects: 
 
