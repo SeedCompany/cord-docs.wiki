@@ -24,8 +24,8 @@ This page functions as a guide to various production support issues. It is organ
 
   * Initially, the agent must confirm with the user's supervisor whether a change is necessary and understand the new permission requirements.       
   * After confirming this information, the agent can proceed to update the user's profile with the new role. 
-    * Depending on the user's needs, the previous roles may be retained or removed. 
     * If the suitable new role is unclear, the agent can compare other similar users and their permissions or, as a last resort, seek guidance from managers, the C-suite, and the Software Development Director.
+    * Depending on the user's needs, the previous roles may be retained or removed. 
 
 ### General permissions: 
 
