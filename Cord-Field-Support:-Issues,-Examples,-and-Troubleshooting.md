@@ -5,9 +5,9 @@ This page functions as a guide to various production support issues. It is organ
 
 # 1. Admin, Features, and General Questions
 
-## 1.1 New User | Role Change
+## 1.1 New Users
 
-### Requests for adding a new user to the system or assigning a new role to an existing user:
+### Requests for adding a new user to the system:
 
 * This is the process for adding a new user to Cord Field:
   * First, the Agent must ask the user to register for an account at cordfield.com.
@@ -19,6 +19,13 @@ This page functions as a guide to various production support issues. It is organ
     * Field Growth and Field Operations: **Sky Dsane**
     * Finance & Translation Quality: **Cari Sury**
     * Office of the President and People: **Kayla Spann**
+
+### Requests to assign a new role to an existing user:
+
+  * Initially, the agent must confirm with the user's supervisor whether a change is necessary and understand the new permission requirements.       
+  * After confirming this information, the agent can proceed to update the user's profile with the new role. 
+    * Depending on the user's needs, the previous roles may be retained or removed. 
+    * If the suitable new role is unclear, the agent can compare other similar users and their permissions or, as a last resort, seek guidance from managers, the C-suite, and the Software Development Director.
 
 ### General permissions: 
 
