@@ -10,9 +10,9 @@ This page functions as a guide to various production support issues. It is organ
 ### Requests for adding a new user to the system:
 
 * This is the process for adding a new user to Cord Field:
-  * First, the Agent must ask the user to register for an account at cordfield.com.
-  * In the meantime, the Agent must confirm with the user's specific HR Business Partner (see list below) that the Prudence Protocol has been acknowledged in ADP and that the user is approved for the role in Cord. It is a good practice to involve the user's supervisor to confirm the role required in Cord.
-    * Alternatively, if clarification is needed, the Agent can review other similar users and their permissions or, as a last resort, consult with managers, the C-suite, and the Software Development Director for guidance.
+  * First, the agent must ask the user to register for an account at cordfield.com.
+  * In the meantime, the agent must confirm with the user's specific HR Business Partner (see list below) that the Prudence Protocol has been acknowledged in ADP and that the user is approved for the role in Cord. It is a good practice to involve the user's supervisor to confirm the role required in Cord.
+    * Alternatively, if clarification is needed, the agent can review other similar users and their permissions or, as a last resort, consult with managers, the C-suite, and the Software Development Director for guidance.
     * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
   * List of SC Groups along with their respective HR Business Partners:
     * Development, Marketing & Communications, and Technology: **Kasan Boyd**
@@ -280,7 +280,7 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
   * When creating a project in Cord, the sensitivity level is set to "High" by default. However, once an engagement is added, the project's sensitivity level will be updated to match the engagement's level.
 
 ### Requests to change or update the project's start and end dates:
-  * For projects _In Development_: Project managers should be able to update the start and end dates. If they are unable to do so, please contact the development team for debugging. In the meantime, Agents can use their admin privileges to update the dates.
+  * For projects _In Development_: Project managers should be able to update the start and end dates. If they are unable to do so, please contact the development team for debugging. In the meantime, agents can use their admin privileges to update the dates.
   * For _Active_ projects: any modifications to active projects must be handled through a Change to Plan. The FPM must contact the Financial Analyst for approval, as the FA is the member authorized to update the dates. If the FA is unavailable, a Lead Financial Analyst or Controller may proceed with the change. 
     * The agent can implement the change once they have received approval from the FA, provided neither they nor other financial members are available at that time.
 
@@ -383,7 +383,7 @@ Interns in the external internship program do not need to sign the prudence prot
 ### User unable to change/update the status of a Language Engagement from In Development to Active (such as "Active, "Discussing Change to Plan", etc):
 
   * The engagement might have been added after the project began but without updating its status to "Active."
-    * The Agent can change the Engagement status only after verifying the User's permissions and ensuring a smooth workflow is not possible.
+    * The agent can change the Engagement status only after verifying the User's permissions and ensuring a smooth workflow is not possible.
 
 ## 3.5 Partner Management
 
@@ -427,7 +427,7 @@ Interns in the external internship program do not need to sign the prudence prot
     * After uploading the PnP to Cord, it may take 4-8 hours for the changes to be reflected in DOMO.
 
 ### Domo Alert triggered: Invalid project status and engagement status combination:
-  * We need to notify the FPM about the alert and ask for a change in the engagement status. If needed, the Agent can override the status after consulting with the Project Manager.
+  * We need to notify the FPM about the alert and ask for a change in the engagement status. If needed, the agent can override the status after consulting with the Project Manager.
 
 
     
