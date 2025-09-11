@@ -26,7 +26,7 @@ This page functions as a guide to various production support issues. It is organ
     * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
     * Check with Product Owners for individual cases. 
 
-### Contractors' Access to Cord:
+### Contractors' access to Cord:
 
   * Contractors are granted access to Cord Field only after they have an active contract with Seed Company, which includes signing a non-disclosure agreement (NDA).
     * Currently, we do not require contractors to sign the Prudence Protocol.
