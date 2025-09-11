@@ -3,7 +3,7 @@ This page functions as a guide to various production support issues. It is organ
 <img width="1510" alt="Cord Projects Home 2" src="https://github.com/user-attachments/assets/624a0ee6-0816-46d4-9900-5cc80c627c28">
 
 
-# 1. Admin
+# 1. Admin, Features, and General Questions
 
 ## 1.1 New User | Role Change
 
@@ -26,14 +26,48 @@ This page functions as a guide to various production support issues. It is organ
     * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
     * Check with Product Owners for individual cases. 
 
-### Project-related requests: 
+## 1.2 Project-related questions and requests.
+
+### Adding users to specific projects: 
 
   * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Project Manager or Regional Director.
+
+### Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
+
+  * Field Partners may in the future gain direct access to Cord Field, enabling them to update the status of their projects in the system. The "Field Partner" tab will allow them to input data into Cord Field, while the "Field Operations" tab will give Project Managers the chance to review and correct the updates made by the Partners.
+ 
+### Questions about missing folders or standard folders in the Files card:
+
+  * Some users may wonder about missing folders in the Files card, specifically whether we have standardized folders or what happened to the folders that were previously available.
+    * When a project is created, Cord automatically generates the following folders in the Files card:
+      * Approval Documents 
+      * Consultant Reports 
+      * Field Correspondence 
+      * Photos
+    * If folders (or files) are missing, first check to see if they were accidentally moved to a different folder by looking through each one individually. If you find that they have been moved, you can easily drag and drop the folders or files within the "Files" card. Additionally, you can use the folder path at the top of the page to drag and drop folders and files as needed.
+      * If you determine that the folder or file is truly missing, consult with a developer to see if it can be restored.
+    * Users can add additional folders to the Files card by clicking the "Create Folder" icon located in the top right corner of the card. 
+    * Project Managers have the flexibility to rename folders to better meet the needs of their specific projects.
+
+### Questions about project workflow and status changes:
+
+  * We can direct users to the [workflow diagram](https://cordfield.com/projects/workflow) in Cord Field or the resources in SharePoint ([link](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98D4144D-0C23-4738-9FEC-AE83558D2DA8%7D&amp=&file=FLD%20Cord%20Field%203%20Checklist%20for%20FPMs%202023-04.docx&action=default&mobileredirect=true)).
+
+<img width="1496" alt="WorkflowUI" src="https://github.com/user-attachments/assets/f12e164f-5b2c-4f7b-90db-d6ba7c7da91d" />
+
+## 1.3 Questions about other Cord Field environments
+
+### Training site requests (Cord Field Training):
+
+  * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact the Field Operations Services Director, [Abby Roberts](https://seedcompany.slack.com/archives/D05TSNKA35F).
+  * For system issues, the agent may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
+
 
 ### Contractors' Access to Cord:
 
   * Contractors are granted access to Cord Field only after they have an active contract with Seed Company, which includes signing a non-disclosure agreement (NDA).
     * Currently, we do not require contractors to sign the Prudence Protocol.
+
 
 # 2. System
 
@@ -101,6 +135,7 @@ This page functions as a guide to various production support issues. It is organ
       * If the user is still confused and does not know how to fix the issue, the agent may either guide them to the Workflow UI or rectify the problem on the user's behalf.
     * For engagements in final states, the agent may update the status on behalf of the user, ensuring that the engagement status that triggered the issue is returned to the appropriate level.
       * Once Cord Field is migrated to EdgeDB, this issue may no longer occur, or implementing a fix could be easier. Until then, this workaround remains in effect.
+
 
 # 3. Process
 
@@ -388,34 +423,5 @@ Interns in the external internship program do not need to sign the prudence prot
 ### Domo Alert triggered: Invalid project status and engagement status combination:
   * We need to notify the FPM about the alert and ask for a change in the engagement status. If needed, the Agent can override the status after consulting with the Project Manager.
 
-# 4. Other
-
-### Questions about project workflow and status changes:
-
-  * We can direct users to the [workflow diagram](https://cordfield.com/projects/workflow) in Cord Field or the resources in SharePoint ([link](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98D4144D-0C23-4738-9FEC-AE83558D2DA8%7D&amp=&file=FLD%20Cord%20Field%203%20Checklist%20for%20FPMs%202023-04.docx&action=default&mobileredirect=true)).
-
-<img width="1496" alt="WorkflowUI" src="https://github.com/user-attachments/assets/f12e164f-5b2c-4f7b-90db-d6ba7c7da91d" />
-
-### Training site requests (Cord Field Training):
-
-  * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact the Field Operations Services Director, [Abby Roberts](https://seedcompany.slack.com/archives/D05TSNKA35F).
-  * For system issues, the agent may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
-  
-### Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
-
-  * Field Partners may in the future gain direct access to Cord Field, enabling them to update the status of their projects in the system. The "Field Partner" tab will allow them to input data into Cord Field, while the "Field Operations" tab will give Project Managers the chance to review and correct the updates made by the Partners.
- 
-### Questions about missing folders or standard folders in the Files card:
-
-  * Some users may wonder about missing folders in the Files card, specifically whether we have standardized folders or what happened to the folders that were previously available.
-    * When a project is created, Cord automatically generates the following folders in the Files card:
-      * Approval Documents 
-      * Consultant Reports 
-      * Field Correspondence 
-      * Photos
-    * If folders (or files) are missing, first check to see if they were accidentally moved to a different folder by looking through each one individually. If you find that they have been moved, you can easily drag and drop the folders or files within the "Files" card. Additionally, you can use the folder path at the top of the page to drag and drop folders and files as needed.
-      * If you determine that the folder or file is truly missing, consult with a developer to see if it can be restored.
-    * Users can add additional folders to the Files card by clicking the "Create Folder" icon located in the top right corner of the card. 
-    * Project Managers have the flexibility to rename folders to better meet the needs of their specific projects.
 
     
