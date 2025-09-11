@@ -2,11 +2,44 @@ This page functions as a guide to various production support issues. It is organ
 
 <img width="1510" alt="Cord Projects Home 2" src="https://github.com/user-attachments/assets/624a0ee6-0816-46d4-9900-5cc80c627c28">
 
-# 1. System
 
-## 1.1 DOMO Issues
+# 1. Admin
 
-## 1.2 Authorization | Permission Issues
+## 1.1 New User | Role Change
+
+### Requests for adding a new user to the system or assigning a new role to an existing user:
+
+* This is the process for adding a new user to Cord Field:
+  * First, the Agent must ask the user to register for an account at cordfield.com.
+  * In the meantime, the Agent must confirm with the user's specific HR Business Partner (see list below) that the Prudence Protocol has been acknowledged in ADP and that the user is approved for the role in Cord. It is a good practice to involve the user's supervisor to confirm the role required in Cord.
+    * Alternatively, if clarification is needed, the Agent can review other similar users and their permissions or, as a last resort, consult with managers, the C-suite, and the Software Development Director for guidance.
+    * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
+  * List of SC Groups along with their respective HR Business Partners:
+    * Development, Marketing & Communications, and Technology: **Kasan Boyd**
+    * Field Growth and Field Operations: **Sky Dsane**
+    * Finance & Translation Quality: **Cari Sury**
+    * Office of the President and People: **Kayla Spann**
+
+### General permissions: 
+
+  * Certain users need general access to projects but do not necessarily need to become team members; in those situations, the "Leadership" role might be granted. 
+    * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
+    * Check with Product Owners for individual cases. 
+
+### Project-related requests: 
+
+  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Project Manager or Regional Director.
+
+### Contractors' Access to Cord:
+
+  * Contractors are granted access to Cord Field only after they have an active contract with Seed Company, which includes signing a non-disclosure agreement (NDA).
+    * Currently, we do not require contractors to sign the Prudence Protocol.
+
+# 2. System
+
+## 2.1 DOMO Issues
+
+## 2.2 Authorization | Permission Issues
 
 ### User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
   * First, confirm that the user's roles have the requested permission. Using the "impersonation" feature can be an effective way to test this. For Permissions at the Project and Engagement levels, the agent can check the [Workflow UI](https://cordfield.com/projects/workflow) in Cord Field.
@@ -17,18 +50,18 @@ This page functions as a guide to various production support issues. It is organ
     * For global permissions, ask a developer for an updated version of the permissions file from the API policies.  
   * If there is still uncertainty, contact the Software Development Director for further clarification.
 
-## 1.3 Data Issues
+## 2.3 Data Issues
 
-## 1.4 PnP Issues
+## 2.4 PnP Issues
 
 ### Cord Field does not display/extract Actual Progress exceeding 100% from OBS or Storytelling PnPs.
   * Cord is actually extracting the cumulative progress but converting percentages over 100% into different numbers.
   * In the past, it was acceptable to have percentages that exceeded 100%, but FOLT (Field Operations Leadership Team) has since revised this policy.
   * The Project Manager needs to update the Planning tab to match/reflect completed stories, then re-upload the Planning PnP and the Progress PnP to their respective cards.
 
-## 1.5 UI Issues
+## 2.5 UI Issues
 
-## 1.6 Other
+## 2.6 Other
 
 ### **Posts section:**
   * The Cord Field UI features a posts section for team members to share project-related updates. Currently, users can choose from the following categories of posts in Cord:
@@ -69,15 +102,15 @@ This page functions as a guide to various production support issues. It is organ
     * For engagements in final states, the agent may update the status on behalf of the user, ensuring that the engagement status that triggered the issue is returned to the appropriate level.
       * Once Cord Field is migrated to EdgeDB, this issue may no longer occur, or implementing a fix could be easier. Until then, this workaround remains in effect.
 
-# 2. Process
+# 3. Process
 
-## 2.1 Project Team Management
+## 3.1 Project Team Management
 
 ### Requests to temporarily add Consultant roles to people's profiles:
   * Within the Field teams, it is not unusual for other Seed Company Staff to be temporarily assigned to review and endorse projects when the project's Consultant is unavailable.
     * The agent can add the requested role, but it is advised to keep track of the change to remove the role when no longer needed.
 
-## 2.2 PnP Issues
+## 3.2 PnP Issues
 
  * After the implementation of the PnP extraction validation feature, Cord Field will now indicate any data issues with the PnP, addressing the most common user problems. For a list of validation errors and their respective troubleshooting steps, please visit the [PnP Extraction Validation page](https://github.com/SeedCompany/cord-docs/wiki/PnP-Extraction-Validation:-Errors-and-Troubleshooting-Steps).
 
@@ -148,7 +181,7 @@ This page functions as a guide to various production support issues. It is organ
 
 ### If users still encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, via the official channel at pnp_info@tsco.org.
 
-## 2.3 Project | Engagement Management
+## 3.3 Project | Engagement Management
 
 ### Milestones and AI Assistance
 
@@ -238,7 +271,7 @@ Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assist
 ### Requests to upload a PnP into a previous/already closed Quarter:
   * The user should navigate to the Language section, select All Reports under Quarterly Reports, and then click on the specific Quarter (e.g., Q2, Q3). On the Cumulative Progress card, click View Details. If there is no PnP, add it; if it has been revised, select "+ New Version".
 
-## 2.3.1 Internship | Engagement Management
+## 3.3.1 Internship | Engagement Management
 
 Interns in the external internship program do not need to sign the prudence protocol, as they will not access Cord Field. 
 
@@ -260,7 +293,7 @@ Interns in the external internship program do not need to sign the prudence prot
 
 ### Requests to update project's sensitivity: see Language Management section
 
-## 2.4 Language Management
+## 3.4 Language Management
 
 ### Requests for any change to a language (population, name, sensitivity, etc.)
   * Language modifications or additions should be submitted using the DOMO [CF Language Request Form](https://seedcompany.domo.com/kpis/details/1803570710). Users may also be directed to the [Language Profile](https://seedcompany.domo.com/page/242157049) Dashboard, also available in DOMO, for research before submitting their request. 
@@ -311,7 +344,7 @@ Interns in the external internship program do not need to sign the prudence prot
   * The engagement might have been added after the project began but without updating its status to "Active."
     * The Agent can change the Engagement status only after verifying the User's permissions and ensuring a smooth workflow is not possible.
 
-## 2.5 Partner Management
+## 3.5 Partner Management
 
 ### FPM is unable to remove the Primary Partner or deselect managing partnership option:
 
@@ -331,14 +364,14 @@ Interns in the external internship program do not need to sign the prudence prot
 
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project.
 
-## 2.6 Other
+## 3.6 Other
 
 ### Universal Budget Template (UBT) Issues:
 
    * For issues with the UBT not related to Cord Field, users must contact Financial Services, which manages the UBT spreadsheet. 
      * Project Managers can obtain the most recent UBT by contacting their Financial Analysts, reaching out to Financial Services, or downloading the UBT directly from the [Field Library](https://seedcompany.sharepoint.com/:x:/r/sites/FinancialServices/Shared%20Documents/FSG%20Forms%20%26%20SOPs/Proposal%20Forms%20%26%20MOUs/Budget/UBT/Universal%20Budget%20Template%20-%20v3.5.4_7Aug2023.xlsb?d=w7f2b0759c98443c69f81517a4d85bc34&csf=1&web=1&e=e4mgaL).
 
-## 2.7 Domo Issues
+## 3.7 Domo Issues
 
 ### Issues unrelated to Cord: 
 
@@ -354,38 +387,6 @@ Interns in the external internship program do not need to sign the prudence prot
 
 ### Domo Alert triggered: Invalid project status and engagement status combination:
   * We need to notify the FPM about the alert and ask for a change in the engagement status. If needed, the Agent can override the status after consulting with the Project Manager.
-
-# 3. Admin
-
-## 3.1 New User | Role Change
-
-### Requests for adding a new user to the system or assigning a new role to an existing user:
-
-* This is the process for adding a new user to Cord Field:
-  * First, the Agent must ask the user to register for an account at cordfield.com.
-  * In the meantime, the Agent must confirm with the user's specific HR Business Partner (see list below) that the Prudence Protocol has been acknowledged in ADP and that the user is approved for the role in Cord. It is a good practice to involve the user's supervisor to confirm the role required in Cord.
-    * Alternatively, if clarification is needed, the Agent can review other similar users and their permissions or, as a last resort, consult with managers, the C-suite, and the Software Development Director for guidance.
-    * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
-  * List of SC Groups along with their respective HR Business Partners:
-    * Development, Marketing & Communications, and Technology: **Kasan Boyd**
-    * Field Growth and Field Operations: **Sky Dsane**
-    * Finance & Translation Quality: **Cari Sury**
-    * Office of the President and People: **Kayla Spann**
-
-### General permissions: 
-
-  * Certain users need general access to projects but do not necessarily need to become team members; in those situations, the "Leadership" role might be granted. 
-    * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
-    * Check with Product Owners for individual cases. 
-
-### Project-related requests: 
-
-  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Project Manager or Regional Director.
-
-### Contractors' Access to Cord:
-
-  * Contractors are granted access to Cord Field only after they have an active contract with Seed Company, which includes signing a non-disclosure agreement (NDA).
-    * Currently, we do not require contractors to sign the Prudence Protocol.
 
 # 4. Other
 
