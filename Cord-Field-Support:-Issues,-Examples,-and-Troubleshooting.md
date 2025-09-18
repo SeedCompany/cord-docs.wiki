@@ -63,7 +63,7 @@ This page functions as a guide to various production support issues. It is organ
 <img width="296" height="132" alt="FieldZone" src="https://github.com/user-attachments/assets/10b72418-2aac-4381-9ba9-04213e1e4fea" />
 
   * The feature is designed to assign the Regional Director to their designated Field Region and the Field Operations Director to their specific Field Zone.
-    * The feature automates assigning the respective RD and FOD once the user selects a field region on the project page.
+    * The feature automates assigning the respective RD and FOD once the user selects a Field Region on the project page.
  
 ### Questions about missing folders or standard folders in the Files card:
 
