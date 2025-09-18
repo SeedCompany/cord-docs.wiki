@@ -56,6 +56,14 @@ This page functions as a guide to various production support issues. It is organ
   * This feature on the engagement page enables users to specify or list the tools used in the field for language translation, including AI tools like Scripture Forge and other well-known translation software such as Paratext. 
     * This is a list of predefined options, and multiple tools can be added to the engagement page.
     * If a tool is not listed, the Agent may add it once the Field team confirms its use.
+
+### Field Region | Zone Pages:
+
+<img width="274" height="187" alt="FieldRegion" src="https://github.com/user-attachments/assets/f4e775bc-f45e-46df-a1fb-a639c07e62c0" />
+<img width="296" height="132" alt="FieldZone" src="https://github.com/user-attachments/assets/10b72418-2aac-4381-9ba9-04213e1e4fea" />
+
+  * The feature is designed to assign the Regional Director to their designated Field Region and the Field Operations Director to their specific Field Zone.
+    * The feature also automates assigning the respective RD or FOD once the user selects a field region or zone on the project page.
  
 ### Questions about missing folders or standard folders in the Files card:
 
