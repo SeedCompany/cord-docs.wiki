@@ -54,8 +54,8 @@ This page functions as a guide to various production support issues. It is organ
 <img width="760" height="456" alt="ToolsFeature2" src="https://github.com/user-attachments/assets/3841dc56-e247-43b4-a4a8-387c3ef1a3f6" />
 
   * This feature on the engagement page enables users to specify or list the tools used in the field for language translation, including AI tools like Scripture Forge and other well-known translation software such as Paratext. 
-    * This is a multi-select list containing predefined options.
-    * If a tool is not listed, the development team can add it after Field confirms its use.
+    * This is a list containing predefined options, and more than one option may be added. 
+    * If a tool is not listed, the Agent may add it once the Field team confirms its use.
  
 ### Questions about missing folders or standard folders in the Files card:
 
