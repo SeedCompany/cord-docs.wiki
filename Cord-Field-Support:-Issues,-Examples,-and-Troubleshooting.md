@@ -243,7 +243,7 @@ This page functions as a guide to various production support issues. It is organ
 
 ### Milestones
 
-  * The "Milestone Planned" chip specifically refers to that phase of the project in case the project’s completion results in a full New Testament, a full Old Testament, or a complete Bible. We should set it at the start of a project as something planned for the next three years. Please refer to the following terms:
+  * The "Milestone Planned" chip specifically refers to that phase of the project in case the project’s completion results in a full Old Testament, a full New Testament, or a complete Bible. We should set it at the start of a project as something planned for the next three years. Please refer to the following terms:
     * Blank (no value) or a dash indicates that no option has been selected yet for the "Milestone Planned" section.
     * "None" indicates that the project has no milestones planned to be completed for this engagement by the end of this project.
     * "Old Testament" indicates that a complete Old Testament is planned for this language engagement by the end of this project.
