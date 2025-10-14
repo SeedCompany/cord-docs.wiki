@@ -243,7 +243,14 @@ This page functions as a guide to various production support issues. It is organ
 
 ### Milestones and AI Assistance
 
-  * The "Milestone Planned" chip specifically refers to that phase of the project in case the project’s completion results in a full New Testament, a full Old Testament, or a complete Bible. We should set it at the start of a project as something planned for the next three years.
+  * The "Milestone Planned" chip specifically refers to that phase of the project in case the project’s completion results in a full New Testament, a full Old Testament, or a complete Bible. We should set it at the start of a project as something planned for the next three years. Please refer to the following terms:
+    * Blank (no value) or a dash indicates that no option has been selected yet for the "Milestone Planned" section.
+    * "None" indicates that the project has no milestones planned to be completed for this engagement by the end of this project.
+    * "Old Testament" indicates that a complete Old Testament is planned for this language engagement by the end of this project.
+    * "New Testament" indicates that a complete New Testament is planned for this language engagement by the end of this project.
+    * "Full Bible" indicates that a complete Bible is planned for this language engagement by the end of this project.
+  * For language engagements with a planned milestone (OT, NT, or Full Bible), a follow-up question must be answered at the end of the project: "Was it [the milestone] completed?" This can be responded to with "Yes", "No", or "Unknown".
+    
 
   * "AI-Assisted" refers to the use of Artificial Intelligence or Machine Learning tools and processes. Please refer to the following definition of terms.
     * "Draft" (AI-Assisted Drafting) – Though others may be used, this includes three major tools at this time: Scripture Forge, Avodah, and AI BT (used by TWFTW).
