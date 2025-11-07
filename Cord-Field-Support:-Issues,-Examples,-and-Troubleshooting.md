@@ -15,7 +15,7 @@ This page functions as a guide to various production support issues. It is organ
     * Alternatively, if clarification is needed, the agent can review other similar users and their permissions or, as a last resort, consult with managers, the C-suite, and the Software Development Director for guidance.
     * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
   * List of SC Groups along with their respective HR Business Partners:
-    * Development, Marketing & Communications, and Technology: **Kasan Boyd**
+    * Development, Marketing & Communications, and Data & Strategy: **Kasan Boyd**
     * Field Growth and Field Operations: **Sky Dsane**
     * Finance & Translation Quality: **Cari Sury**
     * Office of the President and People: **Kayla Spann**
