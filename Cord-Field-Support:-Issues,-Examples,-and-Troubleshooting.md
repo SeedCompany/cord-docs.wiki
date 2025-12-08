@@ -410,6 +410,18 @@ Interns in the external internship program do not need to sign the prudence prot
   * The engagement might have been added after the project began but without updating its status to "Active."
     * The agent can change the Engagement status only after verifying the User's permissions and ensuring a smooth workflow is not possible.
 
+### Multiplication Languages
+
+  * General process for Multiplication Language Requests:
+    * Taylor emails Renato with language info, ROLV change requests, and reason for the change. (I believe all of this is in the spreadsheet).
+    * Renato does the language verification process on his end.
+    * Once everything is verified<sup>**</sup>, Renato informs Taylor then:
+      * Renato updates Cord Field
+      * Taylor updates the Monday board.
+    * This will then be reading correctly between systems.
+
+**For some of these ROLV changes, it truly is a language change. That triggers another series of actions in Cord field and Monday to make sure the correct language is being recorded and attached to the engagement.
+
 ## 3.5 Partner Management
 
 ### FPM is unable to remove the Primary Partner or deselect managing partnership option:
