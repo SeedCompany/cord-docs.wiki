@@ -375,6 +375,32 @@ Interns in the external internship program do not need to sign the prudence prot
 
 <img width="583" height="571" alt="CF Language Request Form" src="https://github.com/user-attachments/assets/98a2cafd-5d42-4a59-bf11-0a2a47e8eca6" />
 
+### Language Engagement Data Management (ProgressBible)
+
+  * Source of Record
+    * ProgressBible (PB) treats Seed Company–submitted source data as authoritative for establishing and maintaining Language Engagements.
+    * Each Language Engagement is tied to an ISO language code, which directly drives Translation Status and All Access visibility.
+
+### ISO Language Code Updates
+
+  * When Field Ops updates the ISO language code for an existing engagement:
+    * The new ISO code fully replaces the previous code in the Language Engagement record.
+    * The previous ISO code is no longer retained or referenced for Translation Status or All Access calculations.
+  * If the removed ISO code was contributed only by Seed Company (i.e., no other organizations reporting activity):
+    * The language may automatically move from Translation in Progress to Translation Not Started, or potentially to Potential Need, based on remaining data.
+
+### ROLV Code Updates
+
+  * When a ROLV code is updated but the ISO language code remains unchanged:
+    * The updated ROLV code will appear in the current reporting month for that Language Engagement.
+    * The prior ROLV code will no longer appear in the current month but will remain visible in historical reports for prior months.
+  * ROLV changes do not create a new Language Engagement when the ISO code remains the same.
+
+### Monthly Reporting Model
+
+ProgressBible operates on a monthly reporting cycle.
+Each month is treated as a new snapshot of partner-submitted data.
+Data from prior months is not rolled forward into future months; historical data remains fixed for reporting and audit purposes.
 
 ### Language data flow from Cord Field to Progress Bible to Rev79:
 
