@@ -55,17 +55,5 @@ Welcome to the Cord Field wiki, covering both the api and the frontend!
 
 * [Running a Prod DB Copy Locally in Docker](https://github.com/SeedCompany/cord-docs/wiki/How-to-use-Docker-locally-to-run-a-copy-of-the-Prod-Database)
 
-## Knowledge Transfer Video Records
-* [Cord with Christie](https://seedcompany.sharepoint.com/sites/StrategicManagement/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FStrategicManagement%2FShared%20Documents%2FTraining%2FCord%20with%20Christie&viewid=ebf3ab08%2D235e%2D4643%2Db709%2D2de9bce09928)
-* [GraphQL by Carson 08/15/2023](https://tsco.zoom.us/rec/share/uoS7g-JL-EUfHfUJ47GaR3CZnp_vfhzdpZ6gzs5LvcHhw-9vTlLVzhsNt7ifj09R.KFgNtET2i8p-t6yF?startTime=1692043471000)
-* [Using AI for Story Names Validation by Andrew 08/22/2023](https://tsco.zoom.us/rec/share/jWvI713ij9Gnsw6K80sS2AIrNT7NQlWwCUarrStb8nW-4SttC96OKx-YgkhAmbKH.bgludH6sCwL43Q_R?startTime=1692731569000)
-* [Image by Carson 09/07/2023](https://tsco.zoom.us/rec/share/ofddkeUgv-w4dwio7tGRk_RvnydnfB6Jt7lw4H2pW4AUYjP6BVHFRjVmW8-558my.qzRIfly9sBulZvMC)
-* [Seed API Permission by Carson 10/09/2023](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/EaGM8lWsQ6dGiiLPiD8E6rcBqy-J6pZbRaBlzJs3gnmxIQ?e=6yDidI)
-* [EdgeDB (General) by Bryan 11/20/2023](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/EaxL0r9qn6tDptGgqQUh3d0BaBwyzi5eNMO2PsMMCl32Ng?e=EBPatD)
-* [EdgeDB Schema by Bryan 1/8/2024](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/EdflEOVATa9JirusNPYwZmMBZw6FVqAoA3AuhaeeidiQrg?e=pRdiPv)
-* [EdgeDB Seeding by Bryan 1/29/2024](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/EbgIbQKsawVErdMi18G9X1gBD93Qp2gLnb4w1ueHM3oZXQ?e=5Twz5K)
-* [EdgeDB Authorization by Carson 3/25/2024 I](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/Ef9Bf99QntxHiOEMdEXHrlIBKewgKLlgc88b1FK459VsYg?e=iJx3G6)
-* [EdgeDB Authorization by Carson 3/25/2024 II](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/EcEqXRRQ53NHj7eQ3T07Kp4BQBvgbuRfZsHWu_edVtY_8g?e=RkZFs8)
-* [EdgeDB Branch by Carson 5/9/2024](https://seedcompany.sharepoint.com/:v:/s/StrategicManagement/ETRKky_7Z7FFsSMzyQYLu3IBBPew2x9j46oGL3R8oxNcng?e=uk2jmT)
 
 ## Known Business Process Document
