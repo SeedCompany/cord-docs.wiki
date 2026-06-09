@@ -477,6 +477,7 @@ https://docs.google.com/spreadsheets/d/1_hUyu24pdRTfLdKnLQF4Tf0j_0m9brQPUHPdxktM
 
 <img width="1510" height="758" alt="GTL - Homepage" src="https://github.com/user-attachments/assets/f96396f8-f366-4fea-a3ac-dec02669bdd8" />
 
+Seed Company's GTL is a program that benefits from generous investors—individuals, families, small groups, churches, businesses, and foundations—who support training and leadership in Bible translation worldwide. 
 
   * This page retrieves information for each Global Translation Leader from Cord and the remaining need from Domo. Since the Remaining Need is updated through Domo, it won't reflect changes immediately after a donation but only during Domo's update cycle. Users can view the landing page and individual Global Translation Leaders at [seed.bible/global-translation-leaders](https://seed.bible/global-translation-leaders).
     
