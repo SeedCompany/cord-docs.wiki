@@ -475,7 +475,7 @@ https://docs.google.com/spreadsheets/d/1_hUyu24pdRTfLdKnLQF4Tf0j_0m9brQPUHPdxktM
 
 ### Global Translation Leaders (GTL) Fundraising Page:
 
-<img width="1499" height="731" alt="GTL - Homepage" src="https://github.com/user-attachments/assets/e8df9cb0-7cf0-45f1-bf64-039a22fdb1b4" />
+<img width="1510" height="758" alt="GTL - Homepage" src="https://github.com/user-attachments/assets/f96396f8-f366-4fea-a3ac-dec02669bdd8" />
 
 
   * This page retrieves information for each Global Translation Leader from Cord and the remaining need from Domo. Since the Remaining Need is updated through Domo, it won't reflect changes immediately after a donation but only during Domo's update cycle. Users can view the landing page and individual Global Translation Leaders at [seed.bible/global-translation-leaders](https://seed.bible/global-translation-leaders).
