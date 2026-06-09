@@ -160,6 +160,20 @@ This page functions as a guide to various production support issues. It is organ
       * Once Cord Field is migrated to EdgeDB, this issue may no longer occur, or implementing a fix could be easier. Until then, this workaround remains in effect.
 
 
+### Global Translation Leaders (GTL) Fundraising Page:
+
+<img width="1510" height="758" alt="GTL - Homepage" src="https://github.com/user-attachments/assets/f96396f8-f366-4fea-a3ac-dec02669bdd8" />
+
+Seed Company's GTL is a program that benefits from generous investors—individuals, families, small groups, churches, businesses, and foundations—who support training and leadership in Bible translation worldwide. 
+
+  * This page retrieves information for each Global Translation Leader from Cord and the remaining need from Domo. Since the Remaining Need is updated through Domo, it won't reflect changes immediately after a donation but only during Domo's update cycle. Users can view the landing page and individual Global Translation Leaders at [seed.bible/global-translation-leaders](https://seed.bible/global-translation-leaders).
+    
+    * In Cord Field, the data for the GTL Fundraising page is collected from various system components:
+      * Photo, name, and gender are retrieved from the person profile page. The name is taken from the public name field, specifically the first name. It is advisable to keep the public last name blank or use a pseudonym if needed, in accordance with the Prudence Protocol.
+      * GTL ID, Focus, and biography are obtained from the intern's engagement page. The Focus is specifically sourced from the intern's Position chip, but only at the higher level.
+      * The Region is sourced from the project's Marketing Location.
+
+
 # 3. Process
 
 ## 3.1 Project Team Management
@@ -472,19 +486,6 @@ https://docs.google.com/spreadsheets/d/1_hUyu24pdRTfLdKnLQF4Tf0j_0m9brQPUHPdxktM
   * Needs to go through the Financial Analyst or Lead Financial Analyst on the project.
 
 ## 3.6 Other
-
-### Global Translation Leaders (GTL) Fundraising Page:
-
-<img width="1510" height="758" alt="GTL - Homepage" src="https://github.com/user-attachments/assets/f96396f8-f366-4fea-a3ac-dec02669bdd8" />
-
-Seed Company's GTL is a program that benefits from generous investors—individuals, families, small groups, churches, businesses, and foundations—who support training and leadership in Bible translation worldwide. 
-
-  * This page retrieves information for each Global Translation Leader from Cord and the remaining need from Domo. Since the Remaining Need is updated through Domo, it won't reflect changes immediately after a donation but only during Domo's update cycle. Users can view the landing page and individual Global Translation Leaders at [seed.bible/global-translation-leaders](https://seed.bible/global-translation-leaders).
-    
-    * In Cord Field, the data for the GTL Fundraising page is collected from various system components:
-      * Photo, name, and gender are retrieved from the person profile page. The name is taken from the public name field, specifically the first name. It is advisable to keep the public last name blank or use a pseudonym if needed, in accordance with the Prudence Protocol.
-      * GTL ID, Focus, and biography are obtained from the intern's engagement page. The Focus is specifically sourced from the intern's Position chip, but only at the higher level.
-      * The Region is sourced from the project's Marketing Location.
 
 ### Universal Budget Template (UBT) Issues:
 
