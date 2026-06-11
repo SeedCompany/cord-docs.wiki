@@ -5,7 +5,7 @@ This page serves as a guide to various production support issues. It is organize
 
 # 1. Admin, Features, and General Questions
 
-## 1.1 New Users
+## 1.1 User Accounts
 
 ### Requests for adding a new user to the system:
 
@@ -45,13 +45,13 @@ This page serves as a guide to various production support issues. It is organize
 
 ### Adding users to specific projects: 
 
-  * If a user requests to be added to a particular project with a specific role, we should refer them to the project's Project Manager or Regional Director.
+  * If a user requests to be added to a specific project with a specific role, we should refer them to the project's Project Manager or Regional Director.
 
-### Questions about the Field Partner and Field Operations tabs on the progress card in Cord Field:
+### Progress Report: Field Partner and Field Operations Tabs:
 
-  * Field Partners may in the future gain direct access to Cord Field, enabling them to update the status of their projects in the system. The "Field Partner" tab will allow them to input data into Cord Field, while the "Field Operations" tab will give Project Managers the chance to review and correct the updates made by the Partners.
+  * In the future, Field Partners might be given direct access to Cord Field, allowing them to update their project statuses. The "Field Partner" tab will let them enter data into Cord Field, while the "Field Operations" tab will enable Project Managers to review and correct these updates.
 
-### Translation 'Tools' feature:
+### Translation 'Tools' Feature:
 
 <img width="981" height="514" alt="ToolsFeature1" src="https://github.com/user-attachments/assets/f4b316a8-81ee-4970-82c8-a357ddf04052" />
 <img width="760" height="456" alt="ToolsFeature2" src="https://github.com/user-attachments/assets/3841dc56-e247-43b4-a4a8-387c3ef1a3f6" />
@@ -60,39 +60,39 @@ This page serves as a guide to various production support issues. It is organize
     * This is a list of predefined options, and multiple tools can be added to the engagement page.
     * If a tool is not listed, the Agent may add it once the Field team confirms its use.
 
-### Field Region | Zone Pages:
+### Field Region | Field Zone Pages:
 
 <img width="274" height="187" alt="FieldRegion" src="https://github.com/user-attachments/assets/f4e775bc-f45e-46df-a1fb-a639c07e62c0" />
 <img width="296" height="132" alt="FieldZone" src="https://github.com/user-attachments/assets/10b72418-2aac-4381-9ba9-04213e1e4fea" />
 
-  * The feature is designed to assign the Regional Director to their designated Field Region and the Field Operations Director to their specific Field Zone.
-    * The feature automates assigning the respective RD and FOD once the user selects a Field Region on the project page.
+  * These pages are designed to assign the Regional Director to their designated Field Region and the Field Operations Director to their respective Field Zone.
+    * This feature automatically assigns the correct RD and FOD after a user selects a Field Region on the project page.
  
-### Questions about missing folders or standard folders in the Files card:
+### Files Card Standard Folders:
 
-  * Some users may wonder about missing folders in the Files card, specifically whether we have standardized folders or what happened to the folders that were previously available.
+  * Some users might question why folders are missing from the Files card, such as whether we have a standard folder structure or what happened to the previously available folders.
     * When a project is created, Cord automatically generates the following folders in the Files card:
       * Approval Documents 
-      * Consultant Reports 
+      * Consultant Reports
       * Field Correspondence 
       * Photos
-    * If folders (or files) are missing, first check to see if they were accidentally moved to a different folder by looking through each one individually. If you find that they have been moved, you can easily drag and drop the folders or files within the "Files" card. Additionally, you can use the folder path at the top of the page to drag and drop folders and files as needed.
-      * If you determine that the folder or file is truly missing, consult with a developer to see if it can be restored.
-    * Users can add additional folders to the Files card by clicking the "Create Folder" icon located in the top right corner of the card. 
-    * Project Managers have the flexibility to rename folders to better meet the needs of their specific projects.
+    * If folders or files are missing, instruct users to verify if they were accidentally relocated to another folder by checking each folder individually. If items have been moved, users can easily drag and drop them within the "Files" card. Additionally, the folder path at the top of the page can be used to move folders and files as needed.
+      * If you determine that the folder or file is genuinely missing (possibly deleted by mistake), check with a developer to see if it can be recovered.
+    * Users can create extra folders in the Files card by clicking the "Create Folder" icon at the top right corner of the card. 
+    * FPMs can rename folders as needed to better suit their specific projects.
 
-### Questions about project workflow and status changes:
+### Project Workflow and Status Changes:
 
   * We can direct users to the [workflow diagram](https://cordfield.com/projects/workflow) in Cord Field or the resources in SharePoint ([link](https://seedcompany.sharepoint.com/:w:/r/sites/FieldLibrary/_layouts/15/Doc.aspx?sourcedoc=%7B98D4144D-0C23-4738-9FEC-AE83558D2DA8%7D&amp=&file=FLD%20Cord%20Field%203%20Checklist%20for%20FPMs%202023-04.docx&action=default&mobileredirect=true)).
 
 <img width="1496" alt="WorkflowUI" src="https://github.com/user-attachments/assets/f12e164f-5b2c-4f7b-90db-d6ba7c7da91d" />
 
-## 1.3 Questions about other Cord Field environments
+## 1.3 Other Cord Field Environments
 
-### Training site requests (Cord Field Training):
+### Training Site Requests (Cord Field Training):
 
-  * Field is responsible for managing the training site, so for general requests (e.g. role assignments or partner addition), the user must contact the Field Operations Services Director, [Abby Roberts](https://seedcompany.slack.com/archives/D05TSNKA35F).
-  * For system issues, the agent may contact the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/team/U8T1FN86M).
+  * Field Services manages the training site. For general requests like role assignments or partner additions, users should contact the Field Operations Program Coordinator, [Justin Stanford](https://seedcompany.slack.com/archives/D063NHBED62), or the Field Operations Services Director, [Abby Roberts](https://seedcompany.slack.com/archives/D05TSNKA35F).
+  * For system issues, the agent can reach out to the primary Cord Software Engineer, [Rob Donigian](https://seedcompany.slack.com/archives/D06UUTX1ERL).
 
 
 # 2. System
@@ -102,29 +102,29 @@ This page serves as a guide to various production support issues. It is organize
 ## 2.2 Authorization | Permission Issues
 
 ### User is unable to access a feature they expect to have access to (see, edit, select, approve, etc.):
-  * First, confirm that the user's roles have the requested permission. Using the "impersonation" feature can be an effective way to test this. For Permissions at the Project and Engagement levels, the agent can check the [Workflow UI](https://cordfield.com/projects/workflow) in Cord Field.
+  * First, the agent should verify that the user's roles include the requested permission. Utilizing the "impersonation" feature is an effective method to test this. For permissions at the Project and Engagement levels, the agent can review the [Workflow UI](https://cordfield.com/projects/workflow) in Cord Field.
 
 <img width="1283" alt="WorkflowUI_Permissions" src="https://github.com/user-attachments/assets/19ab4f4f-a4b6-4178-a92c-b62628e6751c" />
 
-  * Consider the difference between project-specific and global permissions.
-    * For global permissions, ask a developer for an updated version of the permissions file from the API policies.  
-  * If there is still uncertainty, contact the Software Development Director for further clarification.
+  * Consider the distinction between project-specific and global permissions.
+    * For global permissions, request a developer to provide an updated permissions file from the API policies.
+    * If uncertainty remains, consult the Software Development Director for further clarification.
 
 ## 2.3 Data Issues
 
 ## 2.4 PnP Issues
 
-### Cord Field does not display/extract Actual Progress exceeding 100% from OBS or Storytelling PnPs.
-  * Cord is actually extracting the cumulative progress but converting percentages over 100% into different numbers.
-  * In the past, it was acceptable to have percentages that exceeded 100%, but FOLT (Field Operations Leadership Team) has since revised this policy.
-  * The Project Manager needs to update the Planning tab to match/reflect completed stories, then re-upload the Planning PnP and the Progress PnP to their respective cards.
+### OBS or Storytelling PnPs displaying incorrect Cumulative Progress:
+  * This usually happens when percentages exceed 100%. Cord extracts the total progress but calculates the percentages over 100% and converts them into different values.
+  * In the past, it was acceptable to have percentages exceeding 100%, but FOLT (Field Operations Leadership Team) has since revised this policy.
+  * The Project Manager must update the Planning tab to accurately reflect completed stories before re-uploading the Planning PnP and Progress PnP to their designated cards.
 
 ## 2.5 UI Issues
 
 ## 2.6 Other
 
 ### **Posts section:**
-  * The Cord Field UI features a posts section for team members to share project-related updates. Currently, users can choose from the following categories of posts in Cord:
+  * The Cord Field UI includes a posts section where team members can share updates related to objects such as projects, languages, or partners. At present, users can select from these categories of posts within Cord:
     * Note
     * Prayer
     * Story
@@ -156,11 +156,10 @@ This page serves as a guide to various production support issues. It is organize
 
 ![Screenshot 2024-08-20 at 09 36 49](https://github.com/user-attachments/assets/dbfffd2b-0851-425f-8923-774ee9acba4d)
 
-  * The user receives an error message while trying to update the project status, even though they have the correct permissions. This error usually occurs if the engagement is already set to the status the user is attempting to update it to or if one of the engagements in a cluster is already in a final state, such as "Terminated."
-    * The user must verify and update the engagement statuses, typically by reverting them one or a few steps back, before updating the project status. 
-      * If the user is still confused and does not know how to fix the issue, the agent may either guide them to the Workflow UI or rectify the problem on the user's behalf.
-    * For engagements in final states, the agent may update the status on behalf of the user, ensuring that the engagement status that triggered the issue is returned to the appropriate level.
-      * Once Cord Field is migrated to EdgeDB, this issue may no longer occur, or implementing a fix could be easier. Until then, this workaround remains in effect.
+  * The user encounters an error when trying to update the project status, despite having the correct permissions. This typically happens if the engagement is already at the target status or if the status isn't part of the standard workflow path.
+    * The user should verify and update the engagement statuses, usually by reverting a few steps, before changing the project status. 
+      * If the user remains confused and unsure how to resolve the issue, the agent can either direct them to the Workflow UI or fix the problem for them.
+    * For engagements in final states, this should no longer be an issue, as a fix has been implemented. However, if a rare issue occurs, the agent can update the status on behalf of the user to ensure the engagement status that caused the problem is corrected to the proper status.
 
 
 ### Global Translation Leaders (GTL) Fundraising Page:
@@ -181,7 +180,7 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 
 ## 3.1 Project Team Management
 
-### Requests to temporarily add Consultant roles to people's profiles:
+### Requests to temporarily add Consultant role to user's profile:
   * Within the Field teams, it is not unusual for other Seed Company Staff to be temporarily assigned to review and endorse projects when the project's Consultant is unavailable.
     * The agent can add the requested role, but it is advised to keep track of the change to remove the role when no longer needed.
 
