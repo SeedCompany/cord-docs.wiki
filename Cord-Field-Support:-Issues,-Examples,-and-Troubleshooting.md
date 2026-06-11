@@ -1,4 +1,4 @@
-This page functions as a guide to various production support issues. It is organized by ticket category and subcategory, including relevant scenario examples and troubleshooting steps when applicable. The goal is to keep this page updated regularly with new issues to share troubleshooting knowledge across teams. If the agent cannot find a satisfactory answer here, they may contact [Rob Donigian](https://seedcompany.slack.com/archives/D06UUTX1ERL), one of our Software Developers. Alternatively, they may reach out to the Principal Software Engineer, [Carson Full](https://seedcompany.slack.com/archives/D056L973WP2), or the Software Development Director, [Seth McKnight](https://seedcompany.slack.com/archives/D0540KQCUAD).
+This page functions as a guide to various production support issues. It is organized by ticket category and subcategory, including relevant scenario examples and troubleshooting steps when applicable. The goal is to keep this page updated regularly with new issues to share troubleshooting knowledge across teams. If the agent cannot find a satisfactory answer here, they may contact [Rob Donigian](https://seedcompany.slack.com/archives/D06UUTX1ERL), one of our Software Developers. Alternatively, they may reach out to the Staff Software Engineer, [Bryan Nelson](https://seedcompany.slack.com/archives/D054RNTGTBJ), or the Software Development Director, [Seth McKnight](https://seedcompany.slack.com/archives/D0540KQCUAD).
 
 <img width="1510" alt="Cord Projects Home 2" src="https://github.com/user-attachments/assets/624a0ee6-0816-46d4-9900-5cc80c627c28">
 
@@ -32,9 +32,9 @@ This page functions as a guide to various production support issues. It is organ
 
 ### General permissions: 
 
-  * Certain users need general access to projects but do not necessarily need to become team members; in those situations, the "Leadership" role might be granted. 
-    * The Leadership role allows read access to projects but not write access. This means that the user can view all projects in Cord, but cannot modify them.
-    * Check with Product Owners for individual cases. 
+  * Some users require general project access without becoming team members. Depending on the need, roles like "Staff Member" or "Leadership" may be assigned. The agent should exercise judgment to grant the correct permissions.
+    * The Leadership role grants read-only access to projects, allowing users to view all project data in Cord but preventing any modifications.
+    * Verify with Product Owners for specific cases. 
 
 ### Contractors' access to Cord:
 
