@@ -181,8 +181,8 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 ## 3.1 Project Team Management
 
 ### Requests to temporarily add Consultant role to user's profile:
-  * Within the Field teams, it is not unusual for other Seed Company Staff to be temporarily assigned to review and endorse projects when the project's Consultant is unavailable.
-    * The agent can add the requested role, but it is advised to keep track of the change to remove the role when no longer needed.
+  * In the Field teams, it is common for other Seed Company staff to be temporarily assigned to review and endorse projects when the project's consultant is unavailable.
+    * The agent may add the requested role but should monitor the change to remove it when no longer necessary.
 
 ## 3.2 PnP Issues
 
@@ -207,14 +207,16 @@ Seed Company's GTL is a program that benefits from generous investors—individu
     * Some teams find it useful to employ separate PnP files during translation. One version contains the step names discussed with the partner who requested different steps, serving as a reference to document their translation process. The other version, created by the Project Manager, features standard step headers and is uploaded to Cord Field. These two versions are identical except for the differing headers.
       * Although the new accepted step names in Cord are established, it might still be helpful to adopt this practice whenever possible to entirely prevent errors.
 
-### Questions about the percentages under the PnP step headers:
+### Percentages under the PnP step headers:
 
-  * Although the headers should match the step names in Cord Field, the percentages might be revised to reflect different processes used by field partners. The percentages are not directly imported into Cord Field; instead, they are incorporated into the PnP's cumulative summary percentages. 
+  * The percentages may be adjusted based on various processes used by field partners. These percentages are not directly imported into Cord Field; instead, they contribute to the cumulative summary percentages of the PnP.
 
 ### PnP is not being uploaded/figures are not being imported:
 
-  * Ensure the uploaded file is the correct PnP for the project and quarter.
-  * Confirm that the file is not a different type of spreadsheet other than a PnP.
+  * Ensure that the uploaded file is the correct PnP for the specific project and quarter.
+  * Verify that the file is indeed a PnP and not another type of spreadsheet.
+    * If the file is correct but the issue still persists, instruct the user to download a new PnP from the Field Library, transfer the data to the new PnP, and then re-upload the file to Cord.
+      * If this does not resolve the issue, contact an engineer for further investigation.
 
 ### Cumulative progress is not updating correctly:
 
@@ -222,9 +224,11 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
 
-* If data exists, contact the development team to debug; otherwise, it could be a formula issue, and the user should try a new version of the PnP downloaded from the Field Operations Library or contact Harold Good, the PnP owner.
+    * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
 
-* If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
+    * If the data is available and the correct Reporting Quarter has been selected in the PnP, please contact the development team for debugging. If not, there may be a formula issue. In this case, the user should try downloading a new version of the PnP from the Field Operations Library or reach out to Harold Good, the owner of the PnP, for assistance.
+
+
 
 ### User is unable to select the correct reporting quarter:
 
