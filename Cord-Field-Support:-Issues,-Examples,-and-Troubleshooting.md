@@ -224,9 +224,9 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 
 ![Screenshot 2024-06-27 at 11 26 49](https://github.com/SeedCompany/cord-docs/assets/131717000/82a469f0-80c8-4f92-b955-cd0d980673aa)
 
-    * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
+  * If data does not exist, check if the correct Reporting Quarter is selected on the PnP or if there is progress data recorded for the Quarter in the progress tab.
 
-    * If the data is available and the correct Reporting Quarter has been selected in the PnP, please contact the development team for debugging. If not, there may be a formula issue. In this case, the user should try downloading a new version of the PnP from the Field Operations Library or reach out to Harold Good, the owner of the PnP, for assistance.
+  * If the data is available and the correct Reporting Quarter has been selected in the PnP, please contact the development team for debugging. If not, there may be a formula issue. In this case, the user should try downloading a new version of the PnP from the Field Operations Library or reach out to Harold Good, the owner of the PnP, for assistance.
 
 
 
