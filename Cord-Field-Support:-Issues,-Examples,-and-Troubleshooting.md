@@ -20,7 +20,7 @@ This page functions as a guide to various production support issues. It is organ
     * Finance & Translation Quality: **Cari Sury**
     * Office of the President and People: **Kayla Spann**
 
-* ATENTION: Self-registration is currently disabled because of a rise in foreign spam accounts on CF. 
+* ATENTION: Self-registration is currently disabled because of a rise in foreign spam accounts being created in CF. 
   * The agent needs to create a person object with the user's TSCO email and ask the user to reset their password by clicking "Forgot Password?"
 
 ### Requests to assign a new role to an existing user:
