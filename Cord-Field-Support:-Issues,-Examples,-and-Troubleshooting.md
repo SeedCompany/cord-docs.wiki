@@ -290,11 +290,12 @@ Note for field users: If users know AI-Assisted Drafting is enabled but are unsu
 
 ### New Change to Plan Workflow:
 
-  * Project Managers can now submit directly for Finance approval when it is deemed appropriate based on the pre-established guidelines. This skips the double action of having to “Submit for (RD) Approval” and then immediately “Approve (RD) Change to Plan” in order to get to Finance.
-  * Because of the above, Project Managers are no longer allowed to approve/reject a Change to Plan on behalf of an RD. There is no need for this workaround anymore with the new transition addition above.
-  * Finally, Project Managers can “retract” their approval request, either from an RD or Finance, in order to make more changes. This prevents them from getting “stuck” and needing the agent's help to retract/revert the approval step.
+  * Project Managers can now directly submit for Finance approval when it aligns with the pre-established guidelines. This eliminates the need to first “Submit for (RD) Approval” and then immediately “Approve (RD) Change to Plan” to reach Finance.
+  * As a result, Project Managers are now prohibited from approving or rejecting Plan Changes on behalf of an RD. This workaround is no longer necessary thanks to the new transition addition mentioned above.
+  * Finally, Project Managers can “retract” their approval request, whether from an RD or Finance, to make additional changes. This prevents them from getting “stuck” and needing the agent’s help to retract or revert the approval step.
 
 ### Requests to verify photos that were included in previous Quarterly Reports:
+
   1. Go to the respective Quarterly Reports card.
   2. Click on "All Reports".
   3. Select the Quarter you want to review.
@@ -303,17 +304,21 @@ Note for field users: If users know AI-Assisted Drafting is enabled but are unsu
   6. To access the images, click on the drop-down arrow located on the right side of each variant box (Investor Communications, Field Operations, etc.).
 
 ### Budget Card dates not matching the Memorandum of Understanding (MOU) dates:
-  * Check if the funding partner shows the project to be funded until the end of the internship, reflecting the project's dates.
-  * Cord will use the project's MOU dates if the dates are left blank on the partnership cards.
+
+  * Verify that the funding partner indicates the project will be funded until the end of the internship, aligning with the project's dates.
+  * Cord will default to using the project's MOU dates if the dates are not specified on the partnership cards.
 
 ### Requests to update the Field Budget amounts:
 
-   * The Field Project Manager works alongside the Financial Analyst to develop a budget during project development. Once the project and budget have been approved and the project is Active, the budget must go through a Change Request to be updated. To maintain financial oversite, the Financial Analyst is the only person who can update the budget.
+   * The Field Project Manager collaborates with the Financial Analyst to create a budget during project development. After approval and once the project is Active, any updates to the budget require a Change Request. To ensure financial oversight, only the Financial Analyst has the authority to update the budget.
+    * It is important to note that the Financial Services team has not updated the Field Budget figures for active projects to prevent errors, as they regard Intacct as the sole source of truth. They have requested an integration of Intacct with Cord, and we currently have an open GitHub issue to handle this request.
 
 ### Requests to upload more photos to reports:
-  * At this time, users can only upload one photo in the quarterly report section. Additional photos can be uploaded to a photos folder in the files card.
+
+  * Currently, users can upload only one photo in the quarterly report section. Additional photos can be added to a photos folder within the Files card.
 
 ### Multiplication Projects:
+
   * Multiplication projects at Seed Company are initiatives where partners primarily oversee design, monitoring, and funding. These projects are typically either not funded by Seed Company or receive only minor funding, with the majority being minority funded. Seed Company may offer resources like consulting services without providing direct financial support. 
     * Most, if not all, Multiplication projects are managed in Monday.com, with Taylor Martin serving as the main FPM and point of contact. 
 
@@ -322,9 +327,11 @@ Note for field users: If users know AI-Assisted Drafting is enabled but are unsu
     * If the Project Manager wants to change the project's sensitivity, they need to request a change in the sensitivity level of the individual languages (refer to 2.4 Language Management).
 
 ### Project Sensitivity defaulted to "High" upon creation: 
+
   * When creating a project in Cord, the sensitivity level is set to "High" by default. However, once an engagement is added, the project's sensitivity level will be updated to match the engagement's level.
 
 ### Requests to change or update the project's start and end dates:
+
   * For projects _In Development_: Project managers should be able to update the start and end dates. If they are unable to do so, please contact the development team for debugging. In the meantime, agents can use their admin privileges to update the dates.
   * For _Active_ projects: any modifications to active projects must be handled through a Change to Plan. The FPM must contact the Financial Analyst for approval, as the FA is the member authorized to update the dates. If the FA is unavailable, a Lead Financial Analyst or Controller may proceed with the change. 
     * The agent can implement the change once they have received approval from the FA, provided neither they nor other financial members are available at that time.
