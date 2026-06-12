@@ -230,31 +230,30 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 
 
 
-### User is unable to select the correct reporting quarter:
+### Issue with selecting the correct reporting quarter:
 
-  * There is a five-year time limit on the MOU dates in the PnP. This limitation may be in place to align with business requirements. If a user sets the project MOU dates beyond this five-year limit, they might be unable to select the last reporting quarter in the Progress tab. Instead, they will only see options such as "On track" or "Completed." Additionally, there may be discrepancies between the MOU dates in the Planning tab and those in Cord Field, and these should be corrected. Once the dates in the PnP and Cord are aligned, the issue with selecting the reporting quarter should be resolved.
+  * The PnP MOU dates are restricted to a five-year limit, likely to match business requirements. If a user attempts to set project MOU dates beyond this period, they won't be able to choose the final reporting quarter in the Progress tab, receiving options like "On track" or "Completed" instead. There may also be mismatches between the MOU dates in the Planning tab and Cord Field, which need to be corrected. Once the dates are aligned between the PnP and Cord, the reporting quarter selection issue should be resolved.
 
 <img width="222" alt="Screenshot 2024-12-10 at 08 09 54" src="https://github.com/user-attachments/assets/99127ed5-dd3f-44b1-ab7b-2a1af0056874"> <img width="399" alt="Screenshot 2024-12-10 at 08 07 43" src="https://github.com/user-attachments/assets/b11e9984-f755-4b11-a1b9-4d68a48f7825">
 
-### Progress detail is not updating when the user uploads the progress report for the quarter:
+### Progress details do not update when the progress report is uploaded for the quarter:
 
-  * Check to ensure step headers are correct in planning and progress sheets.
-  * Make sure the PnP project date range in the Excel file matches the actual project beginning and end dates.
-  * Make sure the Reporting Quarter selected in the PnP progress sheet matches the Quarter you are uploading the file for.
-    * The "Percent Finished & Cumulative sections" will only update if the reporting quarter is correct, as CF reads them to obtain progress updates.
-  * Ensure all your scripture goals are identifiable and match those already listed in the language engagement overview page from when you initially uploaded your PnP planning sheet. 
+  * Verify that step headers are correct in the planning and progress sheets.
+  * Confirm that the PnP project date range in the Excel file aligns with the actual project start and end dates.
+  * Ensure the selected Reporting Quarter in the PnP progress sheet matches the quarter the user is uploading the file for.
+    * The "Percent Finished & Cumulative sections" will only update if the reporting quarter is correct, as CF reads them to get progress updates.
+  * Make sure all your scripture goals are identifiable and match those listed in the language engagement overview page from your initial upload of the PnP planning sheet. 
 
-### Scripture Goal showing up as unspecified (e.g., Isa 34/1292 vs Isa 10:1-34):
+### Scripture Goal listed as unspecified (e.g., Isa 34/1292 vs Isa 10:1-34):
 
-  * Check the PnP planning sheet to verify that a valid scripture reference was entered in the "My notes" column.
-  * If not, the user must delete that goal, add the correct scripture reference in the PnP planning sheet, and then re-upload the planning sheet.
+  * Review the PnP planning sheet to ensure a valid scripture reference is entered in the "My notes" column. 
+  * If the reference is incorrect or missing, the user should delete that goal, input the correct scripture reference into the PnP planning sheet, and then re-upload the sheet.
 
-### Empty Goals and/or Progress or Step(s) not planned for a particular Goal/Book:
+### Goals, progress, or steps that are empty or not planned for a specific book:
 
-  * It's possible that there was a problem with the originally uploaded PnP Plan (this could even be from the initial migration); here are some troubleshooting steps:
-    * Verify the spreadsheet version listed on the right side of the header with the project name. It is recommended to use the most recent version available in the [Field Operations Library](https://seedcompany.sharepoint.com/sites/FieldLibrary/SitePages/Field-Operations-Library.aspx) to avoid parsing errors caused by row or column mismatches.
+  There might have been a problem with the initial PnP Plan upload, so the user should consider these solutions: verify the spreadsheet version shown next to the project name, and ensure they are using the latest version from the [Field Operations Library](https://seedcompany.sharepoint.com/sites/FieldLibrary/SitePages/Field-Operations-Library.aspx) to prevent parsing issues due to row or column mismatches.
     * Check the Step Names in the spreadsheet; [they must match the appropriate Methodology Steps found here](https://github.com/SeedCompany/cord-docs/wiki/Approaches-&-Methodologies) or the latest approved alternative name, to ensure proper parsing.
-    * Download the original PnP Planning spreadsheet and then re-upload it
+    * Download the original PnP Planning spreadsheet and then re-upload it.
       * Note that the existing goals may need to be manually deleted before re-uploading the spreadsheet; if there are visible issues with them already, then this will cause no harm.
 
 ### If users still encounter any PnP issues unrelated to Cord Field, they should contact Harold Good, the owner of the PnP spreadsheet, via the official channel at pnp_info@tsco.org.
@@ -263,7 +262,7 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 
 ### Milestones
 
-  * The "Milestone Planned" chip specifically refers to that phase of the project in case the project’s completion results in a full Old Testament, a full New Testament, or a complete Bible. We should set it at the start of a project as something planned for the next three years. Please refer to the following terms:
+  * The "Milestone Planned" chip shows whether completing this phase of the project will result in a full Old Testament, a full New Testament, or the entire Bible. It should be established at the start of the project as a target for the next three years. Please refer to the following terms for reference:
     * Blank (no value) or a dash indicates that no option has been selected yet for the "Milestone Planned" section.
     * "None" indicates that the project has no milestones planned to be completed for this engagement by the end of this project.
     * "Old Testament" indicates that a complete Old Testament is planned for this language engagement by the end of this project.
@@ -273,7 +272,7 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 
 ### AI Assistance
 
-  * "AI-Assisted" refers to the use of Artificial Intelligence or Machine Learning tools and processes. Please refer to the following definition of terms.
+  * "AI-Assisted" indicates the use of Artificial Intelligence or Machine Learning tools and processes within the project. Please see the following definitions for clarification:
     * "Draft" (AI-Assisted Drafting) – Though others may be used, this includes three major tools at this time: Scripture Forge, Avodah, and AI BT (used by TWFTW).
     * "Check" (AI-Assisted Consultant Checking) – This primarily refers to AQuA, the only known tool at this time, though others may emerge.
     * "Draft & Check" - Meets both "Draft" and "Check" criteria (see above).
@@ -281,11 +280,12 @@ Seed Company's GTL is a program that benefits from generous investors—individu
     * "Other" – Any AI-assisted tool that does not fall under "Draft" or "Check." This may include using these tools on other steps, for steps that don't clearly match "Draft" or "check" definitions, or any other known use of AI or Machine Learning not already defined.
     * "Unknown" – Usage is unclear or has not been determined.
 
-Note: If you know AI-Assisted Drafting is being used but are unsure if AI-Assisted Consultant Checking is active now, just click "Draft." If you find out later that the AI-Assisted Consultant Checking is being used, update it in Cord Field.
+Note for field users: If users know AI-Assisted Drafting is enabled but are unsure if AI-Assisted Consultant Checking is active, they should click "Draft." If they later discover it is, they need to update the setting in Cord Field.
 
 ### Error when confirming Change to Plan if one or more engagements are in Discussing Suspension or Discussing Termination status:
 
   * In a cluster project, if one or more engagements are in Discussing Suspension or Discussing Termination and the project is undergoing a Change to Plan, the Project Manager must first move the engagements to Suspended (Approve Suspension) or Terminated (Approve Termination). Otherwise, the Financial Approver will receive an error and will not be able to confirm the CtP. 
+    * The correct process appears to be updating the project status to “Discussing CtP” first, before changing the engagement statuses to “Discussing Suspension” or “Termination”. If the engagements are updated first, the project status change will override the engagement statuses.
   * Alternatively, if the engagement statuses are incorrect, the Project Manager must move them back to Discussing Change to Plan.
 
 ### New Change to Plan Workflow:
