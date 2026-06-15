@@ -344,51 +344,49 @@ Note for field users: If users know AI-Assisted Drafting is enabled but are unsu
 
 <img width="1485" alt="Story Variants" src="https://github.com/user-attachments/assets/5066346c-e344-4849-ac20-840db875d0c2" />
 
-
-    * For Project Managers, notifications are tied to the Field Operations section. If the Story and Team News sections of the Field Operations box are completed, they should not receive any notifications. 
-
-* FPMs can edit other sections, including the Partner section. However, they will only receive notifications for the Field Operations section if no data has been entered.
-
-* Translation variant: the translation variant box is used when a partner shares a story in their local language, allowing the FPM to translate it into English.
+  * For Project Managers, notifications are tied to the Field Operations section. If the Story and Team News sections of the Field Operations box are completed, they should not receive any notifications. 
+  * FPMs have the ability to edit other sections, including the Partner section. However, they will only be notified about updates in the Field Operations section if no data has been entered there.
+  * Translation variant: the translation variant box is used when a partner shares a story in their local language, enabling the FPM to translate it into English.
 
 ### Requests to move projects from Did Not Develop to In Development (Early Conversations, Pending Concept Approval, etc.):
 
-  * If a project naturally reaches a "Did Not Develop" stage, no modifications should be made for historical accuracy. Projects labeled as "Did Not Develop" should stay that way. 
-    * If a project that was not initially developed with that language (or languages) later develops using it, the project manager should create a new project.
-      * Since Cord requires each project name to be unique, the FPM will need to modify the name—many people add labels like "Did Not Develop", "DND", or similar. The FPM may consult their Regional Director for the recommended approach.
-  * If the status was recently changed to "Did Not Develop" by mistake, the agent can "revive" the project. 
-    * It's advisable to confirm the mistake by consulting the Project Manager and/or Regional Director, reviewing activity logs, and noting the date of the status update if possible.
-    * When changing the status from an end state, the agent needs to individually update the project and engagement statuses, since the engagement status won't automatically update with the project status.
-  * For final states like "Completed" or "Terminated," the same rules apply regarding history and honest or recent mistakes, although these situations are less common.
+  * Previously, reviving DnD projects was not allowed, but Field Services has now changed this policy. It is now possible to move projects from “Did not Develop” back to “In Development.” However, the agent must involve the Field Services team before making this change in Cord Field. 
+    * When updating the project status, the agent must also manually update each engagement status, as they don’t change automatically with the project status.
 
 ### Requests to upload a PnP into a previous/already closed Quarter:
-  * The user should navigate to the Language section, select All Reports under Quarterly Reports, and then click on the specific Quarter (e.g., Q2, Q3). On the Cumulative Progress card, click View Details. If there is no PnP, add it; if it has been revised, select "+ New Version".
+
+  * The user should navigate to the Language section, select All Reports under Quarterly Reports, then click the specific Quarter (e.g., Q2, Q3). On the Cumulative Progress card, click View Details. If there is no PnP, add it; if it has been revised, select “+ New Version”.
 
 ## 3.3.1 Internship | Engagement Management
 
 Interns in the external internship program do not need to sign the prudence protocol, as they will not access Cord Field. 
 
 ### Requests to add Consultant, Mentor, or other roles to Interns:
+
   * This is a standard procedure as interns advance in their training. The request can be approved after confirming with Tonia Berthiaume, the Field Operations Program Manager, or Abby Roberts, the Field Operations Services Director.
     * In case of security concerns, please note that interns in Cord have already undergone vetting and have access to their project data. If they gain access to CORD, they will only be able to access authorized information.
 
 ### Requests to add an Intern Engagement to Internships that have been moved to "Active":
-  * A feature has been added to prevent the project from moving forward from "early conversations" without an engagement. Therefore, we should no longer get requests like this from users.
+
+  * A feature has been added to prevent the project from moving forward from "early conversations" without an engagement. Therefore, we should no longer receive requests like this from users.
     * For Cohorts, the team might need to include an Intern Engagement in an Active project. The agent can do this by clicking the "plus" icon on the internship's page.
       * Please consult with the Financial team on the project before making the requested addition.
 
 ### Requests for changes to the intern's information in the engagement section:
+
   * Internships are managed by the FPM or RD, and the Regional Team oversees the project, so these members can proceed with the changes.
     * If the team cannot make the updates, the agent may contact the developers for debugging.
 
 ### Requests to update or change the intern's surname:
+
   * If the FPM/RD needs to update the intern's surname, they are permitted to do so. It is advisable to record the change with a brief note (1-3 sentences) on a Notes card for future reference or management.
 
 ### Requests to update project's sensitivity: see Language Management section
 
 ## 3.4 Language Management
 
-### Requests for any change to a language (population, name, sensitivity, etc.)
+### Requests for any change to a language (population, name, sensitivity, etc.):
+
   * Language modifications or additions should be submitted using the DOMO [CF Language Request Form](https://seedcompany.domo.com/kpis/details/1803570710). Users may also be directed to the [Language Profile](https://seedcompany.domo.com/page/242157049) Dashboard, also available in DOMO, for research before submitting their request. 
   * [Justin Stanford](https://seedcompany.slack.com/archives/D063NHBED62), the current language specialist, may be contacted for complex language questions or issues.
 
