@@ -388,9 +388,9 @@ Interns in the external internship program do not need to sign the prudence prot
 ### Requests for any change to a language (population, name, sensitivity, etc.):
 
   * Language modifications or additions should be submitted using the DOMO [CF Language Request Form](https://seedcompany.domo.com/kpis/details/1803570710). Users may also be directed to the [Language Profile](https://seedcompany.domo.com/page/242157049) Dashboard, also available in DOMO, for research before submitting their request. 
-  * [Justin Stanford](https://seedcompany.slack.com/archives/D063NHBED62), the current language specialist, may be contacted for complex language questions or issues.
+  * [Abby Roberts](https://seedcompany.slack.com/archives/D05TSNKA35F) and [Justin Stanford](https://seedcompany.slack.com/archives/D063NHBED62) now handle all language requests and should receive them through ZenDesk tickets.
 
-### Language Profile Page
+### Language Profile Page:
 
 ![Language Profile Home](https://github.com/user-attachments/assets/e9d2e80c-c65b-4acf-adc9-a647b816bcf9)
 
@@ -400,32 +400,30 @@ Interns in the external internship program do not need to sign the prudence prot
 
 <img width="583" height="571" alt="CF Language Request Form" src="https://github.com/user-attachments/assets/98a2cafd-5d42-4a59-bf11-0a2a47e8eca6" />
 
-### Legacy Google Sheet Request Responses
+### Legacy Google Sheet Request Responses:
 
 https://docs.google.com/spreadsheets/d/1_hUyu24pdRTfLdKnLQF4Tf0j_0m9brQPUHPdxktMk-k/edit?pli=1&gid=2029259026#gid=2029259026
 
-### Language Engagement Data Management (ProgressBible)
+### Language Engagement Data Management (ProgressBible):
 
-  * Source of Record
+  * Source of Record:
     * ProgressBible (PB) treats Seed Company–submitted source data as authoritative for establishing and maintaining Language Engagements.
     * Each Language Engagement is tied to an ISO language code, which directly drives Translation Status and All Access visibility.
 
-  * ISO Language Code Updates
-
+  * ISO Language Code Updates:
     * When Field Ops updates the ISO language code for an existing engagement:
       * The new ISO code fully replaces the previous code in the Language Engagement record.
       * The previous ISO code is no longer retained or referenced for Translation Status or All Access calculations.
     * If the removed ISO code was contributed only by Seed Company (i.e., no other organizations reporting activity):
       * The language may automatically move from Translation in Progress to Translation Not Started, or potentially to Potential Need, based on remaining data.
 
-  * ROLV Code Updates
-
+  * ROLV Code Updates:
     * When a ROLV code is updated but the ISO language code remains unchanged:
       * The updated ROLV code will appear in the current reporting month for that Language Engagement.
       * The prior ROLV code will no longer appear in the current month but will remain visible in historical reports for prior months.
     * ROLV changes do not create a new Language Engagement when the ISO code remains the same.
 
-  * Monthly Reporting Model
+  * Monthly Reporting Model:
     * ProgressBible operates on a monthly reporting cycle.
     * Each month is treated as a new snapshot of partner-submitted data.
     * Data from prior months is not rolled forward into future months; historical data remains fixed for reporting and audit purposes.
@@ -440,16 +438,12 @@ https://docs.google.com/spreadsheets/d/1_hUyu24pdRTfLdKnLQF4Tf0j_0m9brQPUHPdxktM
 
   * The strict Seed Company rule is that any language with a sensitivity level of medium or high must have and use a SC name (pseudonym) that is different from the actual/official language name. 
 
-### Communication Regarding Name and Sensitivity Changes
+### Communication Regarding Name and Sensitivity Changes:
 
   * Any changes to the language name or sensitivity levels must be communicated to relevant Seed Company stakeholders, especially when a language is associated with an investor.
     * Initially, the agent must notify Justin Stanford, the Language Specialist, about the change request for review and to verify the connection between the language and an investor. The Language Specialist will then manage all further communication.
-    * If the Language Specialist is unable to communicate, the following individuals must be notified of the changes:
-      * Jason Cox
-      * David Thomas
-      * Lauren Kidd
-      * Bethan Mingle
-      * Jon Stariha
+    * If the Language Specialist is unable to communicate, the agent may proceed with the communication on his behalf. 
+      * Ask which stakeholders need to be informed.
 
 ### Removing a language from projects:
 
@@ -459,22 +453,15 @@ https://docs.google.com/spreadsheets/d/1_hUyu24pdRTfLdKnLQF4Tf0j_0m9brQPUHPdxktM
       * We want to keep the history that they were included in the project originally.
   * We plan to introduce a "transfer" feature in the future to move a language between projects. This addition could impact this troubleshooting step, requiring a revision once the feature is implemented.
 
-### User unable to change/update the status of a Language Engagement from In Development to Active (such as "Active, "Discussing Change to Plan", etc):
+### User unable to change/update the status of a Language Engagement from "In Development" to Active (such as "Active, "Discussing Change to Plan", etc):
 
   * The engagement might have been added after the project began but without updating its status to "Active."
     * The agent can change the Engagement status only after verifying the User's permissions and ensuring a smooth workflow is not possible.
 
-### Multiplication Languages
+### Multiplication Languages:
 
-  * General process for Multiplication Language Requests:
-    * Taylor emails Renato with language info, ROLV change requests, and reason for the change. (I believe all of this is in the spreadsheet).
-    * Renato does the language verification process on his end.
-    * Once everything is verified<sup>**</sup>, Renato informs Taylor then:
-      * Renato updates Cord Field
-      * Taylor updates the Monday board.
-    * This will then be reading correctly between systems.
-
-**For some of these ROLV changes, it truly is a language change. That triggers another series of actions in Cord field and Monday to make sure the correct language is being recorded and attached to the engagement.
+  * The general process for Multiplication Language Requests is managed in Monday, and Field Services now handles all Language Requests, including those for Multiplication languages.
+    * Field Services must determine the best process for new languages and current language management. Any questions or requests must be directed to them.
 
 ## 3.5 Partner Management
 
