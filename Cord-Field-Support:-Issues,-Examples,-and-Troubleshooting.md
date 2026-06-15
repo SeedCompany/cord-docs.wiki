@@ -332,20 +332,20 @@ Note for field users: If users know AI-Assisted Drafting is enabled but are unsu
 
 ### Requests to change or update the project's start and end dates:
 
-  * For projects _In Development_: Project managers should be able to update the start and end dates. If they are unable to do so, please contact the development team for debugging. In the meantime, agents can use their admin privileges to update the dates.
-  * For _Active_ projects: any modifications to active projects must be handled through a Change to Plan. The FPM must contact the Financial Analyst for approval, as the FA is the member authorized to update the dates. If the FA is unavailable, a Lead Financial Analyst or Controller may proceed with the change. 
+  * For projects _In Development_: Project managers should be able to update the start and end dates. If they are unable to do so, the agent must contact the developers for debugging. In the meantime, agents can use their admin privileges to update the dates.
+  * For _Active_ projects: Any modifications to active projects must be managed through a Change to Plan. The FPM should contact the Financial Analyst, who is authorized to update the dates. If the FA is unavailable, a Lead Financial Analyst or Controller can also make the changes. 
     * The agent can implement the change once they have received approval from the FA, provided neither they nor other financial members are available at that time.
 
 ### "Submit _incomplete_ report" message:
 
 ![Screenshot 2024-10-24 at 08 25 50](https://github.com/user-attachments/assets/468ac1f3-1ce3-43e5-a1cd-da3bbe78d1a2)
 
-  * The "submit incomplete report" message pertains to the progress report's Team News and Story sections. Each variant box (Investor Communication, Field Operations, Translation, Partner) has an assigned role (such as Project Manager, Marketing, Partner). If the logged-in user hasn't completed one of these sections, a notification will pop up, reminding them to fill it out before submitting. This is purely a reminder, not an error. Users can ignore the message and submit the report even if some sections remain incomplete.
+  * The “submit incomplete report” message relates to the progress report’s Team News and Story sections. Each variant box (Investor Communication, Field Operations, Translation, Partner) is assigned a role like Project Manager, Marketing, or Partner. If the logged-in user hasn’t completed one of these sections, a notification will appear, prompting them to fill it out before submitting. This alert is just a reminder, not an error. Users can ignore it and submit the report even if some sections are incomplete.
 
 <img width="1485" alt="Story Variants" src="https://github.com/user-attachments/assets/5066346c-e344-4849-ac20-840db875d0c2" />
 
 
-* For Project Managers, notifications are linked to the Field Operations section. If the Story and Team News sections for the Field Operations box are completed, they should not receive any notifications. 
+    * For Project Managers, notifications are tied to the Field Operations section. If the Story and Team News sections of the Field Operations box are completed, they should not receive any notifications. 
 
 * FPMs can edit other sections, including the Partner section. However, they will only receive notifications for the Field Operations section if no data has been entered.
 
