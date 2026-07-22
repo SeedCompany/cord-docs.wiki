@@ -15,10 +15,9 @@ This page serves as a guide to various production support issues. It is organize
     * Alternatively, if clarification is needed, the agent can review other similar users and their permissions or, as a last resort, consult with managers, the C-suite, and the Software Development Director for guidance.
     * Once HR and the user's Supervisor confirm, the agent can assign the roles to the user's profile in Cord Field.
   * List of SC Groups along with their respective HR Business Partners:
-    * Development, Marketing & Communications, and Data & Strategy: **Kasan Boyd**
-    * Field Growth and Field Operations: **Sky Dsane**
-    * Finance & Translation Quality: **Cari Sury**
-    * Office of the President and People: **Kayla Spann**
+    * Development and Marketing & Communications: **Kasan Boyd**
+    * Field Growth, Field Operations, Translation Quality: **Sky Dsane**
+    * Office of the President, People, Finance and Data & Strategy: **Kayla Spann**
 
 * ATENTION: Self-registration is currently disabled because of a rise in foreign spam accounts being created in CF. 
   * The agent needs to create a person object with the user's TSCO email and ask the user to reset their password by clicking "Forgot Password?"
