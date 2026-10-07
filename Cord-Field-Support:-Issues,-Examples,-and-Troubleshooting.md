@@ -211,12 +211,13 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 
   * Beyond the system requirements, users may want to understand what the names mean and why they might want to change them—or keep them as they are. The best approach is to direct users to Field Services. However, the definitions are provided below for reference:
 
-**1. Exegesis & First Draft**
+**a. Exegesis & First Draft**
 
-Exegesis: Careful study of the Scripture text to discover what the original author meant to communicate. Translators read the whole book in more than one version, review the introductory material (Translator's Notes, UBS Handbooks, commentaries) to understand the audience and purpose, then study section by section.
-First Draft: Once the meaning is clear, a mother-tongue translator re-expresses it naturally and clearly in the receptor language, one section at a time. Afterward the translator reviews the draft, often asking others to retell it in their own words, then improves clarity, naturalness, sentence connections, and word order.
+    * Exegesis: Careful study of the Scripture text to discover what the original author meant to communicate. Translators read the whole book in more than one version, review the introductory material (Translator's Notes, UBS Handbooks, commentaries) to understand the audience and purpose, then study section by section.
 
-**2. Team Check**
+    * First Draft: Once the meaning is clear, a mother-tongue translator re-expresses it naturally and clearly in the receptor language, one section at a time. Afterward the translator reviews the draft, often asking others to retell it in their own words, then improves clarity, naturalness, sentence connections, and word order.
+
+**b. Team Check**
 
 Translators on the project sit together soon after a book is drafted, check it jointly, and suggest improvements. It focuses on accuracy of content and consistency in agreed spelling, formatting, and key biblical terms. It assumes more than one trained translator is on the team.
 
