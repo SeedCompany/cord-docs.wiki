@@ -221,18 +221,18 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 
 Translators on the project sit together soon after a book is drafted, check it jointly, and suggest improvements. It focuses on accuracy of content and consistency in agreed spelling, formatting, and key biblical terms. It assumes more than one trained translator is on the team.
 
-**3. Community Testing**
+**c. Community Testing**
 
 Two activities that check whether the translation is understood and accurate:
 
 Testing: Taking the translation to other speakers of the language (sometimes called checking with an uninitiated native speaker) to see whether it's understandable and communicates the right message.
 Reviewing: Appointed community reviewers read drafts and give feedback, especially on acceptability across denominations, dialects, and other community groups.
 
-**4. Back Translation**
+**d. Back Translation**
 
 A very literal rendering of the translated text into English or another language of wider communication, reflecting the content and grammatical structure as closely as possible. Its purpose is to let a consultant (or anyone who doesn't know the language) discuss the translation with the translators. It gives insight and a starting point for discussion, not full understanding.
 
-**5. Consultant Check**
+**e. Consultant Check**
 
 A qualified consultant guides and supports the team, checking accuracy against the Hebrew, Aramaic, or Greek and clarity for the new audience. The consultant also coaches the team so they catch more errors themselves over time. Publishing agencies require the consultant's confirmation that the translation meets standards before publication. This applies to all Forum of Bible Agencies International member organizations.
 
