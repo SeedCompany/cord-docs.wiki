@@ -205,6 +205,27 @@ Seed Company's GTL is a program that benefits from generous investors—individu
     * Using non-approved names can still lead to data extraction failures for both the Planning and Progress PnPs.
     * Some teams find it useful to employ separate PnP files during translation. One version contains the step names discussed with the partner who requested different steps, serving as a reference to document their translation process. The other version, created by the Project Manager, features standard step headers and is uploaded to Cord Field. These two versions are identical except for the differing headers.
       * Although the new accepted step names in Cord are established, it might still be helpful to adopt this practice whenever possible to entirely prevent errors.
+    * The meaning behind the names: Beyond the system requirements, users may want to understand what the names mean and why they might want to change them—or keep them as they are. The best approach is to direct users to Field Services. However, the definitions are provided below for reference:
+
+1. Exegesis & First Draft
+
+Exegesis: Careful study of the Scripture text to discover what the original author meant to communicate. Translators read the whole book in more than one version, review the introductory material (Translator's Notes, UBS Handbooks, commentaries) to understand the audience and purpose, then study section by section.
+First Draft: Once the meaning is clear, a mother-tongue translator re-expresses it naturally and clearly in the receptor language, one section at a time. Afterward the translator reviews the draft, often asking others to retell it in their own words, then improves clarity, naturalness, sentence connections, and word order.
+
+2. Team Check
+Translators on the project sit together soon after a book is drafted, check it jointly, and suggest improvements. It focuses on accuracy of content and consistency in agreed spelling, formatting, and key biblical terms. It assumes more than one trained translator is on the team.
+
+3. Community Testing
+Two activities that check whether the translation is understood and accurate:
+
+Testing: Taking the translation to other speakers of the language (sometimes called checking with an uninitiated native speaker) to see whether it's understandable and communicates the right message.
+Reviewing: Appointed community reviewers read drafts and give feedback, especially on acceptability across denominations, dialects, and other community groups.
+
+4. Back Translation
+A very literal rendering of the translated text into English or another language of wider communication, reflecting the content and grammatical structure as closely as possible. Its purpose is to let a consultant (or anyone who doesn't know the language) discuss the translation with the translators. It gives insight and a starting point for discussion, not full understanding.
+
+5. Consultant Check
+A qualified consultant guides and supports the team, checking accuracy against the Hebrew, Aramaic, or Greek and clarity for the new audience. The consultant also coaches the team so they catch more errors themselves over time. Publishing agencies require the consultant's confirmation that the translation meets standards before publication. This applies to all Forum of Bible Agencies International member organizations.
 
 ### Percentages under the PnP step headers:
 
