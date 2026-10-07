@@ -205,7 +205,11 @@ Seed Company's GTL is a program that benefits from generous investors—individu
     * Using non-approved names can still lead to data extraction failures for both the Planning and Progress PnPs.
     * Some teams find it useful to employ separate PnP files during translation. One version contains the step names discussed with the partner who requested different steps, serving as a reference to document their translation process. The other version, created by the Project Manager, features standard step headers and is uploaded to Cord Field. These two versions are identical except for the differing headers.
       * Although the new accepted step names in Cord are established, it might still be helpful to adopt this practice whenever possible to entirely prevent errors.
-    * The meaning behind the names: Beyond the system requirements, users may want to understand what the names mean and why they might want to change them—or keep them as they are. The best approach is to direct users to Field Services. However, the definitions are provided below for reference:
+
+
+### The meaning behind the names
+
+  * Beyond the system requirements, users may want to understand what the names mean and why they might want to change them—or keep them as they are. The best approach is to direct users to Field Services. However, the definitions are provided below for reference:
 
 1. Exegesis & First Draft
 
