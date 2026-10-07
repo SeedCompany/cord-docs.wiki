@@ -213,9 +213,9 @@ Seed Company's GTL is a program that benefits from generous investors—individu
 
 **a. Exegesis & First Draft**
 
-    * Exegesis: Careful study of the Scripture text to discover what the original author meant to communicate. Translators read the whole book in more than one version, review the introductory material (Translator's Notes, UBS Handbooks, commentaries) to understand the audience and purpose, then study section by section.
+  * Exegesis: Careful study of the Scripture text to discover what the original author meant to communicate. Translators read the whole book in more than one version, review the introductory material (Translator's Notes, UBS Handbooks, commentaries) to understand the audience and purpose, then study section by section.
 
-    * First Draft: Once the meaning is clear, a mother-tongue translator re-expresses it naturally and clearly in the receptor language, one section at a time. Afterward the translator reviews the draft, often asking others to retell it in their own words, then improves clarity, naturalness, sentence connections, and word order.
+  * First Draft: Once the meaning is clear, a mother-tongue translator re-expresses it naturally and clearly in the receptor language, one section at a time. Afterward the translator reviews the draft, often asking others to retell it in their own words, then improves clarity, naturalness, sentence connections, and word order.
 
 **b. Team Check**
 
@@ -225,8 +225,9 @@ Translators on the project sit together soon after a book is drafted, check it j
 
 Two activities that check whether the translation is understood and accurate:
 
-Testing: Taking the translation to other speakers of the language (sometimes called checking with an uninitiated native speaker) to see whether it's understandable and communicates the right message.
-Reviewing: Appointed community reviewers read drafts and give feedback, especially on acceptability across denominations, dialects, and other community groups.
+  * Testing: Taking the translation to other speakers of the language (sometimes called checking with an uninitiated native speaker) to see whether it's understandable and communicates the right message.
+
+  * Reviewing: Appointed community reviewers read drafts and give feedback, especially on acceptability across denominations, dialects, and other community groups.
 
 **d. Back Translation**
 
