@@ -290,6 +290,13 @@ A qualified consultant guides and supports the team, checking accuracy against t
 
 ## 3.3 Project | Engagement Management
 
+### Department ID Assignment
+
+  * Cord assigns a project a **Department ID** when it reaches _Pending Finance Confirmation_.
+    * The ID comes from the primary location's funding account (Momentum and Internship) or the primary partner (Multiplication). An Administrator can also enter one in the Update Project dialog. 
+    * Department IDs are unique in both systems.
+
+
 ### Milestones
 
   * The "Milestone Planned" chip shows whether completing this phase of the project will result in a full Old Testament, a full New Testament, or the entire Bible. It should be established at the start of the project as a target for the next three years. Please refer to the following terms for reference:
