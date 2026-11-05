@@ -86,6 +86,38 @@ This page serves as a guide to various production support issues. It is organize
 
 <img width="1496" alt="WorkflowUI" src="https://github.com/user-attachments/assets/f12e164f-5b2c-4f7b-90db-d6ba7c7da91d" />
 
+## Marketing Location and Marketing Region—and How They Connect to the Investor Rep Portal
+
+<img width="599" height="363" alt="Screenshot 2026-11-05 at 12 17 33" src="https://github.com/user-attachments/assets/8fe410f9-2a94-4caa-bf17-181688be3013" />
+
+
+### Sensitive Location Flow
+
+When a user sets a project's **Sensitivity**, **Marketing Location**, and (optionally) **Marketing Region** in Cord, three things follow: Cord derives the project's marketing region, the impact report picks a public location to show investors, and the impact report gets a status.
+
+**1. Cord saves the project (Cord API).** The Marketing Region is set in this order:
+
+- If the user set the Marketing Region explicitly, Cord uses it.
+- Otherwise, if the Marketing Location has a default region, Cord fills in that default.
+- Otherwise, if the Marketing Location is itself a Region with no default, Cord uses that Region.
+- Otherwise, the Marketing Region stays empty, either because no Marketing Location is set or because the location has no default region.
+
+**2. The impact report picks a public location (Seed API).** The location and map shown to investors depend on sensitivity:
+
+- **Low:** shows the Marketing Location.
+- **Medium or High:** shows the Marketing Region. If there is no Marketing Region, no location or map is shown.
+- If the project has no Marketing Location, nothing is shown at any sensitivity.
+
+The marketing colors always come from the Marketing Region.
+
+**3. The impact report gets a status (Seed API).** The project is **Ready** only when it has both a Marketing Location and a Marketing Region. Otherwise it is **Not Ready**:
+
+- **No Marketing Location:** set a Marketing Location. A Marketing Region alone is not enough.
+- **Marketing Location but no Marketing Region:** give the location a default marketing region, or set the Marketing Region field.
+
+This assumes the progress report is Published. The status also requires every other report in the impact report to pass.
+
+
 ## 1.3 Other Cord Field Environments
 
 ### Training Site Requests (Cord Field Training):
