@@ -46,6 +46,15 @@ This page serves as a guide to various production support issues. It is organize
 
   * If a user requests to be added to a specific project with a specific role, we should refer them to the project's Project Manager or Regional Director.
 
+### Initial Fiscal Year Allocation
+
+<img width="625" height="316" alt="Screenshot 2026-11-20 at 07 54 47" src="https://github.com/user-attachments/assets/fcb3d42e-3d5b-4d23-8146-5e81223b593c" />
+
+
+  * Regional Allocations are set at the start of the fiscal year, but additional funding becomes available throughout the year for new engagements. 
+  * Field Chiefs need a quick way to identify which GTL and Translation projects could receive funding as it becomes available. Separating projects already covered by an allocation from those that aren’t makes it clear which are eligible for additional funding.
+    * Finance, Development, and Field decide on income increases throughout the year, so Field Chiefs need this visibility to act on them.
+
 ### Progress Report: Field Partner and Field Operations Tabs:
 
   * In the future, Field Partners might be given direct access to Cord Field, allowing them to update their project statuses. The "Field Partner" tab will let them enter data into Cord Field, while the "Field Operations" tab will enable Project Managers to review and correct these updates.
