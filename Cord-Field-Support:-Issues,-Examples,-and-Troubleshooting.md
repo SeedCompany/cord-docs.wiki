@@ -331,6 +331,10 @@ A qualified consultant guides and supports the team, checking accuracy against t
 
 ## 3.3 Project | Engagement Management
 
+### Rev79 Integration
+
+Refer to [Claude Artifact](https://claude.ai/artifact/4CYvNkMaBRVE5YWipLNjN4?sk=Jl2QDugWMYSs4KHMsDJ9vg).
+
 ### Department ID Assignment
 
   * Cord assigns a project a **Department ID** when it reaches _Pending Finance Confirmation_.
